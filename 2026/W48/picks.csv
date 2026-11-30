@@ -32,3 +32,15 @@ published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradabl
 2026-11-28T06:30:57Z,2026-11-28,cups,ea44dd25e8c4,2026-11-28T14:00:00Z,Coupe_de_France,Epinal,Amiens,DRAW,1,0.2070,4.831,3.31,min,-31.48,3.30,2026-11-27T21:46:09Z,7,VALUE SINGLE #6,v3/binary/published
 2026-11-28T06:30:57Z,2026-11-28,cups,43384337a8f8,2026-11-28T18:00:00Z,Coupe_de_France,Saint Etienne,Villefranche,DRAW,1,0.1696,5.896,5.77,min,-2.14,6.15,2026-11-27T21:46:09Z,7,,v3/binary/published
 2026-11-28T06:30:57Z,2026-11-28,cups,e9273d1b8b70,2026-11-28T17:00:00Z,Coupe_de_France,Bourg-en-bresse 01,Thionville Lusitanos,DRAW,1,0.1614,6.196,3.26,min,-47.38,3.25,2026-11-27T21:46:09Z,7,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,c7329b400586,2026-11-29T13:15:00Z,Hungarian_NB_I,Ferencvarosi TC,Zalaegerszegi TE,HOME_WIN,1,0.7317,1.367,1.37,min,0.24,1.30,2026-11-26T21:41:10Z,8,VALUE SINGLE #1,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,e7a9a78f36e2,2026-11-29T16:15:00Z,Serie_B_Italy,Sampdoria,Cremonese,DRAW,1,0.3137,3.188,3.04,min,-4.64,3.17,2026-11-25T21:41:21Z,6,VALUE SINGLE #2,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,2f12d50464b7,2026-11-29T14:00:00Z,Serie_B_Italy,Sudtirol,Mantova,DRAW,1,0.3054,3.274,3.21,min,-1.97,3.21,2026-11-25T21:41:21Z,7,VALUE SINGLE #3,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,5de22823ae03,2026-11-29T12:00:00Z,Championship,Swansea,Cardiff,UPSET,1,0.2997,3.337,3.06,min,-8.29,,,,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,8f9662913826,2026-11-29T19:45:00Z,Serie_A_Italy,Como,Juventus,DRAW,1,0.2756,3.628,3.55,min,-2.16,3.55,2026-11-26T21:41:10Z,9,VALUE SINGLE #5,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,98ff6383f0d4,2026-11-29T19:00:00Z,Super_League_Greece,AEK Athens FC,PAOK,DRAW,1,0.2578,3.879,3.84,min,-1.00,3.81,2026-11-26T21:41:10Z,7,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,fcd09d4e18d9,2026-11-29T20:00:00Z,La_Liga,Real Sociedad,Sevilla,DRAW,1,0.2718,3.679,3.55,min,-3.51,3.54,2026-11-26T21:41:10Z,9,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,579170cf082d,2026-11-29T13:00:00Z,La_Liga,Valencia,Osasuna,UPSET,1,0.2626,3.808,3.52,min,-7.56,,,,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,29cc9555d388,2026-11-29T14:30:00Z,Germany_Bundesliga,SC Freiburg,RB Leipzig,DRAW,1,0.2597,3.851,3.76,min,-2.35,3.80,2026-11-26T21:41:10Z,9,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,0992d9cdcb05,2026-11-29T14:00:00Z,Ligue_1,Auxerre,Marseille,DRAW,1,0.2463,4.060,3.72,min,-8.38,3.85,2026-11-26T21:41:10Z,9,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,leagues,91095aa1dbea,2026-11-29T16:00:00Z,Super_Lig_Turkey,Fenerbahçe,Erzurumspor FK,DRAW,1,0.1989,5.028,6.05,min,20.33,5.66,2026-11-26T21:41:10Z,9,,v3/binary/published
+2026-11-29T06:18:44Z,2026-11-29,cups,ff2f379e9e13,2026-11-29T14:00:00Z,Coupe_de_France,Limonest,Hauts Lyonnais,DRAW,1,0.2944,3.397,3.37,min,-0.79,3.28,2026-11-28T11:45:57Z,7,VALUE SINGLE #1,v3/binary/published
