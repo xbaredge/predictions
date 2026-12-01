@@ -628,3 +628,12 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-11-30T06:04:30Z,2026-11-29,leagues,2395b91b656d,2026-11-29T17:00:00Z,Czech_First_League,Zlin,Sparta Praha,0-3
 2026-11-30T06:04:30Z,2026-11-29,cups,ff2f379e9e13,2026-11-29T14:00:00Z,Coupe_de_France,Limonest,Hauts Lyonnais,2-1
 2026-11-30T06:04:30Z,2026-11-29,cups,4b2667a688e2,2026-11-29T14:00:00Z,Coupe_de_France,Marseille Endoume,Fréjus St-Raphaël,2-1
+2026-12-01T06:11:07Z,2026-11-28,leagues,e9ecc9327d00,2026-11-28T14:00:00Z,Serie_B_Italy,Catanzaro,Avellino,2-1
+2026-12-01T06:11:07Z,2026-11-28,leagues,3be073570bc5,2026-11-28T18:00:00Z,Israeli_Premier_League,Maccabi Netanya,Hapoel Beer Sheva,4-0
+2026-12-01T06:11:07Z,2026-11-28,leagues,88fca93420fc,2026-11-28T13:00:00Z,Serbia_SuperLiga,Zemun,Radnicki 1923,1-4
+2026-12-01T06:11:07Z,2026-11-29,leagues,c11fbb02b6fd,2026-11-29T23:30:00Z,Chile_Primera_Division,A. Italiano,Palestino,2-1
+2026-12-01T06:11:07Z,2026-11-29,leagues,18d65c558b19,2026-11-29T23:30:00Z,Liga_Profesional_Argentina,Boca Juniors,Gimnasia L.P.,0-0
+2026-12-01T06:11:07Z,2026-11-29,leagues,38e9938603f9,2026-11-29T23:30:00Z,Chile_Primera_Division,Everton de Vina,O'Higgins,2-2
+2026-12-01T06:11:07Z,2026-11-29,leagues,263a039a3ee4,2026-11-29T23:30:00Z,Colombia_PrimeraA,Independiente Medellin,Once Caldas,1-0
+2026-12-01T06:11:07Z,2026-11-29,leagues,dc72afe8a477,2026-11-29T23:30:00Z,Chile_Primera_Division,Nublense,Cobresal,2-0
+2026-12-01T06:11:07Z,2026-11-29,leagues,59801206224f,2026-11-29T23:30:00Z,Chile_Primera_Division,Union La Calera,Universidad de Concepcion,2-1
