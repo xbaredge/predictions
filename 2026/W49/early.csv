@@ -1,0 +1,8 @@
+batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,min_odds,star,salt
+2026-11-30.1,2026-11-27T21:48:37Z,2026-11-27T21:47:57Z,leagues,42995ee3353f,2026-11-30T17:30:00Z,Serie_A_Italy,Lecce,Atalanta,Atalanta -0,1.46,,a56211735a727261c720e6fc01f6e2e9
+2026-11-30.2,2026-11-28T03:47:08Z,2026-11-28T03:46:26Z,leagues,918bdc2caa63,2026-11-30T20:00:00Z,La_Liga,Espanyol,Getafe,Espanyol +0,1.50,,6f8ff93df351416cb40810846ada609c
+2026-11-30.3,2026-11-28T11:48:47Z,2026-11-28T11:47:56Z,leagues,e7d4a3c95b12,2026-11-30T03:00:00Z,Liga_MX,Cruz Azul,Leon,Cruz Azul -0.5,1.77,1,6b9088594b1aa1b46cd023dc69cbf404
+2026-11-30.4,2026-11-29T21:44:33Z,2026-11-29T21:43:54Z,leagues,701620871c83,2026-11-30T16:15:00Z,Polish_1_Liga,Miedz Legnica,Polonia Bytom,Polonia Bytom +1,1.41,1,c819958b652145d8476d3250e4305afd
+2026-11-30.4,2026-11-29T21:44:33Z,2026-11-29T21:43:54Z,leagues,bc056000ae3a,2026-11-30T19:45:00Z,Serie_A_Italy,Cagliari,AC Milan,Cagliari +1.25,1.55,,066c12ff85e069b3de1fb2be23d7eb05
+2026-11-30.4,2026-11-29T21:44:33Z,2026-11-29T21:43:48Z,leagues,b458716a9e97,2026-11-30T20:15:00Z,Liga_Portugal,Benfica,Famalicao,Famalicao +2.25,1.82,,34a0ab1fb99a1123f8e2dd5855415704
+2026-11-30.5,2026-11-30T03:46:20Z,2026-11-30T03:45:41Z,leagues,5e991eab06df,2026-11-30T19:15:00Z,Hungarian_NB_II,Kecskeméti TE,Soroksar,Kecskeméti TE -0.75,1.78,,fe2b2151279eca83df7749d6e4e86fb0
