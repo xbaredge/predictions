@@ -1,3 +1,7 @@
 settled_utc,run_date,comp,match_id,kickoff_utc,home,away,market,score,result,settle_frac,price,price_basis,close_mean,close_mean_utc,close_books,clv_mean_pct
 2026-12-01T06:11:07Z,2026-11-30,leagues,f91b903311b5,2026-11-30T16:00:00Z,Göztepe,Trabzonspor,OVER_2_5,0-1,0,0,1.62,min,1.62,2026-11-30T11:41:19Z,6,0.00
 2026-12-01T06:11:07Z,2026-11-30,leagues,0c9c73b9c115,2026-11-30T18:00:00Z,Beşiktaş,Galatasaray,OVER_2_5,1-1,0,0,1.52,min,1.63,2026-11-30T15:00:54Z,6,-6.75
+2026-12-02T06:15:57Z,2026-12-01,cups,b678ba6bb01a,2026-12-01T19:45:00Z,Borussia Mönchengladbach,SV Darmstadt 98,HOME_WIN,1-2,0,0,1.44,min,1.46,2026-12-01T15:01:44Z,8,-1.37
+2026-12-02T06:15:57Z,2026-12-01,cups,32fb653789ea,2026-12-01T19:45:00Z,Bayern München,Hertha BSC,HOME_WIN,6-1,1,1,1.27,min,1.31,2026-12-01T15:01:44Z,8,-3.05
+2026-12-02T06:15:57Z,2026-12-01,cups,a1ba797d6cf1,2026-12-01T19:00:00Z,Almere City FC,Vvsb,UNDER_3_5,3-0,1,1,3.02,min,2.87,2026-12-01T15:01:44Z,6,5.23
+2026-12-02T06:15:57Z,2026-12-01,cups,2eb91db1cf39,2026-12-01T17:00:00Z,Holstein Kiel,1. FC Köln,DRAW,5-2,0,0,3.87,min,3.88,2026-12-01T11:43:15Z,9,-0.26
