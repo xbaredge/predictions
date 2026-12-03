@@ -5,3 +5,12 @@ published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradabl
 2026-12-01T06:11:07Z,2026-12-01,cups,32fb653789ea,2026-12-01T19:45:00Z,DFB_Pokal_Germany,Bayern München,Hertha BSC,HOME_WIN,1,0.7099,1.409,1.27,min,-9.84,1.15,2026-11-28T21:42:53Z,8,,v3/binary/published
 2026-12-01T06:11:07Z,2026-12-01,cups,a1ba797d6cf1,2026-12-01T19:00:00Z,KNVB_Beker_Netherlands,Almere City FC,Vvsb,UNDER_3_5,1,0.4832,2.070,3.02,min,45.93,2.21,2026-11-30T21:42:54Z,6,,v3/binary/published
 2026-12-01T06:11:07Z,2026-12-01,cups,2eb91db1cf39,2026-12-01T17:00:00Z,DFB_Pokal_Germany,Holstein Kiel,1. FC Köln,DRAW,1,0.2151,4.649,3.87,min,-16.76,3.87,2026-11-28T21:42:53Z,8,VALUE SINGLE #5,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,leagues,03adc27362df,2026-12-02T20:30:00Z,La_Liga,Barcelona,Atletico Madrid,OVER_2_5,1,0.7257,1.378,1.26,min,-8.56,1.27,2026-11-29T21:40:52Z,5,,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,leagues,f47bf8cb4a25,2026-12-02T18:00:00Z,La_Liga,Real Sociedad,Real Madrid,AWAY_WIN,1,0.6643,1.505,1.39,min,-7.66,1.44,2026-11-29T21:40:52Z,8,,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,leagues,ca33c5169a34,2026-12-02T19:45:00Z,Scottish_Premiership,Falkirk,Motherwell,UPSET,1,0.3820,2.618,2.83,min,8.11,,,,,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,cups,94052633d888,2026-12-02T20:00:00Z,Polish_Cup,Polonia Warszawa,Raków Częstochowa,OVER_2_5,1,0.5695,1.756,1.58,min,-10.02,1.61,2026-11-30T21:42:54Z,5,,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,cups,7b5b64dfaf5c,2026-12-02T19:45:00Z,DFB_Pokal_Germany,Eintracht Frankfurt,Borussia Dortmund,DRAW,1,0.2139,4.675,3.88,min,-17.01,3.97,2026-11-29T21:42:10Z,8,VALUE SINGLE #2,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,cups,d3d0076c1aea,2026-12-02T17:00:00Z,DFB_Pokal_Germany,Bayer Leverkusen,RB Leipzig,DRAW,1,0.1790,5.587,4.01,min,-28.22,3.97,2026-11-29T21:42:10Z,8,VALUE SINGLE #3,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,cups,ba0a902069ab,2026-12-02T17:00:00Z,DFB_Pokal_Germany,1. FC Kaiserslautern,SC Freiburg,DRAW,1,0.1572,6.361,4.05,min,-36.33,4.29,2026-11-29T21:42:10Z,8,VALUE SINGLE #4,v3/binary/published
+2026-12-02T06:15:57Z,2026-12-02,cups,a42d7254438e,2026-12-02T19:45:00Z,DFB_Pokal_Germany,VfL Bochum,FC Augsburg,DRAW,1,0.2018,4.955,3.68,min,-25.74,3.65,2026-11-29T21:42:10Z,8,VALUE SINGLE #5,v3/binary/published
+2026-12-02T06:20:56Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Serie_A_Brazil,Flamengo,Chapecoense-sc,HOME_WIN,1,0.7929,1.261,1.10,min,-12.78,1.08,2026-11-30T00:40:46Z,6,,v3/binary/published
