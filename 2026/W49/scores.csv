@@ -44,3 +44,6 @@ published_utc,run_date,comp,match_id,kickoff_utc,home,away,scoreline,p,p_covered
 2026-12-02T06:20:56Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Flamengo,Chapecoense-sc,3-0,0.1190,0.3251
 2026-12-02T06:20:56Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Flamengo,Chapecoense-sc,2-0,0.1036,0.3251
 2026-12-02T06:20:56Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Flamengo,Chapecoense-sc,4-0,0.1025,0.3251
+2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,2-0,0.1566,0.4069
+2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,3-0,0.1352,0.4069
+2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,1-0,0.1151,0.4069

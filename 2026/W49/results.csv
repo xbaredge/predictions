@@ -124,3 +124,42 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-03T06:07:39Z,2026-12-02,cups,bf14b0a3fad3,2026-12-02T14:00:00Z,Polish_Cup,Tychy 71,Chrobry Głogów,1-0
 2026-12-03T06:07:39Z,2026-12-02,cups,a42d7254438e,2026-12-02T19:45:00Z,DFB_Pokal_Germany,VfL Bochum,FC Augsburg,1-2
 2026-12-03T06:07:39Z,2026-12-02,cups,bcce7cba0745,2026-12-02T19:00:00Z,Copa_del_Rey_Spain,Zamora,Valladolid,0-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,413a1e903cbd,2026-12-03T01:30:00Z,Colombia_PrimeraA,Atletico Nacional,Santa Fe,1-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,18bbef770f31,2026-12-03T00:30:00Z,Serie_A_Brazil,Atletico Paranaense,Sao Paulo,1-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,c851686a79a2,2026-12-03T00:30:00Z,Serie_A_Brazil,Bahia,Atletico-MG,2-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,ef6f71e5b77e,2026-12-03T00:30:00Z,Serie_A_Brazil,Cruzeiro,Internacional,3-2
+2026-12-04T06:11:25Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Serie_A_Brazil,Flamengo,Chapecoense-sc,0-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,71d65f4ad399,2026-12-03T00:30:00Z,Serie_A_Brazil,Gremio,Mirassol,1-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,7715a5cd6f90,2026-12-03T00:00:00Z,MLS,New England Revolution,Philadelphia Union,2-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,72435f71af33,2026-12-03T00:30:00Z,Serie_A_Brazil,Palmeiras,Coritiba,1-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,0e87cc2bdc31,2026-12-03T00:30:00Z,Serie_A_Brazil,RB Bragantino,Fluminense,2-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,e66d95d36866,2026-12-03T00:30:00Z,Serie_A_Brazil,Remo,Corinthians,0-3
+2026-12-04T06:11:25Z,2026-12-03,leagues,ab43d9041c2d,2026-12-03T03:00:00Z,MLS,San Jose Earthquakes,Houston Dynamo,3-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,fc9b1d073bb6,2026-12-03T00:30:00Z,Serie_A_Brazil,Santos,Botafogo,4-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,879d1b349b70,2026-12-03T01:30:00Z,MLS,St. Louis City,Los Angeles FC,1-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,ffb4aaf31412,2026-12-03T02:00:00Z,Liga_MX,Toluca,Cruz Azul,2-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,1cfbe0be79f2,2026-12-03T00:30:00Z,Serie_A_Brazil,Vasco DA Gama,Vitoria,3-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,fb8bd1a2902e,2026-12-03T17:30:00Z,Saudi_Pro_League,Al-Hilal Saudi FC,Al Diriyah,3-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,326e97b6a3e8,2026-12-03T14:40:00Z,Saudi_Pro_League,Al Shabab,Al-Ettifaq,1-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,d84169f68d71,2026-12-03T14:45:00Z,Saudi_Pro_League,Al Taawon,Abha,2-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,0f21c6ff45fd,2026-12-03T19:45:00Z,Championnat_National,Caen,Cannes,0-3
+2026-12-04T06:11:25Z,2026-12-03,leagues,e8d18fe17ddb,2026-12-03T16:45:00Z,Hungarian_NB_I,Ferencvarosi TC,Budapest Honved,1-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,3dce9fefa181,2026-12-03T17:45:00Z,Israeli_Premier_League,Hapoel Beer Sheva,Bnei Sakhnin,0-0
+2026-12-04T06:11:25Z,2026-12-03,leagues,4516676341fc,2026-12-03T18:00:00Z,Israeli_Premier_League,Hapoel Tel Aviv,Maccabi Netanya,5-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,65e0f8b7e16c,2026-12-03T17:00:00Z,Croatia_HNL,HNK Rijeka,Dinamo Zagreb,1-2
+2026-12-04T06:11:25Z,2026-12-03,leagues,1cc3e29b2d43,2026-12-03T16:30:00Z,Bulgaria_First_League,Levski Sofia,Ludogorets,0-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,c6df9c959c8c,2026-12-03T23:00:00Z,Primera_Division_Uruguay,Liverpool Montevideo,Penarol,1-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,38289fe55d6f,2026-12-03T20:00:00Z,Premier_League,Tottenham,Fulham,1-1
+2026-12-04T06:11:25Z,2026-12-03,leagues,33aeaef02068,2026-12-03T18:00:00Z,Allsvenskan,Varbergs BoIS FC,Orgryte IS,1-1
+2026-12-04T06:11:25Z,2026-12-03,cups,56edb3496420,2026-12-03T20:00:00Z,KNVB_Beker_Netherlands,Ajax,Den Bosch,5-2
+2026-12-04T06:11:25Z,2026-12-03,cups,61b752057dae,2026-12-03T20:00:00Z,Copa_del_Rey_Spain,Amorebieta,Osasuna,0-3
+2026-12-04T06:11:25Z,2026-12-03,cups,a1727b9a5bee,2026-12-03T20:00:00Z,Copa_del_Rey_Spain,CD Coria,Malaga,0-2
+2026-12-04T06:11:25Z,2026-12-03,cups,946cf1070940,2026-12-03T17:45:00Z,KNVB_Beker_Netherlands,Emmen,Utrecht,2-5
+2026-12-04T06:11:25Z,2026-12-03,cups,519f9fda7102,2026-12-03T11:00:00Z,Polish_Cup,Górnik Łęczna,Wisla Plock,2-3
+2026-12-04T06:11:25Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Coppa_Italia,Juventus,Sassuolo,2-1
+2026-12-04T06:11:25Z,2026-12-03,cups,8b1ec222a5ba,2026-12-03T19:00:00Z,DBU_Pokalen_Denmark,Lyngby,FC Nordsjaelland,4-0
+2026-12-04T06:11:25Z,2026-12-03,cups,a825289c89cd,2026-12-03T16:00:00Z,Polish_Cup,Nieciecza,Jagiellonia,0-3
+2026-12-04T06:11:25Z,2026-12-03,cups,3aa8309fd5e1,2026-12-03T18:00:00Z,Copa_del_Rey_Spain,Real Ávila,Getafe,1-0
+2026-12-04T06:11:25Z,2026-12-03,cups,74692a41ee4d,2026-12-03T20:00:00Z,Copa_del_Rey_Spain,Real Jaén,Valencia,0-2
+2026-12-04T06:11:25Z,2026-12-03,cups,421d3ff2a499,2026-12-03T19:00:00Z,KNVB_Beker_Netherlands,Roda,RKAV Volendam,2-2
+2026-12-04T06:11:25Z,2026-12-03,cups,f2a506f4a6c4,2026-12-03T20:00:00Z,Copa_del_Rey_Spain,Zaragoza,Burgos,5-0
