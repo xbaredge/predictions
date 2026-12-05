@@ -15,3 +15,4 @@ published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradabl
 2026-12-02T06:15:57Z,2026-12-02,cups,a42d7254438e,2026-12-02T19:45:00Z,DFB_Pokal_Germany,VfL Bochum,FC Augsburg,DRAW,1,0.2018,4.955,3.68,min,-25.74,3.65,2026-11-29T21:42:10Z,8,VALUE SINGLE #5,v3/binary/published
 2026-12-02T06:20:56Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Serie_A_Brazil,Flamengo,Chapecoense-sc,HOME_WIN,1,0.7929,1.261,1.10,min,-12.78,1.08,2026-11-30T00:40:46Z,6,,v3/binary/published
 2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Coppa_Italia,Juventus,Sassuolo,HOME_WIN,1,0.7419,1.348,1.31,min,-2.81,1.31,2026-11-30T21:42:54Z,8,VALUE SINGLE #1,v3/binary/published
+2026-12-04T06:11:25Z,2026-12-04,leagues,e03a4df1ead2,2026-12-04T10:30:00Z,Bulgaria_First_League,Slavia Sofia,Botev Vratsa,HOME_WIN,1,0.3412,2.931,2.66,min,-9.24,2.43,2026-12-01T21:41:49Z,7,,v3/binary/published

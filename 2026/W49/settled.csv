@@ -15,3 +15,4 @@ settled_utc,run_date,comp,match_id,kickoff_utc,home,away,market,score,result,set
 2026-12-03T06:07:39Z,2026-12-02,cups,a42d7254438e,2026-12-02T19:45:00Z,VfL Bochum,FC Augsburg,DRAW,1-2,0,0,3.68,min,3.70,2026-12-02T15:02:32Z,8,-0.54
 2026-12-04T06:11:25Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Flamengo,Chapecoense-sc,HOME_WIN,0-0,0,0,1.10,min,1.07,2026-12-02T19:20:54Z,8,2.80
 2026-12-04T06:11:25Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,HOME_WIN,2-1,1,1,1.31,min,1.34,2026-12-03T15:02:08Z,8,-2.24
+2026-12-05T06:25:09Z,2026-12-04,leagues,e03a4df1ead2,2026-12-04T10:30:00Z,Slavia Sofia,Botev Vratsa,HOME_WIN,0-1,0,0,2.66,min,2.44,2026-12-04T07:42:19Z,9,9.02

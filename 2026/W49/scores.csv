@@ -47,3 +47,6 @@ published_utc,run_date,comp,match_id,kickoff_utc,home,away,scoreline,p,p_covered
 2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,2-0,0.1566,0.4069
 2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,3-0,0.1352,0.4069
 2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Juventus,Sassuolo,1-0,0.1151,0.4069
+2026-12-04T06:11:25Z,2026-12-04,leagues,e03a4df1ead2,2026-12-04T10:30:00Z,Slavia Sofia,Botev Vratsa,1-0,0.1486,0.3927
+2026-12-04T06:11:25Z,2026-12-04,leagues,e03a4df1ead2,2026-12-04T10:30:00Z,Slavia Sofia,Botev Vratsa,1-1,0.1247,0.3927
+2026-12-04T06:11:25Z,2026-12-04,leagues,e03a4df1ead2,2026-12-04T10:30:00Z,Slavia Sofia,Botev Vratsa,0-0,0.1194,0.3927
