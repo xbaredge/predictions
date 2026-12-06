@@ -16,3 +16,25 @@ published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradabl
 2026-12-02T06:20:56Z,2026-12-03,leagues,194f3811a41d,2026-12-03T00:30:00Z,Serie_A_Brazil,Flamengo,Chapecoense-sc,HOME_WIN,1,0.7929,1.261,1.10,min,-12.78,1.08,2026-11-30T00:40:46Z,6,,v3/binary/published
 2026-12-03T06:07:39Z,2026-12-03,cups,a4f1add21ee0,2026-12-03T20:00:00Z,Coppa_Italia,Juventus,Sassuolo,HOME_WIN,1,0.7419,1.348,1.31,min,-2.81,1.31,2026-11-30T21:42:54Z,8,VALUE SINGLE #1,v3/binary/published
 2026-12-04T06:11:25Z,2026-12-04,leagues,e03a4df1ead2,2026-12-04T10:30:00Z,Bulgaria_First_League,Slavia Sofia,Botev Vratsa,HOME_WIN,1,0.3412,2.931,2.66,min,-9.24,2.43,2026-12-01T21:41:49Z,7,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,11d606d5d508,2026-12-05T13:00:00Z,Israeli_Premier_League,Maccabi Tel Aviv,Ironi Tiberias,HOME_WIN,1,0.8110,1.233,1.12,min,-9.17,1.09,2026-12-02T21:41:13Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,47cbf275754d,2026-12-05T14:30:00Z,Germany_Bundesliga,Bayer Leverkusen,Borussia Mönchengladbach,OVER_2_5,1,0.7354,1.360,1.29,min,-5.13,1.30,2026-12-02T21:41:13Z,5,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,5cc1c0262406,2026-12-05T20:00:00Z,La_Liga,Barcelona,Celta Vigo,OVER_2_5,1,0.7347,1.361,1.26,min,-7.43,1.20,2026-12-02T21:41:13Z,5,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,345c7fcbf7f7,2026-12-05T14:30:00Z,Germany_Bundesliga,RB Leipzig,FSV Mainz 05,OVER_2_5,1,0.6960,1.437,1.32,min,-8.13,1.32,2026-12-02T21:41:13Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,988f34f9de67,2026-12-05T17:30:00Z,Germany_Bundesliga,Eintracht Frankfurt,Werder Bremen,OVER_2_5,1,0.6940,1.441,1.44,min,-0.06,1.41,2026-12-02T21:41:13Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,1dbb3da5e7bf,2026-12-05T14:30:00Z,Germany_Bundesliga,FC Augsburg,1. FC Köln,OVER_2_5,1,0.6218,1.608,1.43,min,-11.08,1.43,2026-12-02T21:41:13Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,ece001be1233,2026-12-05T15:00:00Z,Premier_League,Manchester United,Coventry,HOME_WIN,1,0.6016,1.662,1.54,min,-7.35,1.46,2026-12-02T21:41:13Z,8,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,121f35610a5d,2026-12-05T15:30:00Z,Eredivisie,Willem II,Feyenoord,UNDER_2_5,1,0.3592,2.784,3.00,min,7.76,3.20,2026-12-02T21:41:13Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,101a7640ecad,2026-12-05T20:00:00Z,Spanish_Segunda,Tenerife,Eldense,DRAW,1,0.3400,2.941,3.05,min,3.70,3.13,2026-12-02T21:41:13Z,8,VALUE SINGLE #8,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,6513d0aa2395,2026-12-05T15:00:00Z,Championship,Stoke City,QPR,DRAW,1,0.3103,3.223,3.09,min,-4.12,3.24,2026-12-02T21:41:13Z,8,VALUE SINGLE #9,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,a258c85825c7,2026-12-05T19:45:00Z,Ligue_2,Saint Etienne,Nancy,DRAW,1,0.2902,3.446,3.49,min,1.28,3.51,2026-12-02T21:41:13Z,8,VALUE SINGLE #10,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,44a2c793eb63,2026-12-05T15:00:00Z,Scottish_Championship,Partick,Dunfermline,DRAW,1,0.2889,3.461,3.26,min,-5.82,3.29,2026-12-02T21:41:13Z,7,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,fd7b3c13aa27,2026-12-05T19:00:00Z,Eredivisie,AZ Alkmaar,PSV Eindhoven,UPSET,1,0.2777,3.601,2.66,min,-26.13,,,,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,9f2ec8e36e3e,2026-12-05T13:00:00Z,La_Liga,Racing Santander,Deportivo La Coruna,DRAW,1,0.2763,3.619,3.65,min,0.85,3.70,2026-12-02T21:41:13Z,8,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,24c45126295c,2026-12-05T19:45:00Z,Ligue_1,Strasbourg,Lorient,DRAW,1,0.2728,3.666,3.38,min,-7.79,3.35,2026-12-02T21:41:13Z,8,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,9d152844b4a5,2026-12-05T12:00:00Z,Germany_2_Bundesliga,1. FC Nürnberg,VfL Bochum,AH_AWAY_+0_5,0,0.5505,1.817,1.72,mean,-5.31,1.72,2026-12-02T21:41:13Z,5,VALUE SINGLE #15,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,14b4c99890ea,2026-12-05T12:30:00Z,Championship,Watford,Millwall,DRAW,1,0.2649,3.775,3.40,min,-9.93,3.38,2026-12-02T21:41:13Z,8,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,9e98ebb856f0,2026-12-05T15:00:00Z,Scottish_Premiership,Motherwell,Kilmarnock,DRAW,1,0.2461,4.063,3.90,min,-4.02,4.12,2026-12-02T21:41:13Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,e6fa1c03e3f4,2026-12-05T14:30:00Z,Germany_Bundesliga,SC Freiburg,1899 Hoffenheim,UPSET,1,0.2404,4.160,3.82,min,-8.17,,,,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,leagues,4853201d6aa9,2026-12-05T15:00:00Z,Championship,Cardiff,Lincoln,DRAW,1,0.2214,4.517,4.12,min,-8.78,4.18,2026-12-02T21:41:13Z,8,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,cups,0a9de0b98c9d,2026-12-05T15:00:00Z,FA_Cup_England,Chesterfield,Cheltenham,OVER_2_5,1,0.5890,1.698,1.55,min,-8.71,1.59,2026-12-02T21:44:18Z,6,,v3/binary/published
+2026-12-05T06:25:09Z,2026-12-05,cups,dd1e8d262a82,2026-12-05T15:00:00Z,FA_Cup_England,Wigan,Barnsley,OVER_2_5,1,0.5528,1.809,1.58,min,-12.66,1.59,2026-12-02T21:44:18Z,6,,v3/binary/published
