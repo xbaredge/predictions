@@ -559,3 +559,6 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-07T06:07:07Z,2026-12-06,cups,8feaa70deb55,2026-12-06T19:00:00Z,Copa_do_Brasil,Gremio,Palmeiras,1-2
 2026-12-07T06:07:07Z,2026-12-06,cups,3512126fe057,2026-12-06T17:30:00Z,FA_Cup_England,Plymouth Parkway,Barnet,0-0
 2026-12-07T06:07:07Z,2026-12-06,cups,1a40f85def4f,2026-12-06T12:15:00Z,FA_Cup_England,Salisbury,Blackpool,0-3
+2026-12-08T06:09:25Z,2026-12-06,leagues,fe07f6e43c09,2026-12-06T23:30:00Z,Colombia_PrimeraA,Independiente Medellin,Atletico Nacional,2-0
+2026-12-08T06:09:25Z,2026-12-06,leagues,d9d8adc22400,2026-12-06T23:30:00Z,Colombia_PrimeraA,Once Caldas,Santa Fe,0-1
+2026-12-08T06:09:25Z,2026-12-06,leagues,3ae846246531,2026-12-06T23:30:00Z,MLS,Vancouver Whitecaps,San Jose Earthquakes,4-2
