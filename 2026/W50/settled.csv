@@ -1,3 +1,5 @@
 settled_utc,run_date,comp,match_id,kickoff_utc,home,away,market,score,result,settle_frac,price,price_basis,close_mean,close_mean_utc,close_books,clv_mean_pct
 2026-12-08T06:09:25Z,2026-12-07,leagues,2a5a8f2242d5,2026-12-07T17:30:00Z,Cordoba,Las Palmas,OVER_2_5,4-1,1,1,1.43,min,1.43,2026-12-07T11:42:03Z,6,0.00
 2026-12-08T06:09:25Z,2026-12-07,leagues,60f24ae8105e,2026-12-07T17:30:00Z,Venezia,Sassuolo,DRAW,2-1,0,0,3.35,min,3.33,2026-12-07T11:42:03Z,8,0.60
+2026-12-09T06:08:58Z,2026-12-08,cups,a2854208b479,2026-12-08T19:00:00Z,Huddersfield,Newcastle United U21,HOME_WIN,3-0,1,1,1.23,mean,1.23,2026-12-08T13:41:33Z,8,0.00
+2026-12-09T06:08:58Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Real Madrid W,Madrid CFF W,OVER_2_5,8-0,1,1,1.28,mean,1.25,2026-12-08T13:42:01Z,4,2.40

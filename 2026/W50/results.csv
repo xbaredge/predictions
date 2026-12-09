@@ -38,3 +38,44 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-08T06:09:25Z,2026-12-07,cups,322d1dfce4a4,2026-12-07T18:15:00Z,AFC_Champions_League_Elite,Esteghlal FC,Neftchi,1-1
 2026-12-08T06:09:25Z,2026-12-07,cups,3549c85975cd,2026-12-07T19:30:00Z,FA_Cup_England,Guiseley AFC,Notts County,2-4
 2026-12-08T06:09:25Z,2026-12-07,cups,000d8d5fc7e1,2026-12-07T13:45:00Z,AFC_Champions_League_Elite,Pakhtakor,Tractor Sazi,3-2
+2026-12-09T06:08:58Z,2026-12-08,leagues,9af42ac242c7,2026-12-08T14:00:00Z,Liga_Portugal_2,Amarante,AVS,1-1
+2026-12-09T06:08:58Z,2026-12-08,leagues,69875aad6dfd,2026-12-08T16:15:00Z,Serie_B_Italy,Ascoli,Juve Stabia,3-3
+2026-12-09T06:08:58Z,2026-12-08,leagues,41ab83fee08b,2026-12-08T11:30:00Z,Serie_B_Italy,Benevento,Padova,3-1
+2026-12-09T06:08:58Z,2026-12-08,leagues,b5c000182d5c,2026-12-08T20:00:00Z,Championship,Birmingham,Watford,3-3
+2026-12-09T06:08:58Z,2026-12-08,leagues,260d8e458cea,2026-12-08T19:45:00Z,Championship,Blackburn,Norwich,2-2
+2026-12-09T06:08:58Z,2026-12-08,leagues,c6703d9d7f89,2026-12-08T14:00:00Z,Serie_B_Italy,Carrarese,Pisa,2-0
+2026-12-09T06:08:58Z,2026-12-08,leagues,5b2406314cce,2026-12-08T13:30:00Z,Austrian_2_Liga,Floridsdorfer AC,Voitsberg,5-2
+2026-12-09T06:08:58Z,2026-12-08,leagues,82c422c2d64b,2026-12-08T19:45:00Z,Championship,Millwall,Sheffield Utd,2-2
+2026-12-09T06:08:58Z,2026-12-08,leagues,9500821ca038,2026-12-08T19:45:00Z,Championship,QPR,Wolves,0-1
+2026-12-09T06:08:58Z,2026-12-08,leagues,205fb64d2518,2026-12-08T18:30:00Z,Serie_B_Italy,Sampdoria,Modena,1-0
+2026-12-09T06:08:58Z,2026-12-08,leagues,9b9c99d23f44,2026-12-08T19:45:00Z,Championship,Swansea,Bolton,1-2
+2026-12-09T06:08:58Z,2026-12-08,leagues,1b5c8f93b9e7,2026-12-08T14:00:00Z,Serie_B_Italy,Vicenza Virtus,Mantova,1-4
+2026-12-09T06:08:58Z,2026-12-08,leagues,a314730f4749,2026-12-08T17:45:00Z,Eerste_Divisie,VVV Venlo,Waalwijk,0-3
+2026-12-09T06:08:58Z,2026-12-08,leagues,5a4cc79e4a58,2026-12-08T19:45:00Z,Championship,West Brom,Cardiff,1-1
+2026-12-09T06:08:58Z,2026-12-08,leagues,3b1c73b1b446,2026-12-08T20:00:00Z,Championship,West Ham,Middlesbrough,0-2
+2026-12-09T06:08:58Z,2026-12-08,leagues,337da5ce2cc7,2026-12-08T19:45:00Z,Championship,Wrexham,Charlton,2-0
+2026-12-09T06:08:58Z,2026-12-08,cups,bce41755650f,2026-12-08T19:00:00Z,EFL_Trophy_England,Accrington ST,Tranmere,0-3
+2026-12-09T06:08:58Z,2026-12-08,cups,dd595a50b025,2026-12-08T20:00:00Z,UEFA_Champions_League,AEK Athens FC,Galatasaray,3-3
+2026-12-09T06:08:58Z,2026-12-08,cups,4e2e3a5158a3,2026-12-08T18:15:00Z,AFC_Champions_League_Elite,Al-Ahli Jeddah,Shabab Al Ahli Dubai,4-0
+2026-12-09T06:08:58Z,2026-12-08,cups,e71a8932b788,2026-12-08T16:00:00Z,AFC_Champions_League_Elite,Al-Gharafa,Al-Nassr,1-3
+2026-12-09T06:08:58Z,2026-12-08,cups,73b6ed900f18,2026-12-08T20:00:00Z,UEFA_Champions_League,AS Roma,Sporting CP,0-0
+2026-12-09T06:08:58Z,2026-12-08,cups,278ffbbc7905,2026-12-08T20:00:00Z,UEFA_Champions_League,Aston Villa,Paris Saint Germain,1-1
+2026-12-09T06:08:58Z,2026-12-08,cups,e077055a4b71,2026-12-08T20:00:00Z,UEFA_Champions_League,Barcelona,Manchester City,2-1
+2026-12-09T06:08:58Z,2026-12-08,cups,cb5f7983e16d,2026-12-08T20:00:00Z,UEFA_Champions_League,Bayern München,Slavia Praha,3-5
+2026-12-09T06:08:58Z,2026-12-08,cups,57da3f544554,2026-12-08T19:30:00Z,EFL_Trophy_England,Bradford,Nottingham Forest U21,4-2
+2026-12-09T06:08:58Z,2026-12-08,cups,ccbb64f98c75,2026-12-08T19:00:00Z,EFL_Trophy_England,Cambridge United,Exeter City,1-0
+2026-12-09T06:08:58Z,2026-12-08,cups,415190796705,2026-12-08T19:00:00Z,EFL_Trophy_England,Chesterfield,Oldham,0-1
+2026-12-09T06:08:58Z,2026-12-08,cups,a2854208b479,2026-12-08T19:00:00Z,EFL_Trophy_England,Huddersfield,Newcastle United U21,3-0
+2026-12-09T06:08:58Z,2026-12-08,cups,5dc555f14a79,2026-12-08T20:00:00Z,UEFA_Champions_League,Manchester United,RB Leipzig,1-1
+2026-12-09T06:08:58Z,2026-12-08,cups,3358dcb04e04,2026-12-08T19:00:00Z,EFL_Trophy_England,Milton Keynes Dons,Chelsea U21,4-1
+2026-12-09T06:08:58Z,2026-12-08,cups,046716ae8656,2026-12-08T20:00:00Z,UEFA_Champions_League,Napoli,Club Brugge KV,2-1
+2026-12-09T06:08:58Z,2026-12-08,cups,2c58ee308343,2026-12-08T19:00:00Z,EFL_Trophy_England,Stevenage,Gillingham,4-2
+2026-12-09T06:08:58Z,2026-12-08,cups,34e22511e38c,2026-12-08T19:00:00Z,EFL_Trophy_England,Stockport County,Port Vale,4-1
+2026-12-09T06:08:58Z,2026-12-08,cups,71bedc9d5635,2026-12-08T17:45:00Z,UEFA_Champions_League,Viking,Feyenoord,3-2
+2026-12-09T06:08:58Z,2026-12-08,cups,9e97c6ad3253,2026-12-08T17:45:00Z,UEFA_Champions_League,Villarreal,Sabah FA,4-2
+2026-12-09T06:08:58Z,2026-12-08,cups,23aa62bfadf4,2026-12-08T19:00:00Z,EFL_Trophy_England,Wigan,Doncaster,0-2
+2026-12-09T06:08:58Z,2026-12-08,women,42ef2aa9c590,2026-12-08T11:00:00Z,Primera_Division_Femenina,Athletic Club W,Deportivo Alavés W,2-2
+2026-12-09T06:08:58Z,2026-12-08,women,63c946c4ff6e,2026-12-08T15:00:00Z,Primera_Division_Femenina,Atletico Madrid W,Granad. Tenerife W,1-0
+2026-12-09T06:08:58Z,2026-12-08,women,b8745e0d8acf,2026-12-08T17:00:00Z,Primera_Division_Femenina,Barcelona W,Espanyol W,4-1
+2026-12-09T06:08:58Z,2026-12-08,women,0de018542316,2026-12-08T12:00:00Z,Primera_Division_Femenina,FC Levante Badalona W,Valencia W,3-2
+2026-12-09T06:08:58Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Primera_Division_Femenina,Real Madrid W,Madrid CFF W,8-0

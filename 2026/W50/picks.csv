@@ -1,3 +1,6 @@
 published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradable,model_p,model_fair_odds,price,price_basis,edge_pct,open_mean,open_mean_utc,open_books,combinations,model
 2026-12-07T06:07:07Z,2026-12-07,leagues,2a5a8f2242d5,2026-12-07T17:30:00Z,Spanish_Segunda,Cordoba,Las Palmas,OVER_2_5,1,0.6547,1.527,1.43,min,-6.38,1.48,2026-12-04T21:07:33Z,6,,v3/binary/published
 2026-12-07T06:07:07Z,2026-12-07,leagues,60f24ae8105e,2026-12-07T17:30:00Z,Serie_A_Italy,Venezia,Sassuolo,DRAW,1,0.2771,3.609,3.35,min,-7.17,3.45,2026-12-04T21:07:33Z,8,VALUE SINGLE #2,v3/binary/published
+2026-12-08T06:09:25Z,2026-12-08,cups,a2854208b479,2026-12-08T19:00:00Z,EFL_Trophy_England,Huddersfield,Newcastle United U21,HOME_WIN,1,0.7748,1.291,1.23,mean,-4.70,1.28,2026-12-06T03:44:46Z,3,,v3/binary/published
+2026-12-08T06:09:25Z,2026-12-08,women,b8745e0d8acf,2026-12-08T17:00:00Z,Primera_Division_Femenina,Barcelona W,Espanyol W,ASIAN_OVER_2_0,0,0.8060,1.241,,,,,,,,v3/binary/published
+2026-12-08T06:09:25Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Primera_Division_Femenina,Real Madrid W,Madrid CFF W,OVER_2_5,1,0.6680,1.497,1.28,mean,-14.50,1.27,2026-12-07T21:07:00Z,4,,v3/binary/published
