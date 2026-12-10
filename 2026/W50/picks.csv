@@ -4,3 +4,5 @@ published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradabl
 2026-12-08T06:09:25Z,2026-12-08,cups,a2854208b479,2026-12-08T19:00:00Z,EFL_Trophy_England,Huddersfield,Newcastle United U21,HOME_WIN,1,0.7748,1.291,1.23,mean,-4.70,1.28,2026-12-06T03:44:46Z,3,,v3/binary/published
 2026-12-08T06:09:25Z,2026-12-08,women,b8745e0d8acf,2026-12-08T17:00:00Z,Primera_Division_Femenina,Barcelona W,Espanyol W,ASIAN_OVER_2_0,0,0.8060,1.241,,,,,,,,v3/binary/published
 2026-12-08T06:09:25Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Primera_Division_Femenina,Real Madrid W,Madrid CFF W,OVER_2_5,1,0.6680,1.497,1.28,mean,-14.50,1.27,2026-12-07T21:07:00Z,4,,v3/binary/published
+2026-12-09T06:08:58Z,2026-12-09,leagues,bcfbd99aeefd,2026-12-09T19:00:00Z,Serie_B_Italy,Catanzaro,Virtus Entella,DRAW,1,0.3063,3.265,3.24,min,-0.76,3.15,2026-12-05T21:06:21Z,4,VALUE SINGLE #1,v3/binary/published
+2026-12-09T06:08:58Z,2026-12-09,leagues,4d3bca526393,2026-12-09T19:00:00Z,Serie_B_Italy,Empoli,Sudtirol,DRAW,1,0.2904,3.444,3.11,min,-9.69,3.18,2026-12-07T03:40:52Z,5,VALUE SINGLE #2,v3/binary/published

@@ -14,3 +14,9 @@ published_utc,run_date,comp,match_id,kickoff_utc,home,away,scoreline,p,p_covered
 2026-12-08T06:09:25Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Real Madrid W,Madrid CFF W,3-0,0.0798,0.2227
 2026-12-08T06:09:25Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Real Madrid W,Madrid CFF W,4-0,0.0726,0.2227
 2026-12-08T06:09:25Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Real Madrid W,Madrid CFF W,3-1,0.0703,0.2227
+2026-12-09T06:08:58Z,2026-12-09,leagues,bcfbd99aeefd,2026-12-09T19:00:00Z,Catanzaro,Virtus Entella,1-1,0.1234,0.3566
+2026-12-09T06:08:58Z,2026-12-09,leagues,bcfbd99aeefd,2026-12-09T19:00:00Z,Catanzaro,Virtus Entella,1-0,0.1203,0.3566
+2026-12-09T06:08:58Z,2026-12-09,leagues,bcfbd99aeefd,2026-12-09T19:00:00Z,Catanzaro,Virtus Entella,2-0,0.1129,0.3566
+2026-12-09T06:08:58Z,2026-12-09,leagues,4d3bca526393,2026-12-09T19:00:00Z,Empoli,Sudtirol,1-1,0.1372,0.3163
+2026-12-09T06:08:58Z,2026-12-09,leagues,4d3bca526393,2026-12-09T19:00:00Z,Empoli,Sudtirol,1-0,0.0915,0.3163
+2026-12-09T06:08:58Z,2026-12-09,leagues,4d3bca526393,2026-12-09T19:00:00Z,Empoli,Sudtirol,2-1,0.0876,0.3163

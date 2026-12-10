@@ -79,3 +79,41 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-09T06:08:58Z,2026-12-08,women,b8745e0d8acf,2026-12-08T17:00:00Z,Primera_Division_Femenina,Barcelona W,Espanyol W,4-1
 2026-12-09T06:08:58Z,2026-12-08,women,0de018542316,2026-12-08T12:00:00Z,Primera_Division_Femenina,FC Levante Badalona W,Valencia W,3-2
 2026-12-09T06:08:58Z,2026-12-08,women,34f943d8d5d3,2026-12-08T18:00:00Z,Primera_Division_Femenina,Real Madrid W,Madrid CFF W,8-0
+2026-12-10T06:07:34Z,2026-12-09,leagues,5c81d8de9437,2026-12-09T01:15:00Z,Colombia_PrimeraA,America de Cali,Bucaramanga,1-2
+2026-12-10T06:07:34Z,2026-12-09,leagues,b5c51f570ec1,2026-12-09T01:15:00Z,Colombia_PrimeraA,Millonarios,Deportivo Cali,2-2
+2026-12-10T06:07:34Z,2026-12-09,leagues,fe96e59490fd,2026-12-09T19:00:00Z,Serie_B_Italy,Arezzo,Cesena,2-1
+2026-12-10T06:07:34Z,2026-12-09,leagues,b7300ec60c00,2026-12-09T20:00:00Z,Spanish_Segunda,Castellón,Eibar,2-0
+2026-12-10T06:07:34Z,2026-12-09,leagues,bcfbd99aeefd,2026-12-09T19:00:00Z,Serie_B_Italy,Catanzaro,Virtus Entella,3-1
+2026-12-10T06:07:34Z,2026-12-09,leagues,8d81326a6d0c,2026-12-09T19:45:00Z,Championship,Derby,Bristol City,3-0
+2026-12-10T06:07:34Z,2026-12-09,leagues,4d3bca526393,2026-12-09T19:00:00Z,Serie_B_Italy,Empoli,Sudtirol,0-2
+2026-12-10T06:07:34Z,2026-12-09,leagues,8988db94705a,2026-12-09T20:00:00Z,Spanish_Segunda,FC Andorra,Mallorca,1-0
+2026-12-10T06:07:34Z,2026-12-09,leagues,ed04f14c5881,2026-12-09T20:00:00Z,Spanish_Segunda,Granada CF,Tenerife,0-2
+2026-12-10T06:07:34Z,2026-12-09,leagues,f0d9281273ee,2026-12-09T18:00:00Z,Serie_B_Italy,Hellas Verona,Avellino,1-0
+2026-12-10T06:07:34Z,2026-12-09,leagues,29b247c55870,2026-12-09T19:45:00Z,Championship,Lincoln,Stoke City,2-0
+2026-12-10T06:07:34Z,2026-12-09,leagues,7d184e186d4a,2026-12-09T19:00:00Z,Serie_B_Italy,Palermo,Cremonese,2-2
+2026-12-10T06:07:34Z,2026-12-09,leagues,334bbe6e42dd,2026-12-09T19:45:00Z,Championship,Preston,Portsmouth,0-1
+2026-12-10T06:07:34Z,2026-12-09,leagues,efa088202de5,2026-12-09T19:00:00Z,La_Liga,Rayo Vallecano,Athletic Club,0-5
+2026-12-10T06:07:34Z,2026-12-09,leagues,3893d1c0655f,2026-12-09T20:00:00Z,Championship,Southampton,Burnley,1-1
+2026-12-10T06:07:34Z,2026-12-09,cups,1761c4a70d97,2026-12-09T20:00:00Z,UEFA_Champions_League,Arsenal,Real Madrid,2-4
+2026-12-10T06:07:34Z,2026-12-09,cups,57f1ffd57773,2026-12-09T20:00:00Z,UEFA_Champions_League,Borussia Dortmund,Inter,2-1
+2026-12-10T06:07:34Z,2026-12-09,cups,540b33a632fb,2026-12-09T09:00:00Z,Emperor_Cup_Japan,Gamba Osaka,Urawa,1-1
+2026-12-10T06:07:34Z,2026-12-09,cups,8bb28c3039d5,2026-12-09T14:00:00Z,Polish_Cup,Gornik Zabrze,Avia Świdnik,1-1
+2026-12-10T06:07:34Z,2026-12-09,cups,42f3780a0e7e,2026-12-09T10:00:00Z,Emperor_Cup_Japan,Kashima,Cerezo Osaka,2-0
+2026-12-10T06:07:34Z,2026-12-09,cups,82f6d54e3c3f,2026-12-09T10:00:00Z,Emperor_Cup_Japan,Kashiwa Reysol,Fagiano Okayama,3-0
+2026-12-10T06:07:34Z,2026-12-09,cups,2e3d4aa395bf,2026-12-09T10:00:00Z,Emperor_Cup_Japan,Kawasaki Frontale,Yokohama F. Marinos,0-4
+2026-12-10T06:07:34Z,2026-12-09,cups,456e0534c2d4,2026-12-09T10:00:00Z,Emperor_Cup_Japan,Kyoto Sanga,Sanfrecce Hiroshima,1-2
+2026-12-10T06:07:34Z,2026-12-09,cups,f5ad54772d99,2026-12-09T20:00:00Z,UEFA_Champions_League,Lask Linz,Fenerbahçe,2-2
+2026-12-10T06:07:34Z,2026-12-09,cups,624ccdf7f5cc,2026-12-09T20:00:00Z,UEFA_Champions_League,Lens,Bodo/Glimt,4-0
+2026-12-10T06:07:34Z,2026-12-09,cups,6978e1db81b5,2026-12-09T20:00:00Z,UEFA_Champions_League,Liverpool,FC Porto,1-2
+2026-12-10T06:07:34Z,2026-12-09,cups,099c21ab3263,2026-12-09T09:30:00Z,Emperor_Cup_Japan,Machida Zelvia,Tokyo Verdy,3-2
+2026-12-10T06:07:34Z,2026-12-09,cups,168be245cb28,2026-12-09T19:00:00Z,EFL_Trophy_England,Plymouth,Peterborough,3-3
+2026-12-10T06:07:34Z,2026-12-09,cups,7b6c5fffe8f5,2026-12-09T20:00:00Z,UEFA_Champions_League,PSV Eindhoven,Atletico Madrid,1-1
+2026-12-10T06:07:34Z,2026-12-09,cups,d8f362c8b936,2026-12-09T17:45:00Z,UEFA_Champions_League,Real Betis,Como,0-0
+2026-12-10T06:07:34Z,2026-12-09,cups,d85d13a52cd5,2026-12-09T11:00:00Z,Polish_Cup,Siarka Tarnobrzeg,Stal Rzeszów,3-0
+2026-12-10T06:07:34Z,2026-12-09,cups,0395ecbe5c2e,2026-12-09T17:45:00Z,UEFA_Champions_League,Slovan Bratislava,Shakhtar Donetsk,0-3
+2026-12-10T06:07:34Z,2026-12-09,cups,67e1c3717eee,2026-12-09T20:00:00Z,UEFA_Champions_League,VfB Stuttgart,Lille,0-1
+2026-12-10T06:07:34Z,2026-12-09,cups,76131b3b7303,2026-12-09T10:00:00Z,Emperor_Cup_Japan,Vissel Kobe,Shimizu S-pulse,1-1
+2026-12-10T06:07:34Z,2026-12-09,cups,01ac900188ae,2026-12-09T10:00:00Z,Emperor_Cup_Japan,Yokohama FC,FC Tokyo,1-1
+2026-12-10T06:07:34Z,2026-12-09,women,205a55196da4,2026-12-09T17:00:00Z,Primera_Division_Femenina,Deportivo de La Coruña W,Real Sociedad W,2-2
+2026-12-10T06:07:34Z,2026-12-09,women,f1e5b452fe10,2026-12-09T18:00:00Z,Primera_Division_Femenina,Eibar W,Edf Logrono W,0-1
+2026-12-10T06:07:34Z,2026-12-09,women,88e0f297bd87,2026-12-09T19:00:00Z,Primera_Division_Femenina,Sevilla W,Granada,1-0
