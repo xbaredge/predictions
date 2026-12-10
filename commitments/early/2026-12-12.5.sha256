@@ -1,0 +1,4 @@
+# Early picks kicking off on 2026-12-12 (UTC), batch 5, committed 2026-12-10T07:46:54Z, before any of them
+# kicked off. The rows are released to early.csv in that date's week folder once its matches are
+# final; each row carries its batch and a random salt. Until then this hash is the whole public record.
+1a4f5306761ea3e017fc66622e17571199b574ca1d98b67c2dafb5b670f6e90c  early  2
