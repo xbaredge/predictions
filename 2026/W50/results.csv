@@ -117,3 +117,44 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-10T06:07:34Z,2026-12-09,women,205a55196da4,2026-12-09T17:00:00Z,Primera_Division_Femenina,Deportivo de La Coruña W,Real Sociedad W,2-2
 2026-12-10T06:07:34Z,2026-12-09,women,f1e5b452fe10,2026-12-09T18:00:00Z,Primera_Division_Femenina,Eibar W,Edf Logrono W,0-1
 2026-12-10T06:07:34Z,2026-12-09,women,88e0f297bd87,2026-12-09T19:00:00Z,Primera_Division_Femenina,Sevilla W,Granada,1-0
+2026-12-11T06:10:26Z,2026-12-10,leagues,da51ffe6cd31,2026-12-10T00:30:00Z,Colombia_PrimeraA,Atletico Nacional,Once Caldas,2-2
+2026-12-11T06:10:26Z,2026-12-10,leagues,8199cf59437f,2026-12-10T00:30:00Z,Colombia_PrimeraA,Santa Fe,Independiente Medellin,2-0
+2026-12-11T06:10:26Z,2026-12-10,leagues,0ba23465a94f,2026-12-10T12:30:00Z,Saudi_Pro_League,Abha,Al Riyadh,0-0
+2026-12-11T06:10:26Z,2026-12-10,leagues,da8517c4e962,2026-12-10T17:30:00Z,Saudi_Pro_League,Al Diriyah,Al-Fayha,1-1
+2026-12-11T06:10:26Z,2026-12-10,leagues,7cf6e837e686,2026-12-10T14:45:00Z,Saudi_Pro_League,Al-Faisaly FC,Al Khaleej Saihat,3-1
+2026-12-11T06:10:26Z,2026-12-10,leagues,26803e1f7726,2026-12-10T20:00:00Z,League_One,Leicester,Sheffield Wednesday,2-0
+2026-12-11T06:10:26Z,2026-12-10,leagues,c510cec9d0aa,2026-12-10T19:45:00Z,Championnat_National,Orleans,Caen,4-2
+2026-12-11T06:10:26Z,2026-12-10,leagues,9a6dce3b3591,2026-12-10T12:00:00Z,Serbia_SuperLiga,Radnicki 1923,FK Partizan,1-3
+2026-12-11T06:10:26Z,2026-12-10,leagues,4b43835fb5ce,2026-12-10T17:00:00Z,Polish_2_Liga,Zawisza Bydgoszcz,Tychy 71,0-2
+2026-12-11T06:10:26Z,2026-12-10,cups,8ede391d96ab,2026-12-10T20:00:00Z,UEFA_Europa_Conference_League,Aarhus,Twente,1-0
+2026-12-11T06:10:26Z,2026-12-10,cups,9970d671e756,2026-12-10T20:00:00Z,UEFA_Europa_League,AC Milan,Sunderland,3-0
+2026-12-11T06:10:26Z,2026-12-10,cups,8f74a654c584,2026-12-10T17:45:00Z,UEFA_Europa_League,Anderlecht,1899 Hoffenheim,1-4
+2026-12-11T06:10:26Z,2026-12-10,cups,6413ca6b1a6c,2026-12-10T17:45:00Z,UEFA_Europa_League,Ararat-Armenia,NEC Nijmegen,2-3
+2026-12-11T06:10:26Z,2026-12-10,cups,8654c80ada48,2026-12-10T17:45:00Z,UEFA_Europa_League,AZ Alkmaar,Sturm Graz,1-0
+2026-12-11T06:10:26Z,2026-12-10,cups,964b26db2007,2026-12-10T20:00:00Z,UEFA_Europa_League,Bayer Leverkusen,Beşiktaş,4-0
+2026-12-11T06:10:26Z,2026-12-10,cups,4167587e0149,2026-12-10T20:00:00Z,UEFA_Europa_League,Benfica,OFI,6-1
+2026-12-11T06:10:26Z,2026-12-10,cups,14677932ab49,2026-12-10T20:00:00Z,UEFA_Europa_League,Bournemouth,Plzen,2-3
+2026-12-11T06:10:26Z,2026-12-10,cups,037a61b0c4a4,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,Brann,SC Braga,1-0
+2026-12-11T06:10:26Z,2026-12-10,cups,8fdb0158cc93,2026-12-10T20:00:00Z,UEFA_Europa_Conference_League,Brighton,Monaco,2-2
+2026-12-11T06:10:26Z,2026-12-10,cups,c646c0448340,2026-12-10T17:45:00Z,UEFA_Europa_League,Celje,Olympiakos Piraeus,1-1
+2026-12-11T06:10:26Z,2026-12-10,cups,e8236efa0756,2026-12-10T20:00:00Z,UEFA_Europa_Conference_League,Egnatia Rrogozhinë,Kauno Žalgiris,3-1
+2026-12-11T06:10:26Z,2026-12-10,cups,8a7460613ed0,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,FC Copenhagen,FC Lugano,1-1
+2026-12-11T06:10:26Z,2026-12-10,cups,591ac73d48c5,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,Getafe,Inter Club d'Escaldes,4-1
+2026-12-11T06:10:26Z,2026-12-10,cups,d411d61455e6,2026-12-10T17:45:00Z,UEFA_Europa_League,Hapoel Beer Sheva,Juventus,1-5
+2026-12-11T06:10:26Z,2026-12-10,cups,c32a3a9d6c9a,2026-12-10T20:00:00Z,UEFA_Europa_Conference_League,Heart Of Midlothian,Borac Banja Luka,1-0
+2026-12-11T06:10:26Z,2026-12-10,cups,24e3adf718f7,2026-12-10T20:00:00Z,UEFA_Europa_Conference_League,HNK Hajduk Split,FC Nordsjaelland,0-4
+2026-12-11T06:10:26Z,2026-12-10,cups,40513978e74f,2026-12-10T17:45:00Z,UEFA_Europa_League,Jagiellonia,Crystal Palace,2-2
+2026-12-11T06:10:26Z,2026-12-10,cups,b430da05a7f9,2026-12-10T15:30:00Z,UEFA_Europa_Conference_League,Kairat Almaty,Universitatea Craiova,0-3
+2026-12-11T06:10:26Z,2026-12-10,cups,41882aaff957,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,KuPS,CSKA Sofia,0-1
+2026-12-11T06:10:26Z,2026-12-10,cups,62307f7fc762,2026-12-10T20:00:00Z,UEFA_Europa_League,Lech Poznan,Ferencvarosi TC,2-1
+2026-12-11T06:10:26Z,2026-12-10,cups,045eeb848212,2026-12-10T20:00:00Z,UEFA_Europa_League,Levski Sofia,Lillestrom,3-3
+2026-12-11T06:10:26Z,2026-12-10,cups,43f972be9b0a,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,Lincoln Red Imps FC,FC Midtjylland,0-4
+2026-12-11T06:10:26Z,2026-12-10,cups,2601eba0be27,2026-12-10T20:00:00Z,UEFA_Europa_League,Lyon,Union St. Gilloise,2-2
+2026-12-11T06:10:26Z,2026-12-10,cups,335a96f5765c,2026-12-10T17:45:00Z,UEFA_Europa_League,Marseille,Celta Vigo,1-1
+2026-12-11T06:10:26Z,2026-12-10,cups,eb52e70f9e1c,2026-12-10T17:45:00Z,UEFA_Europa_League,Omonia Nicosia,Celtic,2-3
+2026-12-11T06:10:26Z,2026-12-10,cups,c24b644ccb47,2026-12-10T20:00:00Z,UEFA_Europa_League,Real Sociedad,Torreense,3-2
+2026-12-11T06:10:26Z,2026-12-10,cups,d195d006c54a,2026-12-10T20:00:00Z,UEFA_Europa_League,Red Bull Salzburg,Sparta Praha,1-0
+2026-12-11T06:10:26Z,2026-12-10,cups,e5c6a9ca330f,2026-12-10T17:45:00Z,UEFA_Europa_League,Rennes,Dinamo Zagreb,2-1
+2026-12-11T06:10:26Z,2026-12-10,cups,908640de2457,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,Riga,Atalanta,1-6
+2026-12-11T06:10:26Z,2026-12-10,cups,e4b269b6201a,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,SC Freiburg,Panathinaikos,2-1
+2026-12-11T06:10:26Z,2026-12-10,cups,8bdc534160b5,2026-12-10T17:45:00Z,UEFA_Europa_Conference_League,Trabzonspor,FK Jablonec,2-0
