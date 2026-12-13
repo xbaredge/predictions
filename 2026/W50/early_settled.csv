@@ -157,3 +157,4 @@ settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,po
 2026-12-13T00:46:34Z,2026-12-12.14,leagues,121eff1b3f3b,2026-12-12T17:00:00Z,FC ST. Gallen,FC Vaduz,FC ST. Gallen -0.5,1.52,1.48,4,2026-12-12T11:40:43Z,1.48,4,2026-12-12T11:40:43Z,0.00,1-2,Missed,0
 2026-12-13T00:46:34Z,2026-12-12.14,leagues,520c4ac0d1b0,2026-12-12T19:45:00Z,SK Beveren,Cercle Brugge,Cercle Brugge +0.25,1.73,1.68,6,2026-12-12T11:40:43Z,1.63,6,2026-12-12T17:00:53Z,3.07,3-0,Missed,0
 2026-12-13T00:46:34Z,2026-12-12.14,leagues,059a61467a10,2026-12-12T19:45:00Z,Zulte Waregem,Standard Liege,Zulte Waregem +0.75,1.36,1.31,4,2026-12-12T11:40:43Z,1.29,4,2026-12-12T17:00:53Z,1.55,4-2,Landed,1
+2026-12-13T03:45:25Z,2026-12-12.3,leagues,6682449befda,2026-12-12T21:00:00Z,River Plate,Rosario Central,River Plate +0.5,1.28,1.26,3,2026-12-09T21:05:52Z,2.70,4,2026-12-12T17:00:53Z,-53.33,0-0,Landed,1
