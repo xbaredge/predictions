@@ -1,0 +1,2 @@
+published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,model,p_HOME_WIN,p_DRAW,p_AWAY_WIN,p_OVER_1_5,p_OVER_2_5,p_UNDER_2_5,p_UNDER_3_5,p_BTTS,p_GOALS_1_3,p_GOALS_2_3,p_UPSET,backed
+2026-12-13T06:26:12Z,2026-12-14,leagues,63b31f4f54d9,2026-12-14T02:07:00Z,Liga_MX,Guadalajara Chivas,Cruz Azul,v3/binary/published,0.4140,0.2860,0.3000,0.7674,0.5522,0.4573,0.6963,0.6226,0.6580,0.4734,0.3211,
