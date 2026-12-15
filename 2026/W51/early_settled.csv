@@ -1,0 +1,8 @@
+settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,post_books,post_mean_utc,last_mean,last_books,last_mean_utc,clv_mean_pct,score,result,settle_frac
+2026-12-15T00:49:05Z,2026-12-14.1,leagues,f2fe67c41c22,2026-12-14T19:45:00Z,Sochaux,Montpellier,Montpellier +0.5,1.33,1.29,3,2026-12-11T21:06:21Z,1.30,3,2026-12-14T15:00:30Z,-0.77,0-0,Landed,1
+2026-12-15T00:49:05Z,2026-12-14.2,leagues,63b31f4f54d9,2026-12-14T02:07:00Z,Guadalajara Chivas,Cruz Azul,Guadalajara Chivas +0.5,1.40,1.36,4,2026-12-12T03:40:53Z,1.35,4,2026-12-13T21:06:49Z,0.74,1-0,Landed,1
+2026-12-15T00:49:05Z,2026-12-14.3,leagues,836ac2689b1b,2026-12-14T17:00:00Z,Kifisia,OFI,Kifisia +0.5,1.33,1.30,3,2026-12-12T21:05:33Z,1.28,3,2026-12-14T11:42:01Z,1.56,2-2,Landed,1
+2026-12-15T00:49:05Z,2026-12-14.4,leagues,8e9fe7b89108,2026-12-14T18:00:00Z,Hapoel Haifa,Hapoel Beer Sheva,Hapoel Beer Sheva -0,1.33,1.29,5,2026-12-13T21:06:49Z,1.29,5,2026-12-14T15:00:30Z,0.00,1-3,Landed,1
+2026-12-15T00:49:05Z,2026-12-14.5,leagues,5e88b3ce8a4c,2026-12-14T17:00:00Z,NK Lokomotiva Zagreb,Dinamo Zagreb,Dinamo Zagreb -1,1.38,1.30,4,2026-12-14T07:41:22Z,1.29,4,2026-12-14T11:42:01Z,0.78,0-4,Landed,1
+2026-12-15T00:49:05Z,2026-12-14.5,leagues,f8870b1bbfb2,2026-12-14T18:30:00Z,Beitar Jerusalem,Hapoel Tel Aviv,Hapoel Tel Aviv +0.25,1.55,1.47,5,2026-12-14T07:41:22Z,1.46,5,2026-12-14T15:00:30Z,0.68,1-0,Missed,0
+2026-12-15T00:49:05Z,2026-12-14.6,leagues,e4cc54e7f0b5,2026-12-14T18:30:00Z,Ferencvarosi TC,Puskas Academy,Ferencvarosi TC -0.5,1.47,1.45,4,2026-12-14T15:00:30Z,1.45,4,2026-12-14T15:00:30Z,0.00,1-0,Landed,1
