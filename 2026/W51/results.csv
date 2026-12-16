@@ -25,3 +25,21 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-15T06:10:13Z,2026-12-14,leagues,26faa1638e5b,2026-12-14T17:00:00Z,1_Lig_Turkey,Vanspor FK,Esenler Erokspor,0-2
 2026-12-15T06:10:13Z,2026-12-14,cups,0ab28d0c5840,2026-12-14T18:00:00Z,DBU_Pokalen_Denmark,FC Nordsjaelland,Lyngby,2-3
 2026-12-15T06:10:13Z,2026-12-14,women,62d88a77a5a0,2026-12-14T17:00:00Z,Frauen_Bundesliga,Bayer Leverkusen W,FC Koln W,1-1
+2026-12-16T06:17:02Z,2026-12-14,leagues,737ff03efa13,2026-12-14T20:45:00Z,Liga_Portugal_2,Chaves,FC Porto B,0-1
+2026-12-16T06:17:02Z,2026-12-15,leagues,3aa472d9c461,2026-12-15T08:30:00Z,Australian_A_League,Adelaide United,Brisbane Roar,0-1
+2026-12-16T06:17:02Z,2026-12-15,leagues,e1decf745bd9,2026-12-15T17:30:00Z,Saudi_Pro_League,Al-Ahli Jeddah,Al-Ettifaq,3-1
+2026-12-16T06:17:02Z,2026-12-15,leagues,b1490fb90a33,2026-12-15T14:50:00Z,Saudi_Pro_League,Al-Hazm,Al-Qadisiyah FC,1-6
+2026-12-16T06:17:02Z,2026-12-15,leagues,50f82bd584dd,2026-12-15T19:45:00Z,League_One,Barnsley,Milton Keynes Dons,1-1
+2026-12-16T06:17:02Z,2026-12-15,leagues,0242f3744a88,2026-12-15T19:45:00Z,League_Two,Colchester,Port Vale,2-1
+2026-12-16T06:17:02Z,2026-12-15,leagues,f3f56a909d40,2026-12-15T19:45:00Z,Scottish_League_One,Cove Rangers,East Kilbride,1-2
+2026-12-16T06:17:02Z,2026-12-15,leagues,f8c2c0192606,2026-12-15T19:45:00Z,League_One,Doncaster,Oxford United,1-0
+2026-12-16T06:17:02Z,2026-12-15,leagues,1b80d8577576,2026-12-15T19:45:00Z,Scottish_Championship,Dunfermline,Morton,1-0
+2026-12-16T06:17:02Z,2026-12-15,leagues,4f5707bbf7f5,2026-12-15T19:45:00Z,League_One,Peterborough,Notts County,1-4
+2026-12-16T06:17:02Z,2026-12-15,leagues,41b777b7fda1,2026-12-15T19:45:00Z,Scottish_League_Two,Spartans,Dumbarton,3-2
+2026-12-16T06:17:02Z,2026-12-15,cups,bf33672a208f,2026-12-15T20:00:00Z,Copa_del_Rey_Spain,Antequera,Villarreal,1-1
+2026-12-16T06:17:02Z,2026-12-15,cups,c91f8c2752aa,2026-12-15T20:00:00Z,Coppa_Italia,Bologna,Palermo,1-1
+2026-12-16T06:17:02Z,2026-12-15,cups,63570465fdb7,2026-12-15T18:00:00Z,Copa_del_Rey_Spain,Europa Fc,Malaga,1-0
+2026-12-16T06:17:02Z,2026-12-15,cups,fab0f63b100c,2026-12-15T20:00:00Z,Copa_del_Rey_Spain,FC Cartagena,Sevilla,1-1
+2026-12-16T06:17:02Z,2026-12-15,cups,3a61b591dde3,2026-12-15T20:00:00Z,EFL_Cup_England,Manchester City,Bradford,5-0
+2026-12-16T06:17:02Z,2026-12-15,cups,69d384d08d08,2026-12-15T18:00:00Z,Copa_del_Rey_Spain,Zamora,Real Betis,0-3
+2026-12-16T06:17:02Z,2026-12-15,cups,3640734a761b,2026-12-15T20:00:00Z,Copa_del_Rey_Spain,Zaragoza,Barcelona,0-3
