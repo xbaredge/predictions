@@ -7,3 +7,11 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-14.5,2026-12-14T07:49:23Z,2026-12-14T07:47:32Z,leagues,5e88b3ce8a4c,2026-12-14T17:00:00Z,Croatia_HNL,NK Lokomotiva Zagreb,Dinamo Zagreb,Dinamo Zagreb -1,1.38,,526534ac90cc5621e90afe3981542c80
 2026-12-14.5,2026-12-14T07:49:23Z,2026-12-14T07:47:32Z,leagues,f8870b1bbfb2,2026-12-14T18:30:00Z,Israeli_Premier_League,Beitar Jerusalem,Hapoel Tel Aviv,Hapoel Tel Aviv +0.25,1.55,,9c421b975af3a11fe2096ddebece38fb
 2026-12-14.6,2026-12-14T15:06:24Z,2026-12-14T15:04:38Z,leagues,e4cc54e7f0b5,2026-12-14T18:30:00Z,Hungarian_NB_I,Ferencvarosi TC,Puskas Academy,Ferencvarosi TC -0.5,1.47,,cf878184938271d6e36f4e75e114a51a
+2026-12-15.1,2026-12-12T21:14:23Z,2026-12-12T21:13:26Z,leagues,e1decf745bd9,2026-12-15T17:30:00Z,Saudi_Pro_League,Al-Ahli Jeddah,Al-Ettifaq,Al-Ahli Jeddah -0.5,1.39,,0d9a7bb296e358699ab6bc408cb0d00a
+2026-12-15.1,2026-12-12T21:14:23Z,2026-12-12T21:13:28Z,cups,3a61b591dde3,2026-12-15T20:00:00Z,EFL_Cup_England,Manchester City,Bradford,Manchester City -2.25,1.69,,62819473c22f685c066fe48d041e6a78
+2026-12-15.2,2026-12-13T03:45:25Z,2026-12-13T03:44:39Z,leagues,0242f3744a88,2026-12-15T19:45:00Z,League_Two,Colchester,Port Vale,Port Vale +0.5,1.45,1,626d12a6c3b4e4997d0b98a98fb35570
+2026-12-15.3,2026-12-14T11:48:12Z,2026-12-14T11:46:25Z,cups,63570465fdb7,2026-12-15T18:00:00Z,Copa_del_Rey_Spain,Europa Fc,Malaga,Europa Fc +0.5,1.93,1,9bc007468d7442cbb27eaa14d3a86be6
+2026-12-15.3,2026-12-14T11:48:12Z,2026-12-14T11:46:39Z,cups,bf33672a208f,2026-12-15T20:00:00Z,Copa_del_Rey_Spain,Antequera,Villarreal,Villarreal -1,1.76,,a82932e8b451f36d77a16fc35ad02531
+2026-12-15.4,2026-12-14T21:47:52Z,2026-12-14T21:45:54Z,leagues,41b777b7fda1,2026-12-15T19:45:00Z,Scottish_League_Two,Spartans,Dumbarton,Dumbarton +1,1.70,1,fba75ced8a6ec962ab59c8370df21515
+2026-12-15.5,2026-12-15T03:48:50Z,2026-12-15T03:47:06Z,leagues,50f82bd584dd,2026-12-15T19:45:00Z,League_One,Barnsley,Milton Keynes Dons,Milton Keynes Dons +0.5,1.43,1,2c4f80831719c7f10bdd211db72c3a86
+2026-12-15.5,2026-12-15T03:48:50Z,2026-12-15T03:46:54Z,cups,3640734a761b,2026-12-15T20:00:00Z,Copa_del_Rey_Spain,Zaragoza,Barcelona,Zaragoza +2.5,1.98,,2010f866f320eef7cd65b17fb0db4328
