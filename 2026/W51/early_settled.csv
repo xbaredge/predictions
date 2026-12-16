@@ -13,3 +13,4 @@ settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,po
 2026-12-16T00:48:36Z,2026-12-15.4,leagues,41b777b7fda1,2026-12-15T19:45:00Z,Spartans,Dumbarton,Dumbarton +1,1.70,1.58,6,2026-12-14T21:41:36Z,1.58,6,2026-12-14T21:41:36Z,0.00,3-2,Void,0.5
 2026-12-16T00:48:36Z,2026-12-15.5,leagues,50f82bd584dd,2026-12-15T19:45:00Z,Barnsley,Milton Keynes Dons,Milton Keynes Dons +0.5,1.43,1.39,4,2026-12-15T03:42:24Z,1.37,4,2026-12-15T15:00:53Z,1.46,1-1,Landed,1
 2026-12-16T00:48:36Z,2026-12-15.5,cups,3640734a761b,2026-12-15T20:00:00Z,Zaragoza,Barcelona,Zaragoza +2.5,1.98,1.91,6,2026-12-15T03:43:45Z,2.12,6,2026-12-15T15:02:06Z,-9.91,0-3,Missed,0
+2026-12-16T03:49:50Z,2026-12-15.3,cups,bf33672a208f,2026-12-15T20:00:00Z,Antequera,Villarreal,Villarreal -1,1.76,1.67,6,2026-12-14T11:43:30Z,1.51,6,2026-12-15T15:02:06Z,10.60,1-1,Missed,0
