@@ -1,3 +1,5 @@
 published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradable,model_p,model_fair_odds,price,price_basis,edge_pct,open_mean,open_mean_utc,open_books,combinations,model
 2026-12-14T06:07:45Z,2026-12-14,leagues,a85eadcb36fc,2026-12-14T20:15:00Z,Liga_Portugal,Benfica,SC Braga,OVER_2_5,1,0.6023,1.660,1.50,min,-9.66,1.57,2026-12-11T21:06:21Z,6,,v3/binary/published
 2026-12-14T06:07:45Z,2026-12-14,cups,0ab28d0c5840,2026-12-14T18:00:00Z,DBU_Pokalen_Denmark,FC Nordsjaelland,Lyngby,HOME_WIN,1,0.5249,1.905,1.32,min,-30.71,1.30,2026-12-11T21:11:29Z,8,,v3/binary/published
+2026-12-16T06:17:02Z,2026-12-16,women,35f81f6043ac,2026-12-16T20:00:00Z,UEFA_Champions_League_Women,Lyon W,Häcken W,HOME_WIN,1,0.8274,1.209,1.02,mean,-15.61,1.03,2026-12-14T03:42:35Z,3,,v3/binary/published
+2026-12-16T06:17:02Z,2026-12-16,women,df7024b2f0a9,2026-12-16T20:00:00Z,UEFA_Champions_League_Women,Manchester City W,Austria Wien W,HOME_WIN,1,0.6803,1.470,1.05,mean,-28.57,1.05,2026-12-14T03:42:35Z,5,,v3/binary/published
