@@ -28,3 +28,21 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-16.8,2026-12-16T13:55:51Z,2026-12-16T13:54:07Z,cups,2f935da7e0ff,2026-12-16T18:00:00Z,Copa_del_Rey_Spain,Reddis,Real Sociedad,Real Sociedad -1,1.43,1,9961d0404d354ec0ec712eceea90374f
 2026-12-16.8,2026-12-16T13:55:51Z,2026-12-16T13:54:04Z,leagues,312e731d639b,2026-12-16T19:00:00Z,Belgium_Challenger_Pro,Beerschot VA,Club Brugge II,Beerschot VA -1,1.41,,97b54804b241fee3958e80fc31f4eba7
 2026-12-16.9,2026-12-16T15:05:39Z,2026-12-16T15:03:52Z,cups,730d57ca0771,2026-12-16T20:00:00Z,Copa_del_Rey_Spain,Arosa,Atletico Madrid,Arosa +3,1.70,1,1102755fb87f4adad099fcbce4345c6e
+2026-12-17.1,2026-12-14T21:47:52Z,2026-12-14T21:46:09Z,leagues,8c96e43abaa8,2026-12-17T14:45:00Z,Saudi_Pro_League,Al Riyadh,Al-Ittihad FC,Al-Ittihad FC -0.5,1.53,,feae6a457e26e5e9b4fda2b6615d6491
+2026-12-17.1,2026-12-14T21:47:52Z,2026-12-14T21:46:09Z,leagues,6fb5edc2adba,2026-12-17T17:30:00Z,Saudi_Pro_League,Al-Hilal Saudi FC,Abha,Al-Hilal Saudi FC -1.5,1.33,,82bfe4eb203b6e089e8eba1647813b7d
+2026-12-17.1,2026-12-14T21:47:52Z,2026-12-14T21:46:12Z,cups,351a25171df8,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,SC Braga,Egnatia Rrogozhinë,SC Braga -1,1.31,1,5d23b3f07308b35a27f6385079f62410
+2026-12-17.1,2026-12-14T21:47:52Z,2026-12-14T21:46:12Z,cups,44bd8d5aeffa,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Universitatea Craiova,FC Copenhagen,FC Copenhagen +1,1.28,1,cf0479de21153ca305f61471b0748233
+2026-12-17.1,2026-12-14T21:47:52Z,2026-12-14T21:46:12Z,cups,aa465fea96bb,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Monaco,Lincoln Red Imps FC,Monaco -2.25,1.33,1,c43467377da9b81b1b7205b6d31c429a
+2026-12-17.1,2026-12-14T21:47:52Z,2026-12-14T21:46:12Z,cups,d211f9ee0c3b,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Panathinaikos,Brighton,Brighton +0.5,1.29,1,c1705ccfbfdf2cbb15b2ffeb9cc2eb54
+2026-12-17.2,2026-12-15T03:48:50Z,2026-12-15T03:47:06Z,leagues,93326d2ec337,2026-12-17T00:30:00Z,Colombia_PrimeraA,Bucaramanga,Santa Fe,Bucaramanga +0,1.55,1,1fc774acb5aaa7b0f1f84d48465fd1ec
+2026-12-17.2,2026-12-15T03:48:50Z,2026-12-15T03:47:09Z,cups,e6cc2ecd7246,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,FC Nordsjaelland,KuPS,FC Nordsjaelland -1.5,1.47,,3caed9afdaa3715c67956f09264653e3
+2026-12-17.3,2026-12-16T03:49:50Z,2026-12-16T03:47:23Z,cups,e4472b202d46,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Borac Banja Luka,Riga,Borac Banja Luka +0.5,1.35,1,fd3065e261dcf338a66521d3b31de066
+2026-12-17.4,2026-12-16T11:49:11Z,2026-12-16T11:47:36Z,cups,4ce73fc3b0c6,2026-12-17T20:00:00Z,Copa_del_Rey_Spain,Granada CF,Athletic Club,Athletic Club -0.25,1.68,1,31261428d2ad629a888e28cac51a585a
+2026-12-17.5,2026-12-16T21:48:28Z,2026-12-16T21:46:29Z,cups,0bcaf0fa32a3,2026-12-17T20:45:00Z,Taca_de_Portugal,Benfica,Tondela,Tondela +2.5,1.87,,098c66c88e4b67eaa7168f889d8d26e4
+2026-12-17.6,2026-12-17T03:49:38Z,2026-12-17T03:47:52Z,cups,ccf7f64171d9,2026-12-17T19:00:00Z,Taca_de_Portugal,União de Leiria,FC Porto,FC Porto -1,1.51,,435d99a40793397055586ff152b58bc6
+2026-12-17.6,2026-12-17T03:49:38Z,2026-12-17T03:47:39Z,cups,ea207f4ca98a,2026-12-17T20:00:00Z,Copa_del_Rey_Spain,Real Ávila,Real Madrid,Real Madrid -3.25,1.74,1,435072b415177e663166afedc49a7f89
+2026-12-17.6,2026-12-17T03:49:38Z,2026-12-17T03:47:52Z,cups,832b81b24983,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Kauno Žalgiris,SC Freiburg,SC Freiburg -1.5,1.72,,3c7f8245f3743f6f038a28030d56e5a3
+2026-12-17.7,2026-12-17T15:05:26Z,2026-12-17T15:03:38Z,cups,3ae1710f7e99,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,FK Crvena Zvezda,Trabzonspor,FK Crvena Zvezda -0.25,1.79,1,174a87c8cda71af2d7f19729e5e9bc7c
+2026-12-17.7,2026-12-17T15:05:26Z,2026-12-17T15:03:38Z,cups,c54d7118feda,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Pafos,Heart Of Midlothian,Heart Of Midlothian -0,1.88,,c539d884ddc30dc02b923a0842477b0b
+2026-12-17.7,2026-12-17T15:05:26Z,2026-12-17T15:03:38Z,cups,e16f240cccdc,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Inter Club d'Escaldes,Aarhus,Aarhus -1.25,1.89,1,018b12e17c2016f29a0a2e6a6ae723c7
+2026-12-17.7,2026-12-17T15:05:26Z,2026-12-17T15:03:52Z,cups,7d77edc6802b,2026-12-17T20:00:00Z,UEFA_Europa_Conference_League,Atalanta,Mjallby AIF,Atalanta -1.25,1.35,,9b843e14734d023f858b301e6c633c34
