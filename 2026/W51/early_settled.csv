@@ -44,3 +44,4 @@ settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,po
 2026-12-18T01:01:03Z,2026-12-17.7,cups,c54d7118feda,2026-12-17T20:00:00Z,Pafos,Heart Of Midlothian,Heart Of Midlothian -0,1.88,1.81,5,2026-12-17T15:01:04Z,1.81,5,2026-12-17T15:01:04Z,0.00,0-2,Landed,1
 2026-12-18T01:01:03Z,2026-12-17.7,cups,e16f240cccdc,2026-12-17T20:00:00Z,Inter Club d'Escaldes,Aarhus,Aarhus -1.25,1.89,1.82,5,2026-12-17T15:01:04Z,1.82,5,2026-12-17T15:01:04Z,0.00,0-0,Missed,0
 2026-12-18T01:01:03Z,2026-12-17.7,cups,7d77edc6802b,2026-12-17T20:00:00Z,Atalanta,Mjallby AIF,Atalanta -1.25,1.35,1.29,5,2026-12-17T15:01:04Z,1.29,5,2026-12-17T15:01:04Z,0.00,4-0,Landed,1
+2026-12-18T03:50:37Z,2026-12-17.5,cups,0bcaf0fa32a3,2026-12-17T20:45:00Z,Benfica,Tondela,Tondela +2.5,1.87,1.77,5,2026-12-16T21:43:28Z,1.82,5,2026-12-17T15:01:04Z,-2.75,3-1,Landed,1
