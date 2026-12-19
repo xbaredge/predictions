@@ -3,3 +3,7 @@ published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,market,gradabl
 2026-12-14T06:07:45Z,2026-12-14,cups,0ab28d0c5840,2026-12-14T18:00:00Z,DBU_Pokalen_Denmark,FC Nordsjaelland,Lyngby,HOME_WIN,1,0.5249,1.905,1.32,min,-30.71,1.30,2026-12-11T21:11:29Z,8,,v3/binary/published
 2026-12-16T06:17:02Z,2026-12-16,women,35f81f6043ac,2026-12-16T20:00:00Z,UEFA_Champions_League_Women,Lyon W,Häcken W,HOME_WIN,1,0.8274,1.209,1.02,mean,-15.61,1.03,2026-12-14T03:42:35Z,3,,v3/binary/published
 2026-12-16T06:17:02Z,2026-12-16,women,df7024b2f0a9,2026-12-16T20:00:00Z,UEFA_Champions_League_Women,Manchester City W,Austria Wien W,HOME_WIN,1,0.6803,1.470,1.05,mean,-28.57,1.05,2026-12-14T03:42:35Z,5,,v3/binary/published
+2026-12-18T06:21:52Z,2026-12-18,cups,708ff949ebe8,2026-12-18T19:45:00Z,Coupe_de_France,Clermont Foot,RED Star FC 93,DRAW,1,0.3039,3.291,3.31,min,0.59,3.32,2026-12-15T21:43:41Z,6,VALUE SINGLE #1,v3/binary/published
+2026-12-18T06:21:52Z,2026-12-18,cups,be9763bd39a2,2026-12-18T17:00:00Z,Coupe_de_France,Nice,Toulouse,DRAW,1,0.2552,3.918,3.58,min,-8.64,3.63,2026-12-15T21:43:41Z,6,VALUE SINGLE #2,v3/binary/published
+2026-12-18T06:21:52Z,2026-12-18,cups,ef48cd246e61,2026-12-18T19:45:00Z,Coupe_de_France,Versailles,Nantes,DRAW,1,0.2450,4.082,3.20,min,-21.60,3.19,2026-12-15T21:43:41Z,5,VALUE SINGLE #3,v3/binary/published
+2026-12-18T06:21:52Z,2026-12-18,cups,ed91cc1cac0f,2026-12-18T17:00:00Z,Coupe_de_France,Nimes,Cannes,DRAW,1,0.2307,4.335,3.28,min,-24.33,3.24,2026-12-15T21:43:41Z,6,VALUE SINGLE #4,v3/binary/published
