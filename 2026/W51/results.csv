@@ -154,3 +154,173 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-19T06:26:57Z,2026-12-18,cups,ef48cd246e61,2026-12-18T19:45:00Z,Coupe_de_France,Versailles,Nantes,3-0
 2026-12-19T06:26:57Z,2026-12-18,women,ce488a60a0c2,2026-12-18T17:30:00Z,Frauen_Bundesliga,Eintracht Frankfurt W,SC Freiburg W,3-0
 2026-12-19T06:26:57Z,2026-12-18,women,d7703ea9f5f2,2026-12-18T20:00:00Z,Feminine_Division,Marseille W,Montpellier W,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,108c36394ea2,2026-12-19T05:30:00Z,J1_League,Avispa Fukuoka,Shimizu S-pulse,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,c853c1dcbe12,2026-12-19T06:00:00Z,Australian_A_League,Brisbane Roar,Western Sydney Wanderers,0-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,1cfc9fa6fe1d,2026-12-19T07:00:00Z,J1_League,Gamba Osaka,Machida Zelvia,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,065e777f4076,2026-12-19T04:00:00Z,J1_League,JEF United Chiba,Cerezo Osaka,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,5be30a97d484,2026-12-19T06:00:00Z,J1_League,Kashima,Tokyo Verdy,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,882e4774c026,2026-12-19T07:00:00Z,J1_League,Kawasaki Frontale,Kashiwa Reysol,4-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,0600e9e3a70b,2026-12-19T04:00:00Z,J1_League,Kyoto Sanga,Fagiano Okayama,5-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,c611374d21b5,2026-12-19T05:00:00Z,J1_League,Mito Hollyhock,FC Tokyo,0-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,371570ff318f,2026-12-19T05:00:00Z,J1_League,Nagoya Grampus,Sanfrecce Hiroshima,0-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,f4ec448a2362,2026-12-19T02:00:00Z,MLS,Vancouver Whitecaps,New England Revolution,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,84eead7c7d2b,2026-12-19T06:00:00Z,J1_League,Vissel Kobe,Yokohama F. Marinos,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,c639438fdf51,2026-12-19T05:30:00Z,J1_League,V-varen Nagasaki,Urawa,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,66bf298b73f7,2026-12-19T04:00:00Z,Australian_A_League,Wellington Phoenix,Auckland,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,0cb365b808b3,2026-12-19T10:00:00Z,2_Lig_Turkey,24 Erzincanspor,1461 Trabzon FK,3-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,342ce294aee4,2026-12-19T10:00:00Z,2_Lig_Turkey,68 Aksaray Belediyespor,Menemen FK,5-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,49a8030c0242,2026-12-19T15:00:00Z,League_Two,Accrington ST,Chesterfield,3-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,23253c705e67,2026-12-19T17:00:00Z,Serie_A_Italy,AC Milan,Como,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,d87daa3a8c65,2026-12-19T15:15:00Z,Spanish_Segunda,AD Ceuta FC,Eibar,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,82bad8937aec,2026-12-19T15:00:00Z,League_One,AFC Wimbledon,Oxford United,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,71b972a6470d,2026-12-19T15:00:00Z,Scottish_League_One,Airdrie United,Ross County,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,306b750db554,2026-12-19T12:00:00Z,2_Lig_Turkey,Aliağa FAŞ,Hatayspor,2-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,56fff9a6d034,2026-12-19T19:00:00Z,Eerste_Divisie,Almere City FC,Vitesse,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,e32b007d1027,2026-12-19T20:00:00Z,Spanish_Segunda,Almeria,Valladolid,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,fe74914cfe39,2026-12-19T18:00:00Z,Liga_Portugal,Alverca,GIL Vicente,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,098fb80008fb,2026-12-19T14:00:00Z,Liga_Portugal_2,Amarante,Chaves,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,4abee611504f,2026-12-19T20:30:00Z,Liga_Portugal,Arouca,Casa Pia,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,d345448f0e29,2026-12-19T18:30:00Z,Serie_B_Italy,Ascoli,Modena,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,c23b5b734101,2026-12-19T19:45:00Z,Serie_A_Italy,AS Roma,Juventus,0-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,31a242b5b584,2026-12-19T17:30:00Z,Super_League_Greece,Asteras Tripolis,PAOK,1-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,2d4954e3dc38,2026-12-19T20:00:00Z,La_Liga,Barcelona,Real Sociedad,3-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,486d155710a8,2026-12-19T12:30:00Z,League_One,Barnsley,Huddersfield,3-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,16ea158dc277,2026-12-19T13:00:00Z,Super_Lig_Turkey,Başakşehir,Erzurumspor FK,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,5dcb6c3b965f,2026-12-19T10:30:00Z,1_Lig_Turkey,Batman Petrolspor,Antalyaspor,3-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,64e07bf931ee,2026-12-19T14:30:00Z,Germany_Bundesliga,Bayer Leverkusen,Eintracht Frankfurt,4-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,aa89aac98283,2026-12-19T14:00:00Z,Serie_B_Italy,Benevento,Pisa,4-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,e69ee8608cc8,2026-12-19T12:00:00Z,2_Lig_Turkey,Beyoğlu Yeni Çarşı,Adana 01 FK,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,c13fec542fd5,2026-12-19T12:30:00Z,Championship,Birmingham,West Ham,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,e9fc3ed49eaf,2026-12-19T15:00:00Z,League_One,Blackpool,Burton Albion,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,8b7e0901e378,2026-12-19T15:00:00Z,Premier_League,Bournemouth,Coventry,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,41e79a17a147,2026-12-19T12:30:00Z,Premier_League,Brentford,Newcastle,1-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,8afdd7018624,2026-12-19T12:30:00Z,Championship,Bristol City,Cardiff,1-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,a2ea6e213223,2026-12-19T15:00:00Z,League_One,Bromley,Bradford,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,84f5a526aae8,2026-12-19T17:30:00Z,Spanish_Segunda,Burgos,Girona,3-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,f4652bb78240,2026-12-19T15:00:00Z,Championship,Burnley,Stoke City,3-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,b70f756cc185,2026-12-19T14:00:00Z,Serie_B_Italy,Carrarese,Avellino,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,10c7e0c3bff4,2026-12-19T17:15:00Z,Belgium_Pro_League,Cercle Brugge,Zulte Waregem,3-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,430fe71cd895,2026-12-19T19:45:00Z,Belgium_Pro_League,Charleroi,Genk,2-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,5f4fa7f1cf4d,2026-12-19T19:00:00Z,Belgium_Challenger_Pro,Club Brugge II,Francs Borains,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,1b96553ea3fe,2026-12-19T15:00:00Z,Hungarian_NB_I,Debreceni VSC,Paks,2-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,4600c1afd48c,2026-12-19T15:00:00Z,Belgium_Challenger_Pro,Dender,AS Eupen,3-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,540c915959f8,2026-12-19T15:00:00Z,Championship,Derby,Lincoln,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,4bdfc486ecde,2026-12-19T15:00:00Z,Scottish_Premiership,Dundee Utd,Kilmarnock,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,45858136a79a,2026-12-19T15:00:00Z,Scottish_League_One,East Fife,Cove Rangers,0-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,4759f600094f,2026-12-19T15:00:00Z,Scottish_League_Two,Edinburgh City,Stranraer,0-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,a1ded2adb9d1,2026-12-19T15:00:00Z,Scottish_League_Two,Elgin City,Spartans,3-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,b0b96e120e47,2026-12-19T16:15:00Z,Serie_B_Italy,Empoli,Sampdoria,2-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,b05d04d94252,2026-12-19T13:00:00Z,1_Lig_Turkey,Esenler Erokspor,Bandırmaspor,8-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,3d11b0381c9d,2026-12-19T15:30:00Z,Eredivisie,Excelsior,AZ Alkmaar,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,8be93a2c1d81,2026-12-19T16:00:00Z,1_Lig_Turkey,Fatih Karagümrük,Bodrum FK,1-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,f07c9d181eb6,2026-12-19T14:30:00Z,Germany_Bundesliga,FC Augsburg,SC Paderborn 07,3-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,aeb09cd9f59d,2026-12-19T17:00:00Z,Romania_Liga1,FC Botosani,FCSB,0-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,b62cfd7b5585,2026-12-19T12:00:00Z,Germany_2_Bundesliga,FC St. Pauli,Hertha BSC,1-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,d041f454302c,2026-12-19T15:00:00Z,Scottish_League_Two,Forfar Athletic,Dumbarton,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,314eb9aee3f4,2026-12-19T17:45:00Z,Eredivisie,Fortuna Sittard,Sparta Rotterdam,1-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,42c35430492b,2026-12-19T14:30:00Z,Germany_Bundesliga,FSV Mainz 05,1. FC Köln,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,4aea0cf8fb2e,2026-12-19T16:00:00Z,Super_Lig_Turkey,Galatasaray,Alanyaspor,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,a656527141cf,2026-12-19T15:00:00Z,League_Two,Gillingham,Cheltenham,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,14cecb8a959d,2026-12-19T17:00:00Z,Swiss_Super_League,Grasshoppers,FC Luzern,3-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,b7d2b30593d3,2026-12-19T15:00:00Z,League_Two,Grimsby,Barnet,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,7411ea1f05d2,2026-12-19T12:00:00Z,2_Lig_Turkey,Güzide Gebzespor,Çorluspor 1947,3-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,d370f09c5f9e,2026-12-19T15:00:00Z,Scottish_League_One,Hamilton Academical,Alloa Athletic,3-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,af5fbd073b3d,2026-12-19T13:00:00Z,Germany_3_Liga,Hansa Rostock,Preußen Münster,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,6559989134c0,2026-12-19T13:00:00Z,Israeli_Premier_League,Hapoel Tel Aviv,Hapoel Haifa,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,525e5780dd17,2026-12-19T15:00:00Z,Scottish_Premiership,Hibernian,ST Johnstone,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,d3d1f9ab9e7a,2026-12-19T17:00:00Z,Croatia_HNL,HNK Rijeka,NK Slaven Belupo,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,1f2c5610c03c,2026-12-19T13:00:00Z,Germany_3_Liga,Hoffenheim II,SV Wehen,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,b6c53edc98c3,2026-12-19T16:00:00Z,Israeli_Premier_League,Ironi Tiberias,Ironi Kiryat Shmona,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,7cdb96e28ff8,2026-12-19T14:00:00Z,Serie_B_Italy,Juve Stabia,Mantova,1-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,a71d313a411e,2026-12-19T15:00:00Z,Belgium_Challenger_Pro,KAA Gent II,Liège,3-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,086cc506e54b,2026-12-19T12:00:00Z,Germany_2_Bundesliga,Karlsruher SC,Dynamo Dresden,3-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,379a73e21d57,2026-12-19T13:00:00Z,1_Lig_Turkey,Kayserispor,Boluspor,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,ca2e764d9898,2026-12-19T15:00:00Z,Scottish_League_Two,Kelty Hearts,Clyde,0-5
+2026-12-20T06:20:50Z,2026-12-19,leagues,653e83e17e41,2026-12-19T18:00:00Z,Super_League_Greece,Kifisia,Atromitos,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,3bf45fd57df0,2026-12-19T10:30:00Z,Super_Lig_Turkey,Konyaspor,Eyüpspor,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,38b3289023bc,2026-12-19T17:00:00Z,Swiss_Super_League,Lausanne,FC ST. Gallen,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,4a9d4e2d0c28,2026-12-19T15:00:00Z,Premier_League,Leeds,Fulham,3-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,c49c25eb3113,2026-12-19T15:00:00Z,League_One,Leyton Orient,Notts County,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,9d059a687fd1,2026-12-19T17:30:00Z,Premier_League,Liverpool,Tottenham,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,ddc5d3385205,2026-12-19T15:00:00Z,Scottish_Championship,Livingston,Dunfermline,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,0e4c10e1f4cd,2026-12-19T19:45:00Z,Belgium_Pro_League,Lommel United,RAAL La Louvière,3-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,4fa5b35d6dfe,2026-12-19T17:30:00Z,Israeli_Premier_League,Maccabi Netanya,Beitar Jerusalem,3-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,02e50093d548,2026-12-19T16:00:00Z,Israeli_Premier_League,Maccabi Petah Tikva,Bnei Sakhnin,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,f2dcfc670e53,2026-12-19T15:00:00Z,Premier_League,Manchester City,Hull City,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,e230f81e646d,2026-12-19T08:40:00Z,Australian_A_League,Melbourne City,Melbourne Victory,0-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,80ba38936244,2026-12-19T15:00:00Z,Championship,Middlesbrough,Portsmouth,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,a046a978f075,2026-12-19T12:30:00Z,Championship,Millwall,Charlton,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,488c03b7d68e,2026-12-19T15:00:00Z,Scottish_League_One,Montrose,East Kilbride,0-6
+2026-12-20T06:20:50Z,2026-12-19,leagues,25d03c4b797b,2026-12-19T15:00:00Z,Scottish_Championship,Morton,Arbroath,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,4307a2798a72,2026-12-19T15:00:00Z,Scottish_Premiership,Motherwell,Dundee,2-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,80b36b859a3a,2026-12-19T13:00:00Z,Germany_3_Liga,MSV Duisburg,Alemannia Aachen,3-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,4aff9258ced8,2026-12-19T10:00:00Z,2_Lig_Turkey,Muş Sport Klübü,Şanlıurfaspor,0-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,d9a3251e36e1,2026-12-19T15:00:00Z,League_Two,Newport County,Oldham,0-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,9c126a32bdb3,2026-12-19T14:00:00Z,Croatia_HNL,NK Varazdin,NK Lokomotiva Zagreb,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,e81e5b8f6971,2026-12-19T12:30:00Z,League_Two,Northampton,Exeter City,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,0a323e4b5d3b,2026-12-19T15:00:00Z,Championship,Norwich,Wolves,3-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,23e14b3696e2,2026-12-19T12:30:00Z,Hungarian_NB_I,Nyiregyhaza,Vasas,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,b13e34cfce6c,2026-12-19T17:30:00Z,La_Liga,Osasuna,Villarreal,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,85b0cd7304d6,2026-12-19T14:00:00Z,Serie_B_Italy,Padova,Cesena,2-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,f97da52e15a0,2026-12-19T15:00:00Z,Scottish_Championship,Partick,Ayr Utd,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,95b6fee51c68,2026-12-19T14:00:00Z,Romania_Liga1,Petrolul Ploiesti,FC Voluntari,4-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,6443f9893ccf,2026-12-19T15:00:00Z,League_One,Plymouth,Mansfield Town,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,0fe81a3a13ca,2026-12-19T15:00:00Z,League_Two,Port Vale,Rotherham,3-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,fc52813fc43a,2026-12-19T15:00:00Z,Scottish_League_One,Queen of the South,Peterhead,1-4
+2026-12-20T06:20:50Z,2026-12-19,leagues,cbe7c002d805,2026-12-19T17:30:00Z,Germany_Bundesliga,RB Leipzig,Borussia Dortmund,2-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,262636d49c1c,2026-12-19T15:00:00Z,League_One,Reading,Leicester,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,9b8372af5078,2026-12-19T17:30:00Z,Spanish_Segunda,Real Sociedad II,Cordoba,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,34e7aecaca85,2026-12-19T15:00:00Z,League_Two,Rochdale,Bristol Rovers,1-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,fe91e7fc16a4,2026-12-19T11:30:00Z,Croatia_HNL,Rudes,HNK Gorica,1-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,b91857993d29,2026-12-19T13:00:00Z,Spanish_Segunda,Sabadell,Las Palmas,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,21133f16d7cf,2026-12-19T14:00:00Z,Serie_A_Italy,Sassuolo,Parma,4-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,1b86d8a06c72,2026-12-19T17:00:00Z,Swiss_Challenge_League,SC Kriens,Neuchatel Xamax FC,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,e5184ee074ee,2026-12-19T11:30:00Z,Romania_Liga1,Sepsi OSK Sfantu Gheorghe,Csikszereda,4-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,96cb6cbca220,2026-12-19T13:00:00Z,La_Liga,Sevilla,Racing Santander,4-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,12565bdc5497,2026-12-19T12:30:00Z,League_One,Sheffield Wednesday,Luton,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,d28c0fae4a2f,2026-12-19T15:00:00Z,Belgium_Pro_League,SK Beveren,KV Mechelen,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,0e378084d55d,2026-12-19T12:30:00Z,2_Lig_Turkey,Somaspor,Kastamonuspor,4-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,0f408ab60c6b,2026-12-19T15:00:00Z,Championship,Southampton,Blackburn,3-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,6db61b6529e1,2026-12-19T13:00:00Z,Germany_3_Liga,SSV Jahn Regensburg,Fortuna Köln,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,5e9cf37cbe0a,2026-12-19T15:00:00Z,Scottish_Championship,Stenhousemuir,Inverness CT,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,31cb8c04dee8,2026-12-19T15:00:00Z,Scottish_League_Two,Stirling Albion,Annan Athletic,2-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,83f50ab8771b,2026-12-19T15:00:00Z,Scottish_Premiership,ST Mirren,Falkirk,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,ab916f770504,2026-12-19T15:00:00Z,League_One,Stockport County,Milton Keynes Dons,2-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,ff1ce7f28b6e,2026-12-19T14:30:00Z,Germany_Bundesliga,SV Elversberg,Hamburger SV,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,2d69dafc181d,2026-12-19T15:30:00Z,Germany_3_Liga,SV Meppen,FC Ingolstadt 04,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,9780939a77b2,2026-12-19T12:30:00Z,Championship,Swansea,Preston,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,c81259cc685f,2026-12-19T15:00:00Z,League_Two,Swindon Town,Tranmere,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,bff5effc038f,2026-12-19T17:30:00Z,Hungarian_NB_I,Ujpest,Ferencvarosi TC,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,d3e3f9cd4881,2026-12-19T20:00:00Z,Eredivisie,Utrecht,Heerenveen,0-0
+2026-12-20T06:20:50Z,2026-12-19,leagues,6f5ae8113bb5,2026-12-19T15:15:00Z,La_Liga,Valencia,Espanyol,0-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,5ae6f36bb888,2026-12-19T19:30:00Z,Germany_2_Bundesliga,VfL Bochum,1. FC Magdeburg,2-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,6e10c148dc97,2026-12-19T12:00:00Z,Germany_2_Bundesliga,VfL Wolfsburg,Arminia Bielefeld,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,edf83383a656,2026-12-19T14:00:00Z,Serie_B_Italy,Vicenza Virtus,Sudtirol,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,2507e0466b4d,2026-12-19T15:00:00Z,Super_League_Greece,Volos NFC,Levadiakos,2-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,e01fcc2217f5,2026-12-19T15:30:00Z,Eerste_Divisie,VVV Venlo,Jong Utrecht,2-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,f252eea6216a,2026-12-19T15:00:00Z,League_Two,Walsall,Shrewsbury,1-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,65813f09e115,2026-12-19T12:30:00Z,Championship,Watford,Bolton,3-2
+2026-12-20T06:20:50Z,2026-12-19,leagues,54e1b88d2537,2026-12-19T15:00:00Z,League_One,Wigan,Peterborough,1-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,60a6f1bce95e,2026-12-19T15:00:00Z,Championship,Wrexham,QPR,2-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,c3e04b4fc6be,2026-12-19T13:00:00Z,Germany_3_Liga,Würzburger Kickers,SG Sonnenhof Grossaspach,1-3
+2026-12-20T06:20:50Z,2026-12-19,leagues,dfb40d227b8e,2026-12-19T15:00:00Z,League_One,Wycombe,Doncaster,0-1
+2026-12-20T06:20:50Z,2026-12-19,leagues,1fe76fe1fab8,2026-12-19T15:00:00Z,League_Two,York,Crawley Town,4-1
+2026-12-20T06:20:50Z,2026-12-19,cups,fa015a7ccfa3,2026-12-19T14:30:00Z,Coupe_de_France,Chambly Thelle FC,Epinal,4-0
+2026-12-20T06:20:50Z,2026-12-19,cups,431d3d75e186,2026-12-19T17:00:00Z,Coupe_de_France,Châteaubriant,Stade Brestois 29,0-1
+2026-12-20T06:20:50Z,2026-12-19,cups,82257e2473f3,2026-12-19T17:00:00Z,Coupe_de_France,Lannion,Le Mans,0-2
+2026-12-20T06:20:50Z,2026-12-19,cups,8058b6db1486,2026-12-19T14:30:00Z,Coupe_de_France,Limonest,Annecy,1-1
+2026-12-20T06:20:50Z,2026-12-19,cups,be07d6f86371,2026-12-19T14:30:00Z,Coupe_de_France,Montpellier,La Tamponnaise,4-2
+2026-12-20T06:20:50Z,2026-12-19,cups,074a246234e5,2026-12-19T17:00:00Z,Coupe_de_France,Racing Colombes 92,Le Havre,1-2
+2026-12-20T06:20:50Z,2026-12-19,cups,1323294e8518,2026-12-19T20:00:00Z,Coupe_de_France,Saint-Pierre Milizac,Paris Saint Germain,0-6
+2026-12-20T06:20:50Z,2026-12-19,cups,e6c32b743ebe,2026-12-19T14:30:00Z,Coupe_de_France,St-Pryvé St-Hilaire,Orleans,1-1
+2026-12-20T06:20:50Z,2026-12-19,cups,ebd0b72b7d7b,2026-12-19T14:30:00Z,Coupe_de_France,Thaon,Quevilly,2-1
+2026-12-20T06:20:50Z,2026-12-19,cups,dcfbf9755e1e,2026-12-19T17:00:00Z,Coupe_de_France,Union Cosnoise,Auxerre,0-0
+2026-12-20T06:20:50Z,2026-12-19,women,6333e2b23f3d,2026-12-19T12:45:00Z,England_WSL,Aston Villa W,London City Lionesses W,0-1
+2026-12-20T06:20:50Z,2026-12-19,women,c33aaedc7ba9,2026-12-19T12:45:00Z,England_WSL,Brighton W,Chelsea W,1-2
+2026-12-20T06:20:50Z,2026-12-19,women,375ec36e0aa6,2026-12-19T11:00:00Z,Frauen_Bundesliga,FC Koln W,Stuttgart W,2-0
+2026-12-20T06:20:50Z,2026-12-19,women,f77aee6fed1a,2026-12-19T17:00:00Z,Feminine_Division,Le Havre W,Toulouse W,0-0
+2026-12-20T06:20:50Z,2026-12-19,women,59303ddda5d1,2026-12-19T17:00:00Z,Feminine_Division,Lens W,Paris FC W,3-5
+2026-12-20T06:20:50Z,2026-12-19,women,f714bc4c7ebf,2026-12-19T20:00:00Z,Feminine_Division,Lyon W,FC Fleury 91 W,5-0
+2026-12-20T06:20:50Z,2026-12-19,women,9ed07f958224,2026-12-19T17:00:00Z,Feminine_Division,Nantes W,Saint-Malo W,2-0
+2026-12-20T06:20:50Z,2026-12-19,women,a66aec5616a5,2026-12-19T13:00:00Z,Frauen_Bundesliga,Nürnberg W,Werder Bremen W,2-1
+2026-12-20T06:20:50Z,2026-12-19,women,89aa122cc811,2026-12-19T17:00:00Z,Feminine_Division,Strasbourg W,Paris Saint Germain W,0-1
