@@ -1,0 +1,2 @@
+settled_utc,run_date,comp,match_id,kickoff_utc,home,away,market,score,result,settle_frac,price,price_basis,close_mean,close_mean_utc,close_books,clv_mean_pct
+2026-12-22T06:08:26Z,2026-12-21,leagues,ed2bf88c5100,2026-12-21T20:00:00Z,Chelsea,Aston Villa,DRAW,0-2,0,0,3.84,min,3.77,2026-12-21T15:00:09Z,6,1.86
