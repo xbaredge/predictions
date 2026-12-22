@@ -1,0 +1,7 @@
+batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,min_odds,star,salt
+2026-12-21.1,2026-12-18T21:49:28Z,2026-12-18T21:46:52Z,leagues,ed2bf88c5100,2026-12-21T20:00:00Z,Premier_League,Chelsea,Aston Villa,Aston Villa +0.75,1.70,,a42b59f93d338619a5662a3c08cb4813
+2026-12-21.1,2026-12-18T21:49:28Z,2026-12-18T21:46:52Z,leagues,f15e21d93ed1,2026-12-21T20:00:00Z,La_Liga,Athletic Club,Real Betis,Athletic Club +0,1.54,,59d4766a56bf2338aaeba7119d11dbd1
+2026-12-21.2,2026-12-19T21:48:07Z,2026-12-19T21:46:30Z,leagues,38815f5249c0,2026-12-21T18:00:00Z,Romania_Liga1,Universitatea Craiova,Oţelul,Universitatea Craiova -0.75,1.47,,b5ed59521269428d9faafef98a801580
+2026-12-21.3,2026-12-20T21:46:35Z,2026-12-20T21:44:41Z,leagues,745c6a39381f,2026-12-21T18:30:00Z,Israeli_Premier_League,Maccabi Haifa,Maccabi Tel Aviv,Maccabi Haifa +0.5,1.97,,33c278d8200fe8c905cf95007175cbab
+2026-12-21.4,2026-12-21T07:47:02Z,2026-12-21T07:45:16Z,leagues,9a36d2dd3d4e,2026-12-21T17:00:00Z,1_Lig_Turkey,Manisa F.K.,Sarıyer,Sarıyer +1,1.47,,2a9873272f748b67f0f12124936e46b0
+2026-12-21.5,2026-12-21T13:45:51Z,2026-12-21T13:43:47Z,leagues,cd67ecf3e764,2026-12-21T18:45:00Z,Liga_Portugal,Rio Ave,Benfica,Benfica -2.5,1.80,,6a9a7267b8010f90adb40726248078ea
