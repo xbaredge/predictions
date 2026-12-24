@@ -20,3 +20,16 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-23T06:09:30Z,2026-12-22,cups,2d8587ad7d31,2026-12-22T19:00:00Z,EFL_Trophy_England,Luton,Crystal Palace U21,5-1
 2026-12-23T06:09:30Z,2026-12-22,cups,13830cdd5a0c,2026-12-22T19:00:00Z,EFL_Trophy_England,Notts County,Blackpool,2-2
 2026-12-23T06:09:30Z,2026-12-22,cups,209adc75cc56,2026-12-22T19:00:00Z,EFL_Trophy_England,Wycombe,Arsenal U21,3-1
+2026-12-24T06:01:19Z,2026-12-23,leagues,1b8e70ef793b,2026-12-23T19:45:00Z,Scottish_League_One,Alloa Athletic,East Fife,0-1
+2026-12-24T06:01:19Z,2026-12-23,leagues,4f60cff7f902,2026-12-23T19:30:00Z,Scottish_Championship,Arbroath,Inverness CT,0-1
+2026-12-24T06:01:19Z,2026-12-23,leagues,db24918b6b50,2026-12-23T19:45:00Z,Scottish_Championship,Ayr Utd,Morton,1-0
+2026-12-24T06:01:19Z,2026-12-23,leagues,84d5976832e7,2026-12-23T19:45:00Z,Scottish_League_Two,Elgin City,Forfar Athletic,0-4
+2026-12-24T06:01:19Z,2026-12-23,leagues,594bf38762e3,2026-12-23T18:00:00Z,Super_League_Greece,Olympiakos Piraeus,AEK Athens FC,1-1
+2026-12-24T06:01:19Z,2026-12-23,leagues,4dc811ac3c3e,2026-12-23T18:00:00Z,Liga_Portugal_2,Portimonense,Lusitânia Lourosa,1-0
+2026-12-24T06:01:19Z,2026-12-23,leagues,29c901c2b1b0,2026-12-23T19:45:00Z,Scottish_League_One,Ross County,Montrose,0-0
+2026-12-24T06:01:19Z,2026-12-23,leagues,94f28219673c,2026-12-23T19:45:00Z,Scottish_League_Two,Stranraer,Annan Athletic,2-4
+2026-12-24T06:01:19Z,2026-12-23,leagues,ee6b4f1cdc34,2026-12-23T20:15:00Z,Liga_Portugal_2,Tondela,Benfica B,2-2
+2026-12-24T06:01:19Z,2026-12-23,cups,c85ed707f75b,2026-12-23T09:30:00Z,Emperor_Cup_Japan,Machida Zelvia,Kashiwa Reysol,1-4
+2026-12-24T06:01:19Z,2026-12-23,cups,3e4726ea1d08,2026-12-23T09:30:00Z,Emperor_Cup_Japan,Sanfrecce Hiroshima,Gamba Osaka,0-1
+2026-12-24T06:01:19Z,2026-12-23,cups,333735897af0,2026-12-23T10:00:00Z,Emperor_Cup_Japan,Shimizu S-pulse,Kashima,0-2
+2026-12-24T06:01:19Z,2026-12-23,cups,1e0950841d80,2026-12-23T10:00:00Z,Emperor_Cup_Japan,Yokohama FC,Yokohama F. Marinos,2-1
