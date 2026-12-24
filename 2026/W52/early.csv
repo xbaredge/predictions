@@ -7,3 +7,6 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-21.5,2026-12-21T13:45:51Z,2026-12-21T13:43:47Z,leagues,cd67ecf3e764,2026-12-21T18:45:00Z,Liga_Portugal,Rio Ave,Benfica,Benfica -2.5,1.80,,6a9a7267b8010f90adb40726248078ea
 2026-12-22.1,2026-12-20T03:47:02Z,2026-12-20T03:45:14Z,cups,13830cdd5a0c,2026-12-22T19:00:00Z,EFL_Trophy_England,Notts County,Blackpool,Notts County -0.25,1.78,,c2a234f2d05cc2968911339ad276bc94
 2026-12-22.1,2026-12-20T03:47:02Z,2026-12-20T03:45:14Z,cups,e032783cc28e,2026-12-22T19:00:00Z,EFL_Trophy_England,Barnet,Leicester,Leicester -0.25,1.86,,225185fed7ddcdf6616290882ffae134
+2026-12-23.1,2026-12-21T03:46:52Z,2026-12-21T03:45:14Z,leagues,4f60cff7f902,2026-12-23T19:30:00Z,Scottish_Championship,Arbroath,Inverness CT,Arbroath +1,1.70,1,8a8303f4be8c740cc8da2e63a2ec59fa
+2026-12-23.2,2026-12-22T03:47:09Z,2026-12-22T03:45:28Z,leagues,1b8e70ef793b,2026-12-23T19:45:00Z,Scottish_League_One,Alloa Athletic,East Fife,Alloa Athletic +0,1.46,,7ef918d143dcc804621e5828867b5c7a
+2026-12-23.3,2026-12-22T21:47:24Z,2026-12-22T21:45:10Z,cups,1e0950841d80,2026-12-23T10:00:00Z,Emperor_Cup_Japan,Yokohama FC,Yokohama F. Marinos,Yokohama FC +1,1.38,,124562508c393d0aa5eae9396c7139cf
