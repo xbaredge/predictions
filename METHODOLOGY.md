@@ -172,7 +172,7 @@ The columns of `early.csv`:
 | `batch` | the commitment the row belongs to, `<date>.<batch>`, or `uncommitted` (below) |
 | `committed_utc` | when the hash was published. The proof covers this time: the row existed, unchanged, by then |
 | `posted_utc` | when the website first listed the pick, from our own clock. Nothing here proves it |
-| `pick` | the pick as the website showed it: a team and a handicap line (`Derby +0.5`), or a goals line (`Under 3.5`) |
+| `pick` | the pick as the website showed it: a team and a handicap line (`Derby +0.5`), a goals line (`Under 3.5`), or a corners or cards pick (`Over 9.5 corners`, `Derby most corners`, `Under 4.5 cards`) |
 | `min_odds` | the lowest price the pick was published at. Anyone who took it was paid this or more |
 | `star` | 1 where the website marked the pick ✦ |
 | `salt` | 32 random hex characters. An early pick has only a few fields, so without a salt a small batch could be found by hashing every likely pick and price until one matched |
@@ -205,6 +205,10 @@ A betting exchange never enters these averages, and below three bookmakers they 
 `tools/verify.py` gives the early hit rate the way the website counts it, where a half result is
 half a leg and a void is left out, beside the rate the minimum prices imply. It gives no return
 figure for early picks: the minimum is a threshold, not the price anyone took.
+
+For a corners or cards pick `score` is blank, because it is not settled on goals, and so are the
+averages of the bookmakers' prices. A yellow card counts one and a red card two; a second yellow
+card is not counted.
 
 ## Limits worth stating
 
