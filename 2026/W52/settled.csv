@@ -1,2 +1,6 @@
 settled_utc,run_date,comp,match_id,kickoff_utc,home,away,market,score,result,settle_frac,price,price_basis,close_mean,close_mean_utc,close_books,clv_mean_pct
 2026-12-22T06:08:26Z,2026-12-21,leagues,ed2bf88c5100,2026-12-21T20:00:00Z,Chelsea,Aston Villa,DRAW,0-2,0,0,3.84,min,3.77,2026-12-21T15:00:09Z,6,1.86
+2026-12-27T06:11:34Z,2026-12-26,leagues,621e05f290d3,2026-12-26T15:00:00Z,Exeter City,Newport County,DRAW,0-2,0,0,3.07,min,3.07,2026-12-26T11:41:42Z,8,0.00
+2026-12-27T06:11:34Z,2026-12-26,leagues,d8fdc529cdcb,2026-12-26T15:00:00Z,Doncaster,Wigan,DRAW,2-0,0,0,3.38,min,3.37,2026-12-26T11:41:42Z,8,0.30
+2026-12-27T06:11:34Z,2026-12-26,leagues,237050256158,2026-12-26T15:00:00Z,Tottenham,Bournemouth,DRAW,1-0,0,0,3.51,min,3.51,2026-12-26T11:41:42Z,8,0.00
+2026-12-27T06:11:34Z,2026-12-26,leagues,611417655990,2026-12-26T15:00:00Z,Falkirk,Dundee Utd,DRAW,0-1,0,0,3.58,min,3.58,2026-12-26T11:41:42Z,8,0.00

@@ -33,3 +33,67 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-24T06:01:19Z,2026-12-23,cups,3e4726ea1d08,2026-12-23T09:30:00Z,Emperor_Cup_Japan,Sanfrecce Hiroshima,Gamba Osaka,0-1
 2026-12-24T06:01:19Z,2026-12-23,cups,333735897af0,2026-12-23T10:00:00Z,Emperor_Cup_Japan,Shimizu S-pulse,Kashima,0-2
 2026-12-24T06:01:19Z,2026-12-23,cups,1e0950841d80,2026-12-23T10:00:00Z,Emperor_Cup_Japan,Yokohama FC,Yokohama F. Marinos,2-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,cc62c556a15c,2026-12-26T12:30:00Z,Premier_League,Aston Villa,Leeds,2-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,acac99fff3af,2026-12-26T16:15:00Z,Serie_B_Italy,Avellino,Juve Stabia,6-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,40e2213fb7b7,2026-12-26T15:00:00Z,League_Two,Barnet,Colchester,2-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,8937d2e6690d,2026-12-26T15:00:00Z,Championship,Blackburn,Birmingham,0-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,eaadc395829b,2026-12-26T12:30:00Z,Championship,Bolton,Burnley,2-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,9291f78898b9,2026-12-26T15:00:00Z,League_One,Bradford,Stockport County,0-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,3c833b46657b,2026-12-26T15:00:00Z,League_Two,Bristol Rovers,Walsall,1-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,234120c369f5,2026-12-26T15:00:00Z,League_One,Burton Albion,Sheffield Wednesday,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,ca8327826e98,2026-12-26T15:00:00Z,Championship,Cardiff,Millwall,0-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,c5d5a0833655,2026-12-26T15:00:00Z,Scottish_Premiership,Celtic,Motherwell,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,36daeca40cb9,2026-12-26T15:00:00Z,Championship,Charlton,Southampton,2-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,81f5fb5d4f55,2026-12-26T15:00:00Z,League_Two,Cheltenham,Port Vale,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,f6b41c2d4fdd,2026-12-26T15:00:00Z,League_Two,Chesterfield,Northampton,3-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,76a74f7ecc23,2026-12-26T12:30:00Z,Belgium_Pro_League,Club Brugge KV,Charleroi,2-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,39489333e89e,2026-12-26T15:00:00Z,Scottish_League_One,Cove Rangers,Peterhead,1-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,b489a5de3655,2026-12-26T15:00:00Z,League_Two,Crawley Town,Gillingham,2-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,d8fdc529cdcb,2026-12-26T15:00:00Z,League_One,Doncaster,Wigan,2-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,d9567ee2544f,2026-12-26T15:00:00Z,Scottish_League_Two,Dumbarton,Clyde,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,0bc26fbd33b0,2026-12-26T15:00:00Z,Scottish_Premiership,Dundee,ST Mirren,3-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,60837c2b21d9,2026-12-26T15:00:00Z,Scottish_Championship,Dunfermline,Raith Rovers,1-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,bd3f8b8aae0b,2026-12-26T15:00:00Z,Scottish_League_One,East Kilbride,Queen of the South,7-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,0d548a298f85,2026-12-26T15:00:00Z,Premier_League,Everton,Sunderland,0-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,621e05f290d3,2026-12-26T15:00:00Z,League_Two,Exeter City,Newport County,0-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,611417655990,2026-12-26T15:00:00Z,Scottish_Premiership,Falkirk,Dundee Utd,0-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,38e5e17ff3ce,2026-12-26T15:00:00Z,League_Two,Fleetwood Town,Crewe,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,efbb61a62caa,2026-12-26T15:00:00Z,Premier_League,Fulham,Brighton,0-4
+2026-12-27T06:11:34Z,2026-12-26,leagues,6b60a50aa97c,2026-12-26T15:00:00Z,Scottish_League_One,Hamilton Academical,Airdrie United,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,7af22a60bb23,2026-12-26T15:00:00Z,League_One,Huddersfield,Blackpool,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,7a0783e481f7,2026-12-26T17:30:00Z,Premier_League,Hull City,Liverpool,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,d9078620edfa,2026-12-26T15:00:00Z,Premier_League,Ipswich,Brentford,0-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,1183484413f5,2026-12-26T15:00:00Z,Scottish_League_Two,Kelty Hearts,Stirling Albion,1-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,82f2c1151487,2026-12-26T17:45:00Z,Scottish_Premiership,Kilmarnock,Rangers,1-4
+2026-12-27T06:11:34Z,2026-12-26,leagues,225d1e12acf0,2026-12-26T15:00:00Z,Belgium_Pro_League,Kortrijk,Cercle Brugge,0-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,dcf1fe0b7ff4,2026-12-26T15:00:00Z,League_One,Leicester,AFC Wimbledon,4-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,c3459327eeb1,2026-12-26T15:00:00Z,Championship,Lincoln,West Brom,0-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,1be31ea6c30c,2026-12-26T15:00:00Z,Scottish_Championship,Livingston,Stenhousemuir,3-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,501183d570c0,2026-12-26T15:00:00Z,League_One,Luton,Bromley,5-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,cff082fc44b9,2026-12-26T15:00:00Z,League_One,Mansfield Town,Barnsley,1-3
+2026-12-27T06:11:34Z,2026-12-26,leagues,b53a3785533e,2026-12-26T15:00:00Z,League_One,Milton Keynes Dons,Leyton Orient,3-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,246edb64b9ca,2026-12-26T20:00:00Z,Premier_League,Newcastle,Manchester City,1-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,c15d5b22bcec,2026-12-26T15:00:00Z,League_One,Notts County,Cambridge United,2-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,9bd4efd1a526,2026-12-26T17:15:00Z,Belgium_Pro_League,OH Leuven,KVC Westerlo,0-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,7bfdc7ed371e,2026-12-26T15:00:00Z,League_Two,Oldham,York,5-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,2b75c873778b,2026-12-26T15:00:00Z,League_One,Oxford United,Plymouth,0-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,6603f0d218e3,2026-12-26T15:00:00Z,Scottish_Championship,Partick,Queen's Park,3-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,083717ddee49,2026-12-26T15:00:00Z,League_One,Peterborough,Wycombe,2-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,1c25f78d4d06,2026-12-26T15:00:00Z,Championship,Portsmouth,Watford,4-4
+2026-12-27T06:11:34Z,2026-12-26,leagues,e7abe01695bc,2026-12-26T15:00:00Z,Championship,Preston,Derby,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,cc35ff07c8c4,2026-12-26T15:00:00Z,Championship,QPR,Bristol City,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,8fb82b9f75d9,2026-12-26T19:45:00Z,Belgium_Pro_League,RAAL La Louvière,SK Beveren,0-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,d109d9cef4a3,2026-12-26T15:00:00Z,League_Two,Rotherham,Rochdale,2-3
+2026-12-27T06:11:34Z,2026-12-26,leagues,dd042e5d45ab,2026-12-26T15:00:00Z,League_Two,Salford City,Grimsby,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,68bf9b904a74,2026-12-26T12:30:00Z,Championship,Sheffield Utd,Middlesbrough,1-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,6386a7ead0ea,2026-12-26T15:00:00Z,League_Two,Shrewsbury,Swindon Town,0-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,1b82cf622ff7,2026-12-26T15:00:00Z,Scottish_League_Two,Spartans,Edinburgh City,2-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,f10a10db495b,2026-12-26T19:45:00Z,Belgium_Pro_League,Standard Liege,Union St. Gilloise,0-3
+2026-12-27T06:11:34Z,2026-12-26,leagues,06e4ab2724cd,2026-12-26T15:00:00Z,League_One,Stevenage,Reading,0-3
+2026-12-27T06:11:34Z,2026-12-26,leagues,a993d705ea85,2026-12-26T15:00:00Z,Scottish_Premiership,ST Johnstone,Aberdeen,2-3
+2026-12-27T06:11:34Z,2026-12-26,leagues,86201d246819,2026-12-26T15:00:00Z,Championship,Stoke City,Wrexham,1-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,237050256158,2026-12-26T15:00:00Z,Premier_League,Tottenham,Bournemouth,1-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,3fdf4e7307fa,2026-12-26T15:00:00Z,League_Two,Tranmere,Accrington ST,3-0
+2026-12-27T06:11:34Z,2026-12-26,leagues,7ff1fffcf4ff,2026-12-26T08:40:00Z,Australian_A_League,Western Sydney Wanderers,Newcastle Jets,4-2
+2026-12-27T06:11:34Z,2026-12-26,leagues,b8786a502b81,2026-12-26T15:00:00Z,Championship,West Ham,Norwich,1-1
+2026-12-27T06:11:34Z,2026-12-26,leagues,4f3f70fb9059,2026-12-26T15:00:00Z,Championship,Wolves,Swansea,2-2

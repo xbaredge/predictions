@@ -1,0 +1,8 @@
+# Predictions for run_date 2026-12-27, batch 2, committed 2026-12-27T06:11:34Z - before any fixture it
+# covers kicked off. Rows are released once the day's fixtures are final;
+# until then this hash is the whole public record. Batches for one date are
+# released in order and cover consecutive rows. Check with tools/verify.py.
+917dd42a0841a50836e9276811872fc01435c758b87ea1ddabd762f7e96ddd54  board  24
+635912735f89ae51453e61d09140a8afd0b35c151f84b70c246cce152aa33261  picks  2
+301dcacb1a4b57bba15cd0d5ca78f4724c233be4b93a3181c36be7977159159f  goals  24
+05dd7688c179ccd1afee48c004fdc4e2dbe8f9e26f7b020e05a3e528960a0da7  scores  6
