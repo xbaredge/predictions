@@ -10,3 +10,18 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-23.1,2026-12-21T03:46:52Z,2026-12-21T03:45:14Z,leagues,4f60cff7f902,2026-12-23T19:30:00Z,Scottish_Championship,Arbroath,Inverness CT,Arbroath +1,1.70,1,8a8303f4be8c740cc8da2e63a2ec59fa
 2026-12-23.2,2026-12-22T03:47:09Z,2026-12-22T03:45:28Z,leagues,1b8e70ef793b,2026-12-23T19:45:00Z,Scottish_League_One,Alloa Athletic,East Fife,Alloa Athletic +0,1.46,,7ef918d143dcc804621e5828867b5c7a
 2026-12-23.3,2026-12-22T21:47:24Z,2026-12-22T21:45:10Z,cups,1e0950841d80,2026-12-23T10:00:00Z,Emperor_Cup_Japan,Yokohama FC,Yokohama F. Marinos,Yokohama FC +1,1.38,,124562508c393d0aa5eae9396c7139cf
+2026-12-26.1,2026-12-23T21:47:30Z,2026-12-23T21:45:41Z,leagues,cc62c556a15c,2026-12-26T12:30:00Z,Premier_League,Aston Villa,Leeds,Aston Villa +0,1.68,,358b8ea3618060fda20131a510573133
+2026-12-26.1,2026-12-23T21:47:30Z,2026-12-23T21:45:41Z,leagues,0bc26fbd33b0,2026-12-26T15:00:00Z,Scottish_Premiership,Dundee,ST Mirren,Dundee +0.5,1.49,,c955d22f8ac97597d38e278c27b391c8
+2026-12-26.1,2026-12-23T21:47:30Z,2026-12-23T21:45:41Z,leagues,0d548a298f85,2026-12-26T15:00:00Z,Premier_League,Everton,Sunderland,Sunderland +0.75,1.84,,dacb9c3594814f98960f5247304da3d3
+2026-12-26.1,2026-12-23T21:47:30Z,2026-12-23T21:45:41Z,leagues,1be31ea6c30c,2026-12-26T15:00:00Z,Scottish_Championship,Livingston,Stenhousemuir,Livingston -0.5,1.37,,a107bf44b15255cd4b1d0e3378244666
+2026-12-26.1,2026-12-23T21:47:30Z,2026-12-23T21:45:41Z,leagues,82f2c1151487,2026-12-26T17:45:00Z,Scottish_Premiership,Kilmarnock,Rangers,Rangers -0.5,1.40,,162f5c7aa71a8490401f8e363daa09a2
+2026-12-26.2,2026-12-24T03:46:42Z,2026-12-24T03:44:59Z,leagues,06e4ab2724cd,2026-12-26T15:00:00Z,League_One,Stevenage,Reading,Stevenage +1,1.41,,c74a8bcb0cf4a2dcc3ab060c868f7029
+2026-12-26.2,2026-12-24T03:46:42Z,2026-12-24T03:44:59Z,leagues,60837c2b21d9,2026-12-26T15:00:00Z,Scottish_Championship,Dunfermline,Raith Rovers,Raith Rovers +1.25,1.58,,21adc1052d324fb5ee0b61ffc64208dd
+2026-12-26.3,2026-12-24T21:47:39Z,2026-12-24T21:45:47Z,leagues,1b82cf622ff7,2026-12-26T15:00:00Z,Scottish_League_Two,Spartans,Edinburgh City,Edinburgh City +0.75,1.81,1,a66703fde879b81697f865e3b322ca9a
+2026-12-26.3,2026-12-24T21:47:39Z,2026-12-24T21:45:47Z,leagues,6b60a50aa97c,2026-12-26T15:00:00Z,Scottish_League_One,Hamilton Academical,Airdrie United,Airdrie United +0.75,1.77,1,fa5dac56d035ad81bb14ead138b44727
+2026-12-26.3,2026-12-24T21:47:39Z,2026-12-24T21:46:01Z,leagues,1183484413f5,2026-12-26T15:00:00Z,Scottish_League_Two,Kelty Hearts,Stirling Albion,Stirling Albion +1,1.49,1,b8ba0c4a43004c003ad8d1e5cbc398e3
+2026-12-26.3,2026-12-24T21:47:39Z,2026-12-24T21:46:01Z,leagues,d9567ee2544f,2026-12-26T15:00:00Z,Scottish_League_Two,Dumbarton,Clyde,Dumbarton +1,1.70,,fe32a6042e35e8855eab6e8d03131bda
+2026-12-26.4,2026-12-25T07:46:47Z,2026-12-25T07:45:12Z,leagues,76a74f7ecc23,2026-12-26T12:30:00Z,Belgium_Pro_League,Club Brugge KV,Charleroi,Club Brugge KV -0.5,1.39,,c9ee213c04d762ee43534465122fc564
+2026-12-26.5,2026-12-25T21:48:37Z,2026-12-25T21:47:01Z,leagues,efbb61a62caa,2026-12-26T15:00:00Z,Premier_League,Fulham,Brighton,Brighton -0,1.44,,f87345f4e48e42b80f1a8386989c4eea
+2026-12-26.6,2026-12-26T03:47:20Z,2026-12-26T03:45:35Z,leagues,bd3f8b8aae0b,2026-12-26T15:00:00Z,Scottish_League_One,East Kilbride,Queen of the South,East Kilbride -1,1.47,,87cc6e828798117ebcddf22d15bdba29
+2026-12-26.6,2026-12-26T03:47:20Z,2026-12-26T03:45:35Z,leagues,246edb64b9ca,2026-12-26T20:00:00Z,Premier_League,Newcastle,Manchester City,Newcastle +0.75,1.80,,cbac092e11a5154e8e830d327a911206
