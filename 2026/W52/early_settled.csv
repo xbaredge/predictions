@@ -34,3 +34,10 @@ settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,po
 2026-12-28T00:48:06Z,2026-12-27.5,leagues,9b4fbfeee03b,2026-12-27T15:30:00Z,Santa Clara,Estrela,Santa Clara +0.5,1.33,1.28,3,2026-12-25T21:42:38Z,1.26,3,2026-12-27T11:41:00Z,1.59,4-0,Landed,1
 2026-12-28T00:48:06Z,2026-12-27.7,cups,9b84caeb0361,2026-12-27T16:00:00Z,Al-Nassr,Al-Wasl FC,Al-Nassr -0.25,1.50,1.43,3,2026-12-26T07:42:57Z,2.25,3,2026-12-27T11:42:49Z,-36.44,1-2,Missed,0
 2026-12-28T00:48:06Z,2026-12-27.8,leagues,bb0fae52698e,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,Arsenal -0.5,1.45,1.40,4,2026-12-27T13:40:54Z,1.40,4,2026-12-27T13:40:54Z,0.00,1-1,Missed,0
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,9a9b275595d2,2026-12-27T11:30:00Z,Modena,Palermo,Over 3.5 cards,1.53,,,,,,,,,Missed,0
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,96a37ece2051,2026-12-27T14:00:00Z,Sudtirol,Carrarese,Carrarese most corners,2.04,,,,,,,,,Landed,1
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,96a37ece2051,2026-12-27T14:00:00Z,Sudtirol,Carrarese,Over 3.5 cards,1.58,,,,,,,,,Landed,1
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,bd5e5c1f2ade,2026-12-27T14:00:00Z,Virtus Entella,Benevento,Over 3.5 cards,1.50,,,,,,,,,Landed,1
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,c09cd07bccd5,2026-12-27T14:00:00Z,Arezzo,Vicenza Virtus,Over 4.5 cards,2.02,,,,,,,,,Missed,0
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,054baeb5ee44,2026-12-27T18:30:00Z,Sampdoria,Hellas Verona,Over 4.5 cards,2.04,,,,,,,,,Missed,0
+2026-12-28T03:48:17Z,2026-12-27.6,leagues,bb0fae52698e,2026-12-27T19:00:00Z,Crystal Palace,Arsenal,Arsenal most corners,1.34,,,,,,,,,Landed,1
