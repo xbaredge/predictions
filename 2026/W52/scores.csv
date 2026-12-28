@@ -14,3 +14,9 @@ published_utc,run_date,comp,match_id,kickoff_utc,home,away,scoreline,p,p_covered
 2026-12-26T06:21:56Z,2026-12-26,leagues,237050256158,2026-12-26T15:00:00Z,Tottenham,Bournemouth,1-1,0.1163,0.2840
 2026-12-26T06:21:56Z,2026-12-26,leagues,237050256158,2026-12-26T15:00:00Z,Tottenham,Bournemouth,1-2,0.0858,0.2840
 2026-12-26T06:21:56Z,2026-12-26,leagues,237050256158,2026-12-26T15:00:00Z,Tottenham,Bournemouth,2-1,0.0819,0.2840
+2026-12-27T06:11:34Z,2026-12-27,leagues,445ed7fd60b0,2026-12-27T12:30:00Z,Anderlecht,St. Truiden,1-1,0.1059,0.2927
+2026-12-27T06:11:34Z,2026-12-27,leagues,445ed7fd60b0,2026-12-27T12:30:00Z,Anderlecht,St. Truiden,2-1,0.0983,0.2927
+2026-12-27T06:11:34Z,2026-12-27,leagues,445ed7fd60b0,2026-12-27T12:30:00Z,Anderlecht,St. Truiden,1-0,0.0885,0.2927
+2026-12-27T06:11:34Z,2026-12-27,leagues,af7fc2e75010,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,1-1,0.1231,0.3041
+2026-12-27T06:11:34Z,2026-12-27,leagues,af7fc2e75010,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,1-0,0.0942,0.3041
+2026-12-27T06:11:34Z,2026-12-27,leagues,af7fc2e75010,2026-12-27T16:30:00Z,Manchester United,Nottingham Forest,0-1,0.0868,0.3041

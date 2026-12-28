@@ -97,3 +97,30 @@ settled_utc,run_date,comp,match_id,kickoff_utc,league,home,away,score
 2026-12-27T06:11:34Z,2026-12-26,leagues,7ff1fffcf4ff,2026-12-26T08:40:00Z,Australian_A_League,Western Sydney Wanderers,Newcastle Jets,4-2
 2026-12-27T06:11:34Z,2026-12-26,leagues,b8786a502b81,2026-12-26T15:00:00Z,Championship,West Ham,Norwich,1-1
 2026-12-27T06:11:34Z,2026-12-26,leagues,4f3f70fb9059,2026-12-26T15:00:00Z,Championship,Wolves,Swansea,2-2
+2026-12-28T06:08:00Z,2026-12-27,leagues,1b5b3c34ce61,2026-12-27T07:00:00Z,Australian_A_League,Melbourne City,Auckland,3-0
+2026-12-28T06:08:00Z,2026-12-27,cups,1aac03c8cd8c,2026-12-27T06:05:00Z,Emperor_Cup_Japan,Kashima,Yokohama FC,1-0
+2026-12-28T06:08:00Z,2026-12-27,cups,cb85be86816b,2026-12-27T04:10:00Z,Emperor_Cup_Japan,Kashiwa Reysol,Gamba Osaka,1-3
+2026-12-28T06:08:00Z,2026-12-27,leagues,2925cd93cce7,2026-12-27T09:00:00Z,Australian_A_League,Adelaide United,Central Coast Mariners,3-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,445ed7fd60b0,2026-12-27T12:30:00Z,Belgium_Pro_League,Anderlecht,St. Truiden,2-2
+2026-12-28T06:08:00Z,2026-12-27,leagues,c09cd07bccd5,2026-12-27T14:00:00Z,Serie_B_Italy,Arezzo,Vicenza Virtus,1-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,f21a29b32107,2026-12-27T14:00:00Z,Liga_Portugal_2,AVS,FC Porto B,2-3
+2026-12-28T06:08:00Z,2026-12-27,leagues,815c2a0bf9e5,2026-12-27T14:00:00Z,Serie_B_Italy,Catanzaro,Empoli,0-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,244b98cc2865,2026-12-27T16:15:00Z,Serie_B_Italy,Cesena,Pisa,2-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,5ae1783229c8,2026-12-27T11:00:00Z,Liga_Portugal_2,Chaves,Torreense,0-2
+2026-12-28T06:08:00Z,2026-12-27,leagues,33dfd27ec6cd,2026-12-27T14:00:00Z,Premier_League,Coventry,Chelsea,1-3
+2026-12-28T06:08:00Z,2026-12-27,leagues,3ed8d2e5fdcc,2026-12-27T14:00:00Z,Serie_B_Italy,Cremonese,Ascoli,1-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,bb0fae52698e,2026-12-27T19:00:00Z,Premier_League,Crystal Palace,Arsenal,1-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,dcc6e6b5e1ae,2026-12-27T20:30:00Z,Liga_Portugal_2,Farense,Portimonense,1-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,c315f862acf1,2026-12-27T18:00:00Z,Liga_Portugal_2,Felgueiras 1932,Academica,2-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,ac84242c4bb3,2026-12-27T15:00:00Z,Belgium_Pro_League,Genk,Lommel United,0-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,4db990c24294,2026-12-27T17:30:00Z,Belgium_Pro_League,Gent,Antwerp,3-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,446cc84dc145,2026-12-27T12:00:00Z,Scottish_Premiership,Heart Of Midlothian,Hibernian,1-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,b091b710ae2d,2026-12-27T18:15:00Z,Belgium_Pro_League,KV Mechelen,Zulte Waregem,2-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,af7fc2e75010,2026-12-27T16:30:00Z,Premier_League,Manchester United,Nottingham Forest,2-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,076de488d821,2026-12-27T14:00:00Z,Serie_B_Italy,Mantova,Padova,1-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,9a9b275595d2,2026-12-27T11:30:00Z,Serie_B_Italy,Modena,Palermo,1-1
+2026-12-28T06:08:00Z,2026-12-27,leagues,054baeb5ee44,2026-12-27T18:30:00Z,Serie_B_Italy,Sampdoria,Hellas Verona,2-3
+2026-12-28T06:08:00Z,2026-12-27,leagues,9b4fbfeee03b,2026-12-27T15:30:00Z,Liga_Portugal,Santa Clara,Estrela,4-0
+2026-12-28T06:08:00Z,2026-12-27,leagues,96a37ece2051,2026-12-27T14:00:00Z,Serie_B_Italy,Sudtirol,Carrarese,0-3
+2026-12-28T06:08:00Z,2026-12-27,leagues,bd5e5c1f2ade,2026-12-27T14:00:00Z,Serie_B_Italy,Virtus Entella,Benevento,1-0
+2026-12-28T06:08:00Z,2026-12-27,cups,9b84caeb0361,2026-12-27T16:00:00Z,AFC_Champions_League_Elite,Al-Nassr,Al-Wasl FC,1-2
