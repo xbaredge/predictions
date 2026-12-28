@@ -25,3 +25,19 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-26.5,2026-12-25T21:48:37Z,2026-12-25T21:47:01Z,leagues,efbb61a62caa,2026-12-26T15:00:00Z,Premier_League,Fulham,Brighton,Brighton -0,1.44,,f87345f4e48e42b80f1a8386989c4eea
 2026-12-26.6,2026-12-26T03:47:20Z,2026-12-26T03:45:35Z,leagues,bd3f8b8aae0b,2026-12-26T15:00:00Z,Scottish_League_One,East Kilbride,Queen of the South,East Kilbride -1,1.47,,87cc6e828798117ebcddf22d15bdba29
 2026-12-26.6,2026-12-26T03:47:20Z,2026-12-26T03:45:35Z,leagues,246edb64b9ca,2026-12-26T20:00:00Z,Premier_League,Newcastle,Manchester City,Newcastle +0.75,1.80,,cbac092e11a5154e8e830d327a911206
+2026-12-27.1,2026-12-24T07:47:30Z,2026-12-24T07:45:47Z,leagues,1b5b3c34ce61,2026-12-27T07:00:00Z,Australian_A_League,Melbourne City,Auckland,Melbourne City +0.5,1.35,,dcdd612a5adfd4824a20d1029c77a6f0
+2026-12-27.2,2026-12-24T11:46:24Z,2026-12-24T11:44:43Z,leagues,9a9b275595d2,2026-12-27T11:30:00Z,Serie_B_Italy,Modena,Palermo,Modena +0.5,1.38,,980d4c400ae5b803c6cf886a63d184fa
+2026-12-27.3,2026-12-24T21:47:39Z,2026-12-24T21:46:01Z,leagues,96a37ece2051,2026-12-27T14:00:00Z,Serie_B_Italy,Sudtirol,Carrarese,Carrarese +0.5,1.48,,573d871c9ea70944202331efe148b70f
+2026-12-27.4,2026-12-25T03:48:19Z,2026-12-25T03:46:07Z,leagues,33dfd27ec6cd,2026-12-27T14:00:00Z,Premier_League,Coventry,Chelsea,Coventry +1.5,1.54,,89ec39afe1b7810f09f2bf91dc6c819c
+2026-12-27.5,2026-12-25T21:48:37Z,2026-12-25T21:47:01Z,leagues,3ed8d2e5fdcc,2026-12-27T14:00:00Z,Serie_B_Italy,Cremonese,Ascoli,Cremonese +0.5,1.36,,794e3f92206939d92e64bdee78ac154c
+2026-12-27.5,2026-12-25T21:48:37Z,2026-12-25T21:47:01Z,leagues,bd5e5c1f2ade,2026-12-27T14:00:00Z,Serie_B_Italy,Virtus Entella,Benevento,Virtus Entella +1,1.35,,4ae726a82e5a3b99f72a5db510f5a3ca
+2026-12-27.5,2026-12-25T21:48:37Z,2026-12-25T21:47:01Z,leagues,9b4fbfeee03b,2026-12-27T15:30:00Z,Liga_Portugal,Santa Clara,Estrela,Santa Clara +0.5,1.33,,7c378b9cbdf46362e8265ad05ca0270d
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,9a9b275595d2,2026-12-27T11:30:00Z,Serie_B_Italy,Modena,Palermo,Over 3.5 cards,1.53,,663acaa4e44bfa8a24d6701af04558af
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,96a37ece2051,2026-12-27T14:00:00Z,Serie_B_Italy,Sudtirol,Carrarese,Carrarese most corners,2.04,,c302eabc35f849fc56ffed1640552cad
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,96a37ece2051,2026-12-27T14:00:00Z,Serie_B_Italy,Sudtirol,Carrarese,Over 3.5 cards,1.58,,ee09bda8c26be82fe8e0906930f1cb58
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,bd5e5c1f2ade,2026-12-27T14:00:00Z,Serie_B_Italy,Virtus Entella,Benevento,Over 3.5 cards,1.50,,b1624821c89f56402daa572810068f95
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,c09cd07bccd5,2026-12-27T14:00:00Z,Serie_B_Italy,Arezzo,Vicenza Virtus,Over 4.5 cards,2.02,,4c8e89cbc06e6b70c071e05f3c71140e
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,054baeb5ee44,2026-12-27T18:30:00Z,Serie_B_Italy,Sampdoria,Hellas Verona,Over 4.5 cards,2.04,,23619a4104b21b0e7eea79568941cd3a
+2026-12-27.6,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,bb0fae52698e,2026-12-27T19:00:00Z,Premier_League,Crystal Palace,Arsenal,Arsenal most corners,1.34,,9e882d4db874cfd6a50e9e285733e894
+2026-12-27.7,2026-12-26T07:47:26Z,2026-12-26T07:45:45Z,cups,9b84caeb0361,2026-12-27T16:00:00Z,AFC_Champions_League_Elite,Al-Nassr,Al-Wasl FC,Al-Nassr -0.25,1.50,,40a028e9e8131ea50470083417e84fa8
+2026-12-27.8,2026-12-27T13:46:44Z,2026-12-27T13:44:51Z,leagues,bb0fae52698e,2026-12-27T19:00:00Z,Premier_League,Crystal Palace,Arsenal,Arsenal -0.5,1.45,,523d6ab399baf4e164c77b3a268133f6
