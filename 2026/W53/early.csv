@@ -1,0 +1,5 @@
+batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,min_odds,star,salt
+2026-12-28.1,2026-12-25T21:48:37Z,2026-12-25T21:47:01Z,leagues,664d91a541b0,2026-12-28T20:45:00Z,Liga_Portugal,FC Porto,Nacional,FC Porto -1.5,1.41,,6b4d538051ec02ea6533b3f30c078197
+2026-12-28.2,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,02b8e69efc1a,2026-12-28T08:00:00Z,Australian_A_League,Sydney,Macarthur,Over 3.5 cards,1.70,,04bfb0bd15f09e19a2df22f1b0d6349b
+2026-12-28.2,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,664d91a541b0,2026-12-28T20:45:00Z,Liga_Portugal,FC Porto,Nacional,Under 4.5 cards,1.98,,dfd05864d53d7c48ff1df6035b890388
+2026-12-28.3,2026-12-27T21:48:01Z,2026-12-27T21:46:24Z,leagues,614c37916d0a,2026-12-28T18:00:00Z,Liga_Portugal,Maritimo,SC Braga,Maritimo +1.75,1.33,,d698731f9ab1eb261d0706daa2a6f5c7
