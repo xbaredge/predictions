@@ -1,2 +1,5 @@
 settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,post_books,post_mean_utc,last_mean,last_books,last_mean_utc,clv_mean_pct,score,result,settle_frac
 2026-12-29T00:56:37Z,2026-12-28.3,leagues,614c37916d0a,2026-12-28T18:00:00Z,Maritimo,SC Braga,Maritimo +1.75,1.33,1.28,5,2026-12-27T21:42:14Z,1.32,5,2026-12-28T15:00:02Z,-3.03,0-2,Half missed,0.25
+2026-12-29T03:47:46Z,2026-12-28.1,leagues,664d91a541b0,2026-12-28T20:45:00Z,FC Porto,Nacional,FC Porto -1.5,1.41,1.34,6,2026-12-25T21:42:38Z,1.34,6,2026-12-28T15:00:02Z,0.00,3-1,Landed,1
+2026-12-29T03:47:46Z,2026-12-28.2,leagues,02b8e69efc1a,2026-12-28T08:00:00Z,Sydney,Macarthur,Over 3.5 cards,1.70,,,,,,,,,Missed,0
+2026-12-29T03:47:46Z,2026-12-28.2,leagues,664d91a541b0,2026-12-28T20:45:00Z,FC Porto,Nacional,Under 4.5 cards,1.98,,,,,,,,,Landed,1
