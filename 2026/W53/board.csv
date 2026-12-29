@@ -1,0 +1,5 @@
+published_utc,run_date,comp,match_id,kickoff_utc,league,home,away,model,p_HOME_WIN,p_DRAW,p_AWAY_WIN,p_OVER_1_5,p_OVER_2_5,p_UNDER_2_5,p_UNDER_3_5,p_BTTS,p_GOALS_1_3,p_GOALS_2_3,p_UPSET,backed
+2026-12-28T06:08:00Z,2026-12-28,leagues,664d91a541b0,2026-12-28T20:45:00Z,Liga_Portugal,FC Porto,Nacional,v3/binary/published,0.8564,0.0906,0.0529,0.9006,0.7268,0.2917,0.4733,0.4540,0.4913,0.3766,0.0500,
+2026-12-28T06:08:00Z,2026-12-28,leagues,fa03f47f51ac,2026-12-28T18:45:00Z,Liga_Portugal,GIL Vicente,Arouca,v3/binary/published,0.4491,0.2929,0.2580,0.7047,0.4593,0.5502,0.7719,0.5257,0.6963,0.4791,0.2598,DRAW
+2026-12-28T06:08:00Z,2026-12-28,leagues,614c37916d0a,2026-12-28T18:00:00Z,Liga_Portugal,Maritimo,SC Braga,v3/binary/published,0.1855,0.2276,0.5869,0.7547,0.5258,0.4571,0.7109,0.5555,0.6436,0.4575,0.2287,
+2026-12-28T06:08:00Z,2026-12-28,leagues,02b8e69efc1a,2026-12-28T08:00:00Z,Australian_A_League,Sydney,Macarthur,v3/binary/published,0.5209,0.2622,0.2169,0.8221,0.6114,0.3949,0.6325,0.6198,0.5888,0.4666,0.2364,
