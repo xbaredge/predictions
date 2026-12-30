@@ -3,3 +3,26 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-28.2,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,02b8e69efc1a,2026-12-28T08:00:00Z,Australian_A_League,Sydney,Macarthur,Over 3.5 cards,1.70,,04bfb0bd15f09e19a2df22f1b0d6349b
 2026-12-28.2,2026-12-26T03:47:20Z,2026-12-26T02:50:26Z,leagues,664d91a541b0,2026-12-28T20:45:00Z,Liga_Portugal,FC Porto,Nacional,Under 4.5 cards,1.98,,dfd05864d53d7c48ff1df6035b890388
 2026-12-28.3,2026-12-27T21:48:01Z,2026-12-27T21:46:24Z,leagues,614c37916d0a,2026-12-28T18:00:00Z,Liga_Portugal,Maritimo,SC Braga,Maritimo +1.75,1.33,,d698731f9ab1eb261d0706daa2a6f5c7
+2026-12-29.1,2026-12-26T21:46:32Z,2026-12-26T21:44:45Z,leagues,29ea811ce956,2026-12-29T17:45:00Z,Israeli_Premier_League,Hapoel Petah Tikva,Maccabi Haifa,Maccabi Haifa -1,1.82,1,d7fa51432787c8ceccb12290fcbc2907
+2026-12-29.1,2026-12-26T21:46:32Z,2026-12-26T21:44:45Z,leagues,3ad4b5c1de95,2026-12-29T18:00:00Z,Israeli_Premier_League,Beitar Jerusalem,Bnei Sakhnin,Beitar Jerusalem -1,1.89,,b4d9d4150f00a3ed5885e9196eb11810
+2026-12-29.1,2026-12-26T21:46:32Z,2026-12-26T21:44:58Z,leagues,5e33b14b1ef8,2026-12-29T18:00:00Z,Israeli_Premier_League,Maccabi Tel Aviv,Hapoel Beer Sheva,Hapoel Beer Sheva +1.5,1.45,,61970d1ae16d2c3b9f32bbe9125be52b
+2026-12-29.1,2026-12-26T21:46:32Z,2026-12-26T21:44:58Z,leagues,1ca5387ad191,2026-12-29T20:45:00Z,Liga_Portugal,Benfica,Sporting CP,Sporting CP +1.5,1.54,,7ae6fd68150ff37e0974a4cbc555471e
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T02:50:14Z,leagues,f20f22d40fbf,2026-12-29T08:45:00Z,Australian_A_League,Melbourne Victory,Wellington Phoenix,Wellington Phoenix most corners,2.74,,4d64257f4ada1c2377748e5ab494d19d
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T02:50:14Z,leagues,29ea811ce956,2026-12-29T17:45:00Z,Israeli_Premier_League,Hapoel Petah Tikva,Maccabi Haifa,Hapoel Petah Tikva most corners,6.80,,78be1432d25ede907716c5d569900f6b
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T02:50:14Z,leagues,4e8d3a7e726b,2026-12-29T18:00:00Z,Liga_Portugal_2,Penafiel,Amarante,Amarante most corners,2.24,,6a24dea70fbe26fc81b7302bb03fe694
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T03:46:38Z,leagues,5fb78f4c0a9c,2026-12-29T19:45:00Z,Championship,Burnley,Lincoln,Burnley +0.5,1.44,,a49ed94aa56a9379b0412fd65e0b516a
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T03:46:38Z,leagues,6854e4c381fe,2026-12-29T19:45:00Z,League_One,Sheffield Wednesday,Mansfield Town,Mansfield Town +1,1.44,,038bc7e0c776fed20e04d7e5286be42c
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T03:46:38Z,leagues,ac4291c5bd3f,2026-12-29T19:45:00Z,League_Two,Colchester,Crawley Town,Crawley Town +1,1.56,,ddc40f0df4dc93c5c8e7c9ac8ac65bd2
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T03:46:38Z,leagues,b71339a48aa8,2026-12-29T19:45:00Z,League_Two,Port Vale,Bristol Rovers,Port Vale +0.5,1.27,1,00480ce5805308cdfeb1c6989a4ff119
+2026-12-29.2,2026-12-27T03:48:32Z,2026-12-27T03:46:38Z,leagues,e8cd312cfe11,2026-12-29T19:45:00Z,League_Two,Accrington ST,Rotherham,Rotherham +1,1.48,,3091899ada315d1647ec0b8c2286f0c4
+2026-12-29.3,2026-12-28T00:48:06Z,2026-12-28T00:46:25Z,leagues,d2c8c9c3dd59,2026-12-29T17:30:00Z,Israeli_Premier_League,Ironi Kiryat Shmona,Hapoel Katamon,Hapoel Katamon +1,1.35,,3dbb3affe25f91a14ae888186e79c490
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,3363aefc17b2,2026-12-29T18:00:00Z,Championship,Wrexham,Blackburn,Blackburn most corners,3.48,,921e11016d28518547108a18737dd98e
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,ca61fa40f573,2026-12-29T19:30:00Z,Premier_League,Tottenham,Brighton,Brighton most corners,2.58,,6f61a02a04a68b3f5116e724d1936e68
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,3bc8f601048b,2026-12-29T19:45:00Z,League_Two,Crewe,Tranmere,Tranmere most corners,2.29,,13d88ab4ade5731926037086127c192c
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,a7062967fd65,2026-12-29T19:45:00Z,Championship,Millwall,Portsmouth,Portsmouth most corners,2.63,,8093523a9868377328f63f7167ebc98c
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T03:46:38Z,leagues,14bf794b1c53,2026-12-29T19:45:00Z,League_Two,Grimsby,Oldham,Grimsby +0.25,1.29,,ae248a1336cb982c4960ad2a23e40e52
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,62aa4c241db7,2026-12-29T20:00:00Z,Championship,Birmingham,Cardiff,Cardiff most corners,2.94,,f148d6eb5eec529e025f38e354145b9d
+2026-12-29.4,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,9c008223c141,2026-12-29T20:15:00Z,Premier_League,Everton,Manchester City,Under 4.5 cards,1.63,,dcaa2cb11bf80dc196cfe60c9184584f
+2026-12-29.5,2026-12-28T21:47:12Z,2026-12-28T21:45:28Z,leagues,85bc123f84d8,2026-12-29T18:45:00Z,Liga_Portugal,Casa Pia,Famalicao,Casa Pia +1,1.29,,3cb7f346ea35a15fe402a8be767bb163
+2026-12-29.6,2026-12-29T11:47:21Z,2026-12-29T11:45:32Z,leagues,7caf2a25fe0a,2026-12-29T19:45:00Z,Championship,Watford,Wolves,Watford +1.25,1.65,,4a0a459d0b5d8de0b23c6b0e6460be65
+2026-12-29.6,2026-12-29T11:47:21Z,2026-12-29T11:45:32Z,leagues,a7062967fd65,2026-12-29T19:45:00Z,Championship,Millwall,Portsmouth,Millwall +0.5,1.31,,f501c1835a7f709a3acb078f6ae43925
