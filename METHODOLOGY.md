@@ -109,9 +109,11 @@ exactly that was.
 
 ## Odds
 
-`price` holds the odds the website showed for that leg, and `price_basis` says what kind they are:
+`odds` holds the odds the website showed for that leg, and `odds_basis` says what kind they are. In
+files up to the week of 28 December 2026, and in `picks_reissued.csv`, the two are called `price` and
+`price_basis`.
 
-| `price_basis` | meaning |
+| `odds_basis` | meaning |
 |---|---|
 | `mean` | the average odds of at least three bookmakers for that market. A betting exchange never enters it. Below three bookmakers there is no average, because two quotes may be one bookmaker counted twice. |
 | `min` | a pick shown at its minimum odds, the lowest odds at which it was published as worth taking. |
@@ -120,7 +122,7 @@ exactly that was.
 
 No file names a bookmaker, an exchange or a data feed, and no odds are one venue's quote: an
 average of several bookmakers is not any one of them, and minimum odds are a threshold, not a
-quote. `edge_pct` is `model_p × price − 1`, the system's own view rather than a measured return,
+quote. `edge_pct` is `model_p × odds − 1`, the system's own view rather than a measured return,
 and is blank on an estimate.
 
 ## Reference odds
@@ -138,7 +140,7 @@ odds.
 
 ## Closing-line value
 
-`clv_mean_pct` = `price ÷ close_mean − 1`: how the odds the pick was published at compare with
+`clv_mean_pct` = `odds ÷ close_mean − 1`: how the odds the pick was published at compare with
 the market just before kickoff. Both are averages of several bookmakers, so both carry the
 bookmakers' margin and it largely cancels; a positive number means the market moved towards the
 pick after it was published. It is blank on an estimate.
@@ -160,8 +162,8 @@ feed. `settle_frac` is the fraction of the stake that **won**:
 | 0.25 | quarter line, half lost and half refunded |
 | 0.0 | lost outright |
 
-**No money column is published.** The net return on a one unit stake follows from `price` and
-`settle_frac`: with `m = 2 × settle_frac − 1`, it is `m × (price − 1)` when `m` is positive and
+**No money column is published.** The net return on a one unit stake follows from `odds` and
+`settle_frac`: with `m = 2 × settle_frac − 1`, it is `m × (odds − 1)` when `m` is positive and
 `m` when it is negative. `tools/verify.py` computes it, at `mean` and `min` odds only.
 
 ## Early picks

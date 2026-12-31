@@ -46,8 +46,9 @@ were picked on those days is also fixed in this repository, in the committed `bo
 
 ## Odds
 
-The odds in this repository are the ones the website showed. The column is called `price`, and
-`price_basis` says which kind it is:
+The odds in this repository are the ones the website showed. They are in the column `odds`, and
+`odds_basis` says which kind they are (in files up to the week of 28 December 2026 the two are called
+`price` and `price_basis`):
 
 - `mean`: the average odds of at least three bookmakers for that market. A betting exchange
   never enters it.

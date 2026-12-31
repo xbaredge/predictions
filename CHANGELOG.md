@@ -7,7 +7,8 @@ a change in meaning is announced.
 
 - League matches are published with a new model generation from the run of 31 December 2026.
 - From the week of 4 January 2027, `board.csv` and `picks.csv` name the generation of every row in
-  a new column, `model_generation`. Files already published keep their form.
+  a new column, `model_generation`. In `picks.csv` and `settled.csv`, `price` and `price_basis` are
+  called `odds` and `odds_basis` from then on. Files already published keep their form.
 - When you assess the probabilities, take each generation by itself.
 - Clarified in `METHODOLOGY.md`: picks are selected by the system's own rules, not by the published
   probability. This has not changed.

@@ -34,7 +34,8 @@ PICKS_V2 = ["published_utc", "run_date", "comp", "match_id", "kickoff_utc", "lea
             "market", "gradable", "model_p", "model_fair_odds", "price", "price_basis", "edge_pct",
             "open_mean", "open_mean_utc", "open_books", "combinations", "model"]
 # From the week of 4 January 2027 the board and the picks also say which generation of models a row
-# comes from (`model_generation`).
+# comes from (`model_generation`), and `price` / `price_basis` are called `odds` / `odds_basis`.
+RENAMED = {"price": "odds", "price_basis": "odds_basis"}
 COMMITTED_AT = re.compile(r"committed (\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ)")
 
 
@@ -61,10 +62,15 @@ def blob(cols, rs):
     return hashlib.sha256(buf.getvalue().encode()).hexdigest()
 
 
-def with_gen(head):
-    """The same header with the `model_generation` column, which follows `model` (files from 2027/W01 on)."""
+def new_form(head):
+    """The same header as files from 2027/W01 on have it: `model_generation` after `model`, `odds` for `price`."""
     i = head.index("model") + 1
-    return head[:i] + ["model_generation"] + head[i:]
+    return [RENAMED.get(c, c) for c in head[:i] + ["model_generation"] + head[i:]]
+
+
+def shown(r):
+    """(odds, basis) of a settled row, in either form."""
+    return (r["odds"], r["odds_basis"]) if "odds_basis" in r else (r.get("price"), r.get("price_basis"))
 
 
 def week_header(repo, name, date):
@@ -119,7 +125,7 @@ def commitments(repo):
                     heads += [PICKS_V2, PICKS_PRELAUNCH]
                 heads = [h for h in heads if h]
                 if name in ("board", "picks"):
-                    heads += [with_gen(h) for h in heads if "model_generation" not in h]
+                    heads += [new_form(h) for h in heads if "model_generation" not in h]
                 if not heads:                               # no file of this kind released anywhere yet
                     out.append((base, name, "embargoed", 0, 0))
                     continue
@@ -291,8 +297,8 @@ def main():
     keep = [r for r in settled if (not a.market or r["market"] == a.market) and r["kickoff_utc"] >= a.since]
     n = len(keep)
     wins = sum(1 for r in keep if r["result"] == "1")
-    priced = [r for r in keep if r.get("price_basis") in SHOWN and num(r.get("price")) is not None]
-    pnl = sum(net_return(num(r["price"]), num(r["settle_frac"])) or 0.0 for r in priced)
+    priced = [r for r in keep if shown(r)[1] in SHOWN and num(shown(r)[0]) is not None]
+    pnl = sum(net_return(num(shown(r)[0]), num(r["settle_frac"])) or 0.0 for r in priced)
     clv = [num(r["clv_mean_pct"]) for r in keep if num(r.get("clv_mean_pct")) is not None]
     re_keys = {(r["run_date"], key(r), r["market"]) for r in reissued}
     gradable = [r for r in picks + reissued if r.get("gradable", "1") == "1"]
@@ -330,8 +336,8 @@ def main():
             b = by[r["market"]]
             b[0] += 1
             b[1] += r["result"] == "1"
-            if r.get("price_basis") in SHOWN:
-                b[2] += net_return(num(r["price"]), num(r["settle_frac"])) or 0.0
+            if shown(r)[1] in SHOWN:
+                b[2] += net_return(num(shown(r)[0]), num(r["settle_frac"])) or 0.0
         print("\n  market            n   won      net")
         for m, (c, w, p) in sorted(by.items(), key=lambda kv: -kv[1][0]):
             print(f"  {m:<16} {c:>3} {w:>5} {p:>+8.2f}")
