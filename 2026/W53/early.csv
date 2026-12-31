@@ -26,3 +26,26 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-29.5,2026-12-28T21:47:12Z,2026-12-28T21:45:28Z,leagues,85bc123f84d8,2026-12-29T18:45:00Z,Liga_Portugal,Casa Pia,Famalicao,Casa Pia +1,1.29,,3cb7f346ea35a15fe402a8be767bb163
 2026-12-29.6,2026-12-29T11:47:21Z,2026-12-29T11:45:32Z,leagues,7caf2a25fe0a,2026-12-29T19:45:00Z,Championship,Watford,Wolves,Watford +1.25,1.65,,4a0a459d0b5d8de0b23c6b0e6460be65
 2026-12-29.6,2026-12-29T11:47:21Z,2026-12-29T11:45:32Z,leagues,a7062967fd65,2026-12-29T19:45:00Z,Championship,Millwall,Portsmouth,Millwall +0.5,1.31,,f501c1835a7f709a3acb078f6ae43925
+2026-12-30.1,2026-12-27T21:48:01Z,2026-12-27T21:46:24Z,leagues,b4d9957dee68,2026-12-30T19:45:00Z,Scottish_Premiership,Kilmarnock,Falkirk,Kilmarnock +0.5,1.33,,c65ab0ddf6f0a0d693700b52a01a5c7e
+2026-12-30.1,2026-12-27T21:48:01Z,2026-12-27T21:46:24Z,leagues,d0a80af288ec,2026-12-30T19:45:00Z,Scottish_Premiership,Aberdeen,Motherwell,Motherwell +1,1.34,,1baa2f2aa345f3346a6f5206cb71e815
+2026-12-30.1,2026-12-27T21:48:01Z,2026-12-27T21:46:24Z,leagues,ddcc62b68fee,2026-12-30T20:15:00Z,Liga_Portugal,Estoril,Alverca,Estoril +0.25,1.71,,9f31436dae16352e8f60d5048705e5c8
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,520b50cc4402,2026-12-30T19:30:00Z,Premier_League,Manchester United,Sunderland,Under 5.5 cards,1.61,,b098dd973a1fa48234a455606905a1d2
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,bdcf7793844e,2026-12-30T19:30:00Z,Premier_League,Coventry,Brentford,Coventry most corners,2.77,,8bc1ecf88e082314d30f37e755b33961
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,cfff53114e6e,2026-12-30T19:30:00Z,Premier_League,Crystal Palace,Bournemouth,Bournemouth most corners,1.51,,93877257bfcbf5e4f26a92ced5330f88
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,cfff53114e6e,2026-12-30T19:30:00Z,Premier_League,Crystal Palace,Bournemouth,Over 3.5 cards,1.58,,332ef95adcbb8d906f6e30e67d99b4a9
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T03:46:38Z,leagues,a973e554d5f4,2026-12-30T19:30:00Z,Premier_League,Newcastle,Nottingham Forest,Newcastle +0,1.64,,6eca952898d6ad13dea93dee69310cf9
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,b4d9957dee68,2026-12-30T19:45:00Z,Scottish_Premiership,Kilmarnock,Falkirk,Kilmarnock most corners,1.64,,37eb7e3bb76f9f22a77412651903f1a6
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,cef589474a6e,2026-12-30T19:45:00Z,Scottish_Premiership,Dundee Utd,Celtic,Dundee Utd most corners,4.91,,c8048e82e02388aa1c535f021970bbda
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,877c82ae1232,2026-12-30T20:15:00Z,Premier_League,Ipswich,Chelsea,Over 4.5 cards,1.96,,21ef7cc189e12afeb83b6b1897b54aa1
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,ddcc62b68fee,2026-12-30T20:15:00Z,Liga_Portugal,Estoril,Alverca,Estoril most corners,2.22,,1602f2492a8e850ae20c6a429447ecc1
+2026-12-30.2,2026-12-28T03:48:17Z,2026-12-28T02:50:26Z,leagues,ddcc62b68fee,2026-12-30T20:15:00Z,Liga_Portugal,Estoril,Alverca,Under 5.5 cards,1.72,,ff5cdf744f2b62e1d792c3019cfe0edf
+2026-12-30.3,2026-12-28T21:47:12Z,2026-12-28T21:45:28Z,leagues,2c2b96dcbbb1,2026-12-30T17:45:00Z,Israeli_Premier_League,Hapoel Haifa,Maccabi Netanya,Maccabi Netanya -0,1.56,,c7ed28cd15535bba004ffb97a2fc2218
+2026-12-30.4,2026-12-29T03:47:46Z,2026-12-29T02:50:28Z,leagues,dc39da6f67e1,2026-12-30T19:45:00Z,Scottish_Premiership,Hibernian,ST Mirren,ST Mirren most corners,3.60,,37d71fbd9038d71ceec4227704ade502
+2026-12-30.4,2026-12-29T03:47:46Z,2026-12-29T02:50:28Z,leagues,877c82ae1232,2026-12-30T20:15:00Z,Premier_League,Ipswich,Chelsea,Chelsea most corners,1.60,,433141558200504bc903d0896d1ce5dc
+2026-12-30.4,2026-12-29T03:47:46Z,2026-12-29T03:46:04Z,leagues,783a11677e3c,2026-12-30T20:15:00Z,Liga_Portugal_2,Lusitânia Lourosa,União de Leiria,Lusitânia Lourosa +0.5,1.43,,934e933511af33b9c8a4ec1f3a920591
+2026-12-30.5,2026-12-29T11:47:21Z,2026-12-29T11:45:32Z,leagues,877c82ae1232,2026-12-30T20:15:00Z,Premier_League,Ipswich,Chelsea,Ipswich +1.5,1.56,,a031a2ed563680806da5e31d441aa564
+2026-12-30.6,2026-12-29T21:49:00Z,2026-12-29T21:46:34Z,leagues,520b50cc4402,2026-12-30T19:30:00Z,Premier_League,Manchester United,Sunderland,Sunderland +1.25,1.74,,7a946fb7066f0209e2ee1a0307c00603
+2026-12-30.6,2026-12-29T21:49:00Z,2026-12-29T21:46:34Z,leagues,cfff53114e6e,2026-12-30T19:30:00Z,Premier_League,Crystal Palace,Bournemouth,Bournemouth +0.5,1.34,,ce3aa8e30ad30f6d68438a1f76996abb
+2026-12-30.7,2026-12-30T07:47:14Z,2026-12-30T07:45:13Z,leagues,c83f62c0d55f,2026-12-30T18:00:00Z,Liga_Portugal_2,Benfica B,Sporting CP B,Sporting CP B +0.25,1.90,1,7d3e0f3c4ce82c655b1deb83e260c45f
+2026-12-30.8,2026-12-30T15:06:01Z,2026-12-30T15:04:22Z,leagues,408aa73401ea,2026-12-30T19:30:00Z,Premier_League,Fulham,Arsenal,Fulham +1.5,1.60,,ec5308b11f65c4b51f878f07bde9c85a
+2026-12-30.8,2026-12-30T15:06:01Z,2026-12-30T15:04:22Z,leagues,e7fa701511a7,2026-12-30T19:45:00Z,Scottish_Premiership,Rangers,Dundee,Rangers -1.5,1.43,,f6bbbada0d42393cd52a749e0acbcc25
