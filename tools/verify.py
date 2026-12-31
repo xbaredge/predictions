@@ -6,7 +6,7 @@
 No dependencies, no network. It checks the promises this repo makes, then prints the record:
 
   1. every commitment matches the rows released for it. Picks first published in the pre-launch
-     ledger and re-issued here at the website's price are reported as re-issued: their original
+     ledger and re-issued here at the website's odds are reported as re-issued: their original
      rows check against the same commitments in that repository (see README.md)
   2. every published row pre-dates its own kickoff, and no fixture, leg or early pick appears twice
   3. every settled row points at a pick that was published first
@@ -19,7 +19,7 @@ import argparse, csv, datetime, glob, hashlib, io, os, re, sys
 from collections import defaultdict
 
 UNCOMMITTED = "uncommitted"
-SHOWN = ("mean", "min")                 # a price somebody could have taken; 'estimate' never is
+SHOWN = ("mean", "min")                 # odds somebody could have taken; 'estimate' never is
 # How an early pick counts towards the hit rate, as the website counts it: a half result is half
 # a leg, a void is left out.
 EARLY_SCORE = {"Landed": (1.0, 1.0), "Half landed": (0.5, 0.5), "Missed": (0.0, 1.0),
@@ -33,6 +33,8 @@ PICKS_PRELAUNCH = ["published_utc", "run_date", "comp", "match_id", "kickoff_utc
 PICKS_V2 = ["published_utc", "run_date", "comp", "match_id", "kickoff_utc", "league", "home", "away",
             "market", "gradable", "model_p", "model_fair_odds", "price", "price_basis", "edge_pct",
             "open_mean", "open_mean_utc", "open_books", "combinations", "model"]
+# From the week of 4 January 2027 the board and the picks also say which generation of models a row
+# comes from (`model_generation`).
 COMMITTED_AT = re.compile(r"committed (\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ)")
 
 
@@ -57,6 +59,12 @@ def blob(cols, rs):
     for r in rs:
         w.writerow(r)
     return hashlib.sha256(buf.getvalue().encode()).hexdigest()
+
+
+def with_gen(head):
+    """The same header with the `model_generation` column, which follows `model` (files from 2027/W01 on)."""
+    i = head.index("model") + 1
+    return head[:i] + ["model_generation"] + head[i:]
 
 
 def week_header(repo, name, date):
@@ -110,6 +118,8 @@ def commitments(repo):
                 if name == "picks":
                     heads += [PICKS_V2, PICKS_PRELAUNCH]
                 heads = [h for h in heads if h]
+                if name in ("board", "picks"):
+                    heads += [with_gen(h) for h in heads if "model_generation" not in h]
                 if not heads:                               # no file of this kind released anywhere yet
                     out.append((base, name, "embargoed", 0, 0))
                     continue
@@ -162,7 +172,7 @@ def num(v):
 def net_return(price, frac):
     """Net return on a one-unit stake. `settle_frac` is the fraction WON: 1.0 won, 0.75 quarter
     line half won, 0.5 push (stake back), 0.25 quarter line half lost, 0.0 lost. With
-    m = 2*frac - 1: the winning part is paid at the price, the losing part costs its stake."""
+    m = 2*frac - 1: the winning part is paid at the odds, the losing part costs its stake."""
     if price is None or frac is None:
         return None
     m = 2.0 * frac - 1.0
@@ -231,7 +241,7 @@ def early(repo, since=""):
         clv = [num(r.get("clv_mean_pct")) for r in keep if num(r.get("clv_mean_pct")) is not None]
         line = f"  {label:<11} settled {len(keep):>4}"
         if weight:
-            line += f"  hit rate {hit / weight * 100:.1f}%  - the minimum prices imply {implied / weight * 100:.1f}%"
+            line += f"  hit rate {hit / weight * 100:.1f}%  - the minimum odds imply {implied / weight * 100:.1f}%"
         if clv:
             line += f"  CLV {sum(clv) / len(clv):+.2f}% ({len(clv)})"
         print(line + (f"  ({voids} void)" if voids else ""))
@@ -291,7 +301,7 @@ def main():
 
     print(f"board:    {len(board):>6} fixtures")
     print(f"picks:    {len(picks) + len(reissued):>6} legs published"
-          + (f"  ({len(reissued)} re-issued at the website's price - see README.md)" if reissued else ""))
+          + (f"  ({len(reissued)} re-issued at the website's odds - see README.md)" if reissued else ""))
     print(f"settled:  {n:>6} legs" + (f"  (filtered: market={a.market or 'all'}, from={a.since or 'start'})"
                                       if a.market or a.since else ""))
     print(f"pending:  {len(waiting):>6} gradable legs not yet settled")
@@ -310,7 +320,7 @@ def main():
         print(f"\nhit rate:  {wins}/{n} = {wins / n * 100:.1f}%"
               + (f"  ({sum(1 for r in keep if (r['run_date'], key(r), r['market']) in re_keys)} re-issued)" if re_keys else ""))
         if priced:
-            print(f"net:       {pnl:+.2f} units on {len(priced)} legs at the website's price, one unit each"
+            print(f"net:       {pnl:+.2f} units on {len(priced)} legs at the website's odds, one unit each"
                   f"  ->  {pnl / len(priced) * 100:+.2f}%")
         if clv:
             print(f"CLV:       mean {sum(clv) / len(clv):+.2f}% over {len(clv)} legs "
@@ -326,7 +336,7 @@ def main():
         for m, (c, w, p) in sorted(by.items(), key=lambda kv: -kv[1][0]):
             print(f"  {m:<16} {c:>3} {w:>5} {p:>+8.2f}")
         print("\nA few dozen settled legs is a very small sample: a short-run result is mostly variance.\n"
-              "Prices are the website's: the average of 3+ bookmakers, or a pick's minimum. A leg priced\n"
+              "Odds are the website's: the average of 3+ bookmakers, or a pick's minimum. A leg shown\n"
               "at the model's own estimate never counts towards the return.")
     if not a.market:
         problems += early(a.repo, a.since)

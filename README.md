@@ -1,7 +1,7 @@
 # X̄BAR EDGE — public prediction ledger
 
 Every football prediction this system makes, fixed **before kickoff** and published once the
-matches are over, with the price the website showed for it. Nothing already published is ever
+matches are over, with the odds the website showed for it. Nothing already published is ever
 edited.
 
 The point is timing. A prediction is only worth anything if it was fixed before the match, so
@@ -37,26 +37,27 @@ commitments, and the timestamp proofs that anchor them, are copied here byte for
 the board, goals and scores rows they cover: those check against the same commitments here.
 
 The picks of those days are in `picks_reissued.csv` instead of `picks.csv`. The pre-launch ledger
-published each pick with the price of a single bookmaker or exchange; here every price is the one
-the website showed (see below), so those rows were re-issued with it, and `reissued_utc` says when.
-Changing a price changes the hash, so their picks commitments do not check in this repository.
+published each pick with the odds of a single bookmaker or exchange; here the odds are always the
+ones the website showed (see below), so those rows were re-issued with them, and `reissued_utc` says when.
+Changing the odds changes the hash, so their picks commitments do not check in this repository.
 They do check in the pre-launch repository, against the rows as first published. Which markets
 were picked on those days is also fixed in this repository, in the committed `board.csv`: its
 `backed` column names them, beside every probability.
 
-## Prices
+## Odds
 
-Every price in this repository is the one the website showed:
+The odds in this repository are the ones the website showed. The column is called `price`, and
+`price_basis` says which kind it is:
 
-- `mean`: the average of at least three bookmakers' prices for that market. A betting exchange
+- `mean`: the average odds of at least three bookmakers for that market. A betting exchange
   never enters it.
-- `min`: a pick shown at its minimum price, the lowest price at which it was published as worth
+- `min`: a pick shown at its minimum odds, the lowest odds at which it was published as worth
   taking.
-- `estimate`: the model's own price for a market no bookmaker quoted. Nobody could have bet it,
-  so it never counts towards a return.
+- `estimate`: the model's own odds for a market no bookmaker quoted. Nobody could have bet at them,
+  so they never count towards a return.
 
-No file names a bookmaker, and no price is one bookmaker's or one exchange's quote. The reference
-prices before kickoff are averages of at least three bookmakers in the same way.
+No file names a bookmaker, and no odds are one bookmaker's or one exchange's quote. The reference
+odds before kickoff are averages of at least three bookmakers in the same way.
 
 ## What is here
 
@@ -66,10 +67,10 @@ commitments/early/            the SHA-256 of each day's early picks, published b
 2026/W48/board.csv            every fixture the model rated, with its probability for each market
 2026/W48/goals.csv            the total-goals distribution implied by those probabilities
 2026/W48/scores.csv           the most likely scorelines, as far as the engine records them
-2026/W48/picks.csv            the legs the system backed, at the website's price
-2026/W48/picks_reissued.csv   20 November onwards, until this repository opened: picks re-issued at the website's price
+2026/W48/picks.csv            the legs the system backed, at the website's odds
+2026/W48/picks_reissued.csv   20 November onwards, until this repository opened: picks re-issued at the website's odds
 2026/W48/results.csv          the final score of every fixture on the board, added after the match
-2026/W48/settled.csv          backed legs graded, with the average price before kickoff and CLV
+2026/W48/settled.csv          backed legs graded, with the average odds before kickoff and CLV
 2026/W48/early.csv            early picks, published ahead of the main board †
 2026/W48/early_settled.csv    early picks graded, with the market around them
 stamps/                       timestamp proofs, one per upload
@@ -77,6 +78,9 @@ tools/verify.py               recomputes the record from the files in this repo 
 ```
 
 One folder per ISO week. Each upload appends; a published line never changes.
+
+From the week of 4 January 2027, `board.csv` and `picks.csv` name the model generation of every row
+in `model_generation`. `METHODOLOGY.md` lists the generations and their dates.
 
 † Rows marked `uncommitted` in the `batch` column of `early.csv` were published on the website
 but never committed before kickoff: early picks were added to the ledger on 25 November 2026, and
@@ -87,7 +91,7 @@ the ones published from 20 November until then are included so the record is com
 The website also publishes early picks, ahead of the day's main board. They have their own files
 and their own commitments (`commitments/early/`, one per kickoff date) and work the same way: a
 hash before kickoff, the rows once the matches are over. An early pick is the pick as the website
-showed it, with the **minimum** price it was published at. `early_settled.csv` adds the average of
+showed it, with the **minimum** odds it was published at. `early_settled.csv` adds the average of
 three or more bookmakers on the same line when the pick was posted and before kickoff.
 `tools/verify.py` reports early picks separately from the main picks.
 
@@ -122,9 +126,9 @@ alone can always be assembled after the fact; a full board with scores cannot.
 ## What these numbers are not
 
 - They are **not** a claim that the system beats the market. Judge that from `settled.csv`.
-- A price is what the website showed, not a price that was certainly available at every
+- The odds are what the website showed, not odds that were certainly available at every
   bookmaker. An average of several bookmakers is not any one of them.
-- **No money column is published.** The net return follows from the price and the grade;
+- **No money column is published.** The net return follows from the odds and the grade;
   `tools/verify.py` computes it.
 - Nothing here is betting advice.
 

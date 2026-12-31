@@ -52,21 +52,31 @@ Here is what was carried over, and how:
   files of the pre-launch repository as they stood that day; here, only its `commitments/` lines
   apply.
 - **Re-issued:** the picks of those days, in `picks_reissued.csv`. The pre-launch ledger published
-  each pick with the price one venue offered. Here every price is the website's, so those picks
-  were re-issued with it: every column but the prices is copied from the original row, and
-  `reissued_utc` says when the re-issue was made. A changed price changes the hash, so these
+  each pick with the odds one venue offered. Here the odds are always the website's, so those picks
+  were re-issued with them: every column but the odds is copied from the original row, and
+  `reissued_utc` says when the re-issue was made. Changed odds change the hash, so these
   picks commitments are reported by `tools/verify.py` as *re-issued*. They check in the
   pre-launch repository, against the rows as first published. Which markets were picked is also
   fixed here, in each committed board row's `backed` column.
-- **Rebuilt here:** `settled.csv` for those picks, graded at the website's price.
+- **Rebuilt here:** `settled.csv` for those picks, graded at the website's odds.
 
 ## The probability
 
-`p_*` is the probability the system serves, the same number shown on the website and used to
-select bets. It comes from gradient-boosted models, one per market, plus a serving layer that
-adjusts for team form and, where lineups are known, for absences. The `model` column names the
-version and the producer that generated it (`v3/binary/published`, where `/published` means the
-probability is the one the website shows). Any change is dated in `CHANGELOG.md`.
+`p_*` is the probability the website shows (`/published` in the `model` column says so). It comes
+from machine-learning models, which are replaced by a new generation from time to time:
+
+| `model_generation` | matches |
+|---|---|
+| 1 | leagues to 27 December 2026; cups and women until `CHANGELOG.md` dates their change |
+| 2 | leagues from 28 December 2026; national teams from 22 November 2026 |
+| 3 | leagues from 31 December 2026; a match it has no number for stays in generation 2 |
+
+`board.csv` and `picks.csv` carry the column from the week of 4 January 2027 (`2027/W01`). For
+earlier files the dates above and the `model` column tell. An empty cell means that the generation
+could not be determined.
+
+Picks are selected by the system's own rules, not by this number. A pick's `model_p` is the
+probability shown for it, so `edge_pct` can be negative. Any change is dated in `CHANGELOG.md`.
 
 Markets published on the board: match result (`HOME_WIN`, `DRAW`, `AWAY_WIN`), goal totals
 (`OVER_1_5`, `OVER_2_5`, `UNDER_2_5`, `UNDER_3_5`), both teams to score (`BTTS`), goal bands
@@ -80,10 +90,10 @@ Markets published on the board: match result (`HOME_WIN`, `DRAW`, `AWAY_WIN`), g
 `p_4plus` = P(over 3.5). The thresholds it is derived from are published in the same row, so the
 arithmetic can be checked.
 
-These come from separate models, one per market, rather than from a single model of goals. They
-can therefore disagree slightly: in rare rows a bucket comes out negative. Those rows carry
-`coherent=0` and are published unchanged rather than quietly adjusted. `p_over_2_5` and
-`p_under_2_5` are separate model outputs and do not sum to exactly 1.
+In generations 1 and 2 the markets are estimated separately and can disagree slightly: in rare rows
+a bucket comes out negative. Those rows carry `coherent=0` and are published unchanged rather than
+quietly adjusted, and `p_over_2_5` and `p_under_2_5` do not sum to exactly 1. In generation 3 the
+markets agree with each other.
 
 ## Scorelines
 
@@ -97,38 +107,38 @@ can join on `match_id` and ask how often the actual score was among the scorelin
 before kickoff, and compare that with `p_covered`, which is what the model claimed the chance of
 exactly that was.
 
-## Prices
+## Odds
 
-`price` is the price the website showed for that leg, and `price_basis` says what kind it is:
+`price` holds the odds the website showed for that leg, and `price_basis` says what kind they are:
 
 | `price_basis` | meaning |
 |---|---|
-| `mean` | the average of at least three bookmakers' prices for that market. A betting exchange never enters it. Below three bookmakers there is no average, because two quotes may be one bookmaker counted twice. |
-| `min` | a pick shown at its minimum price, the lowest price at which it was published as worth taking. |
-| `estimate` | the model's own price for a market no bookmaker quoted. Nobody could have bet it. |
-| blank | the website showed no price for that leg. It is still a prediction. |
+| `mean` | the average odds of at least three bookmakers for that market. A betting exchange never enters it. Below three bookmakers there is no average, because two quotes may be one bookmaker counted twice. |
+| `min` | a pick shown at its minimum odds, the lowest odds at which it was published as worth taking. |
+| `estimate` | the model's own odds for a market no bookmaker quoted. Nobody could have bet at them. |
+| blank | the website showed no odds for that leg. It is still a prediction. |
 
-No file names a bookmaker, an exchange or a data feed, and no price is one venue's quote: an
-average of several bookmakers is not any one of them, and a minimum price is a threshold, not a
+No file names a bookmaker, an exchange or a data feed, and no odds are one venue's quote: an
+average of several bookmakers is not any one of them, and minimum odds are a threshold, not a
 quote. `edge_pct` is `model_p × price − 1`, the system's own view rather than a measured return,
 and is blank on an estimate.
 
-## Reference prices
+## Reference odds
 
-`open_mean` is the average of the bookmakers' prices at the first capture at which at least
+`open_mean` is the average of the bookmakers' odds at the first capture at which at least
 three of them quoted the market, never one later than the row's own `published_utc`.
 `close_mean` in `settled.csv` is the same average at the last such capture before kickoff.
 `open_books` and `close_books` give how many bookmakers stood behind each. A betting exchange
-never enters either. Where no capture had three bookmakers, the price is withheld and only the
+never enters either. Where no capture had three bookmakers, the odds are withheld and only the
 count is published.
 
-Prices are captured on a schedule, so `close_mean` can be hours old at kickoff: it is not a
-closing price. Equally, `open_mean` is from the first capture we hold, not a bookmaker's opening
-price.
+Odds are captured on a schedule, so `close_mean` can be hours old at kickoff: these are not
+closing odds. Equally, `open_mean` is from the first capture we hold, not a bookmaker's opening
+odds.
 
 ## Closing-line value
 
-`clv_mean_pct` = `price ÷ close_mean − 1`: how the price the pick was published at compares with
+`clv_mean_pct` = `price ÷ close_mean − 1`: how the odds the pick was published at compare with
 the market just before kickoff. Both are averages of several bookmakers, so both carry the
 bookmakers' margin and it largely cancels; a positive number means the market moved towards the
 pick after it was published. It is blank on an estimate.
@@ -152,7 +162,7 @@ feed. `settle_frac` is the fraction of the stake that **won**:
 
 **No money column is published.** The net return on a one unit stake follows from `price` and
 `settle_frac`: with `m = 2 × settle_frac − 1`, it is `m × (price − 1)` when `m` is positive and
-`m` when it is negative. `tools/verify.py` computes it, at `mean` and `min` prices only.
+`m` when it is negative. `tools/verify.py` computes it, at `mean` and `min` odds only.
 
 ## Early picks
 
@@ -173,9 +183,9 @@ The columns of `early.csv`:
 | `committed_utc` | when the hash was published. The proof covers this time: the row existed, unchanged, by then |
 | `posted_utc` | when the website first listed the pick, from our own clock. Nothing here proves it |
 | `pick` | the pick as the website showed it: a team and a handicap line (`Derby +0.5`), a goals line (`Under 3.5`), or a corners or cards pick (`Over 9.5 corners`, `Derby most corners`, `Under 4.5 cards`) |
-| `min_odds` | the lowest price the pick was published at. Anyone who took it was paid this or more |
+| `min_odds` | the lowest odds the pick was published at. Anyone who took it was paid this or more |
 | `star` | 1 where the website marked the pick ✦ |
-| `salt` | 32 random hex characters. An early pick has only a few fields, so without a salt a small batch could be found by hashing every likely pick and price until one matched |
+| `salt` | 32 random hex characters. An early pick has only a few fields, so without a salt a small batch could be found by hashing every likely pick and odds until one matched |
 
 `comp`, `match_id`, `kickoff_utc`, `league`, `home` and `away` mean what they mean in the other
 files.
@@ -197,23 +207,23 @@ line and side:
 
 | column | meaning |
 |---|---|
-| `post_mean`, `post_books`, `post_mean_utc` | the average of the bookmakers' prices at the last capture, at or before the pick was posted, at which at least three of them quoted that line; how many, and when |
+| `post_mean`, `post_books`, `post_mean_utc` | the average of the bookmakers' odds at the last capture, at or before the pick was posted, at which at least three of them quoted that line; how many, and when |
 | `last_mean`, `last_books`, `last_mean_utc` | the same at the last such capture before kickoff |
-| `clv_mean_pct` | `post_mean ÷ last_mean − 1`: how the market's price when the pick was posted compares with the market before kickoff |
+| `clv_mean_pct` | `post_mean ÷ last_mean − 1`: how the market's odds when the pick was posted compare with the market before kickoff |
 
 A betting exchange never enters these averages, and below three bookmakers they are withheld.
 `tools/verify.py` gives the early hit rate the way the website counts it, where a half result is
-half a leg and a void is left out, beside the rate the minimum prices imply. It gives no return
-figure for early picks: the minimum is a threshold, not the price anyone took.
+half a leg and a void is left out, beside the rate the minimum odds imply. It gives no return
+figure for early picks: the minimum is a threshold, not the odds anyone took.
 
 For a corners or cards pick `score` is blank, because it is not settled on goals, and so are the
-averages of the bookmakers' prices. A yellow card counts one and a red card two; a second yellow
+averages of the bookmakers' odds. A yellow card counts one and a red card two; a second yellow
 card is not counted.
 
 ## Limits worth stating
 
 - The fixtures covered are those the model has trained leagues for; the board is not every match
   played that day.
-- An average of several bookmakers is not a price any one of them offered, and the money
-  available at a price may have been small.
+- An average of several bookmakers is not what any one of them offered, and the money
+  available at given odds may have been small.
 - A sample this size says very little. A short-run result here is mostly variance.
