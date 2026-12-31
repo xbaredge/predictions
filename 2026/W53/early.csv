@@ -49,3 +49,5 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-30.7,2026-12-30T07:47:14Z,2026-12-30T07:45:13Z,leagues,c83f62c0d55f,2026-12-30T18:00:00Z,Liga_Portugal_2,Benfica B,Sporting CP B,Sporting CP B +0.25,1.90,1,7d3e0f3c4ce82c655b1deb83e260c45f
 2026-12-30.8,2026-12-30T15:06:01Z,2026-12-30T15:04:22Z,leagues,408aa73401ea,2026-12-30T19:30:00Z,Premier_League,Fulham,Arsenal,Fulham +1.5,1.60,,ec5308b11f65c4b51f878f07bde9c85a
 2026-12-30.8,2026-12-30T15:06:01Z,2026-12-30T15:04:22Z,leagues,e7fa701511a7,2026-12-30T19:45:00Z,Scottish_Premiership,Rangers,Dundee,Rangers -1.5,1.43,,f6bbbada0d42393cd52a749e0acbcc25
+2026-12-31.1,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,c3f45f532706,2026-12-31T08:00:00Z,Australian_A_League,Central Coast Mariners,Melbourne City,Melbourne City most corners,1.57,,9d2931d413237f88ac8677ecf80d2fb7
+2026-12-31.2,2026-12-30T11:48:16Z,2026-12-30T11:46:26Z,cups,54b85a37d9b6,2026-12-31T11:00:00Z,Taca_de_Portugal,Felgueiras 1932,Estrela,Felgueiras 1932 +0.25,2.01,1,4526d2f314d35d4a477d760de13c92b7
