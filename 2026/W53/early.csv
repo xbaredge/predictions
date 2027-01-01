@@ -51,3 +51,41 @@ batch,committed_utc,posted_utc,comp,match_id,kickoff_utc,league,home,away,pick,m
 2026-12-30.8,2026-12-30T15:06:01Z,2026-12-30T15:04:22Z,leagues,e7fa701511a7,2026-12-30T19:45:00Z,Scottish_Premiership,Rangers,Dundee,Rangers -1.5,1.43,,f6bbbada0d42393cd52a749e0acbcc25
 2026-12-31.1,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,c3f45f532706,2026-12-31T08:00:00Z,Australian_A_League,Central Coast Mariners,Melbourne City,Melbourne City most corners,1.57,,9d2931d413237f88ac8677ecf80d2fb7
 2026-12-31.2,2026-12-30T11:48:16Z,2026-12-30T11:46:26Z,cups,54b85a37d9b6,2026-12-31T11:00:00Z,Taca_de_Portugal,Felgueiras 1932,Estrela,Felgueiras 1932 +0.25,2.01,1,4526d2f314d35d4a477d760de13c92b7
+2027-01-01.1,2026-12-29T07:48:31Z,2026-12-29T07:46:39Z,leagues,826905d29b28,2027-01-01T04:00:00Z,Australian_A_League,Auckland,Adelaide United,Adelaide United +1.5,1.37,,75792d3d7a9c424b8be02ef05e549064
+2027-01-01.2,2026-12-29T21:49:00Z,2026-12-29T21:46:34Z,leagues,b1c91205684f,2027-01-01T16:30:00Z,Saudi_Pro_League,Al-Nassr,Al-Hilal Saudi FC,Al-Hilal Saudi FC +0.5,1.36,,30534e73d0d1e5ece125ff15d44f04e8
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,826905d29b28,2027-01-01T04:00:00Z,Australian_A_League,Auckland,Adelaide United,Adelaide United most corners,2.47,,35ac8229dee478fcfd0603af3a900693
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T03:45:47Z,cups,05c26ea67d51,2027-01-01T04:45:00Z,Emperor_Cup_Japan,Kashima,Gamba Osaka,Kashima +0.5,1.32,,e2f4905ae1c10e44427bba771e0ac13a
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,1b54acf850f8,2027-01-01T12:50:00Z,Saudi_Pro_League,Abha,Al-Fateh,Over 4.5 cards,2.01,,a6f0a7269bda8ce909ffa46e2ae94135
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,28701f42ba87,2027-01-01T14:00:00Z,Saudi_Pro_League,NEOM,Al-Ahli Jeddah,NEOM most corners,2.40,,3955ddc956df3b2f3daa80c3c2f91147
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,28701f42ba87,2027-01-01T14:00:00Z,Saudi_Pro_League,NEOM,Al-Ahli Jeddah,Over 3.5 cards,1.63,,2130dedbe1150d847a745431b669ab60
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,84b88036f2e0,2027-01-01T15:00:00Z,League_Two,Crewe,Oldham,Oldham most corners,2.33,,24ba6c8c1936ef380bcb3f3d27a3d136
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,865ade161091,2027-01-01T15:00:00Z,League_Two,Grimsby,Tranmere,Tranmere most corners,3.63,,95590c8518775d2354f62ff5157c9a32
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,ada4fb4d3e7c,2027-01-01T15:00:00Z,League_Two,Accrington ST,Shrewsbury,Shrewsbury most corners,2.90,,729f757ac48ae593a019644a243d84be
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,b3d420ab9cd4,2027-01-01T15:00:00Z,League_Two,Swindon Town,Crawley Town,Crawley Town most corners,3.03,,a151b6a3dff0e79014ad30ae1284bf16
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,b81039542946,2027-01-01T15:00:00Z,League_Two,Rochdale,Chesterfield,Chesterfield most corners,1.44,,b42d90bc7c1ebd8a68b5cf00da9eaf66
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,e028b20649be,2027-01-01T15:00:00Z,Championship,Watford,QPR,Watford most corners,2.72,,22c17f7dfba301b409eb16577572c122
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,f14abccedd2b,2027-01-01T15:00:00Z,League_Two,Port Vale,Fleetwood Town,Fleetwood Town most corners,2.89,,090a0cfaf406b8c01969f599b537ab71
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T03:45:31Z,leagues,e1844ad2f1dd,2027-01-01T15:00:00Z,Championship,Swansea,Charlton,Swansea -0.75,1.79,1,7145154a0f5c2fdf4dee75dcf9d5fce0
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T03:45:44Z,leagues,62ac50aeb53d,2027-01-01T15:00:00Z,League_One,Barnsley,Notts County,Barnsley +0.25,1.78,,5a7aadcb83f4a620cb8de14e13879857
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T03:45:44Z,leagues,a715f4a56b5b,2027-01-01T15:00:00Z,Championship,Derby,Blackburn,Blackburn +0.75,1.55,,42804513d9cdcb5cf3f9d6f42e5bbf3a
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T02:50:28Z,leagues,b1c91205684f,2027-01-01T16:30:00Z,Saudi_Pro_League,Al-Nassr,Al-Hilal Saudi FC,Over 3.5 cards,1.39,,d9a740104f9d5db73e129038b4c62000
+2027-01-01.3,2026-12-30T03:47:31Z,2026-12-30T03:45:31Z,leagues,f2582314e975,2027-01-01T17:30:00Z,Championship,Burnley,Sheffield Utd,Sheffield Utd -0,1.75,1,b0a9305a96e2bb20309085c6d293f9e5
+2027-01-01.4,2026-12-30T07:47:14Z,2026-12-30T07:45:28Z,leagues,29c711e6b36c,2027-01-01T12:30:00Z,Championship,Millwall,Wolves,Millwall +1.5,1.34,,71984e588c0bd4b857cf48ca61d05a23
+2027-01-01.5,2026-12-30T21:48:15Z,2026-12-30T21:46:35Z,leagues,1b54acf850f8,2027-01-01T12:50:00Z,Saudi_Pro_League,Abha,Al-Fateh,Al-Fateh +1,1.29,,99cd1313640b1b681a30a61ebe15cb74
+2027-01-01.5,2026-12-30T21:48:15Z,2026-12-30T21:46:35Z,leagues,28701f42ba87,2027-01-01T14:00:00Z,Saudi_Pro_League,NEOM,Al-Ahli Jeddah,NEOM +1.5,1.35,,937eb2d58675811f382f470718504039
+2027-01-01.5,2026-12-30T21:48:15Z,2026-12-30T21:46:21Z,leagues,a6a4e46b50c3,2027-01-01T15:00:00Z,Championship,West Brom,Stoke City,Stoke City +0.5,1.78,,154d9ab2ddb55f499057af7bca678d2a
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,a7928e162dfc,2027-01-01T08:00:00Z,Australian_A_League,Western Sydney Wanderers,Macarthur,Under 4.5 cards,1.60,,555b4499ca5b8a0d3e23b848556ba71c
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,29c711e6b36c,2027-01-01T12:30:00Z,Championship,Millwall,Wolves,Millwall most corners,3.28,,a99145a1b66f9e2661e82f332fc6fa83
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,0346a23af5b1,2027-01-01T15:00:00Z,League_One,Reading,Milton Keynes Dons,Reading most corners,1.61,,075059696c1dfd3a6cf4583a56175300
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,5c5f0656e19b,2027-01-01T15:00:00Z,Championship,Southampton,Cardiff,Cardiff most corners,2.53,,a228ca49701d9edaa43fe8a698c9f19d
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,78fd26f72769,2027-01-01T15:00:00Z,League_Two,York,Salford City,York most corners,1.71,,9d163837506c7f5a6e183c769d89911e
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,a6012976caef,2027-01-01T15:00:00Z,Championship,Wrexham,Bolton,Bolton most corners,2.96,,0733542db171860c55ca0928cdccf5d7
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,a6a4e46b50c3,2027-01-01T15:00:00Z,Championship,West Brom,Stoke City,Stoke City most corners,3.36,,4c1459a59e923991c2841dfe48699ddc
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,a6f7076aa137,2027-01-01T15:00:00Z,League_Two,Colchester,Rotherham,Rotherham most corners,2.49,,5a9c22e281b49c49f8e51321c8b8f271
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,a715f4a56b5b,2027-01-01T15:00:00Z,Championship,Derby,Blackburn,Blackburn most corners,2.58,,69e053341403ecf95257bf19eb88a17d
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,d4cf15223f12,2027-01-01T15:00:00Z,League_One,Wycombe,Leicester,Wycombe most corners,2.46,,4e69ce6f3d0141c6e440c5a023bf73a9
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T02:50:19Z,leagues,eddecbb31ff0,2027-01-01T15:00:00Z,League_One,Bromley,Stevenage,Bromley most corners,2.29,,3ec7df8ed15bdd7370e668ebd58a0182
+2027-01-01.6,2026-12-31T03:47:04Z,2026-12-31T03:45:19Z,leagues,5c5f0656e19b,2027-01-01T15:00:00Z,Championship,Southampton,Cardiff,Southampton +0.5,1.41,,0d7dbc0e69b7b04cc1a847bfe243d182
+2027-01-01.7,2026-12-31T21:47:35Z,2026-12-31T21:45:42Z,leagues,5e379284e546,2027-01-01T15:00:00Z,League_One,Leyton Orient,Oxford United,Leyton Orient +0,2.06,,2ec6a47dd94ab9b855036e3acb605dce
+2027-01-01.7,2026-12-31T21:47:35Z,2026-12-31T21:45:54Z,leagues,84b88036f2e0,2027-01-01T15:00:00Z,League_Two,Crewe,Oldham,Oldham +1,1.31,1,368e7ed3bf1b495336d5c722cd4f9229
+2027-01-01.8,2027-01-01T11:47:19Z,2027-01-01T11:45:32Z,leagues,5724bcf01cca,2027-01-01T15:00:00Z,League_One,Blackpool,Doncaster,Doncaster +0.5,1.45,,feca146d0d86448321f33d66928fb38b
