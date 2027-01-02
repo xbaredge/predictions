@@ -66,3 +66,24 @@ settled_utc,batch,comp,match_id,kickoff_utc,home,away,pick,min_odds,post_mean,po
 2027-01-02T00:49:08Z,2027-01-01.7,leagues,5e379284e546,2027-01-01T15:00:00Z,Leyton Orient,Oxford United,Leyton Orient +0,2.06,1.96,5,2026-12-31T21:41:06Z,1.90,5,2027-01-01T11:40:27Z,3.16,1-0,Landed,1
 2027-01-02T00:49:08Z,2027-01-01.7,leagues,84b88036f2e0,2027-01-01T15:00:00Z,Crewe,Oldham,Oldham +1,1.31,1.28,6,2026-12-31T21:41:06Z,1.28,6,2027-01-01T11:40:27Z,0.00,1-2,Landed,1
 2027-01-02T00:49:08Z,2027-01-01.8,leagues,5724bcf01cca,2027-01-01T15:00:00Z,Blackpool,Doncaster,Doncaster +0.5,1.45,1.39,4,2027-01-01T11:40:27Z,1.39,4,2027-01-01T11:40:27Z,0.00,2-2,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,826905d29b28,2027-01-01T04:00:00Z,Auckland,Adelaide United,Adelaide United most corners,2.47,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,1b54acf850f8,2027-01-01T12:50:00Z,Abha,Al-Fateh,Over 4.5 cards,2.01,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,28701f42ba87,2027-01-01T14:00:00Z,NEOM,Al-Ahli Jeddah,NEOM most corners,2.40,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,28701f42ba87,2027-01-01T14:00:00Z,NEOM,Al-Ahli Jeddah,Over 3.5 cards,1.63,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,84b88036f2e0,2027-01-01T15:00:00Z,Crewe,Oldham,Oldham most corners,2.33,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,865ade161091,2027-01-01T15:00:00Z,Grimsby,Tranmere,Tranmere most corners,3.63,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,ada4fb4d3e7c,2027-01-01T15:00:00Z,Accrington ST,Shrewsbury,Shrewsbury most corners,2.90,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,b81039542946,2027-01-01T15:00:00Z,Rochdale,Chesterfield,Chesterfield most corners,1.44,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,e028b20649be,2027-01-01T15:00:00Z,Watford,QPR,Watford most corners,2.72,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,f14abccedd2b,2027-01-01T15:00:00Z,Port Vale,Fleetwood Town,Fleetwood Town most corners,2.89,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.3,leagues,b1c91205684f,2027-01-01T16:30:00Z,Al-Nassr,Al-Hilal Saudi FC,Over 3.5 cards,1.39,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,a7928e162dfc,2027-01-01T08:00:00Z,Western Sydney Wanderers,Macarthur,Under 4.5 cards,1.60,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,29c711e6b36c,2027-01-01T12:30:00Z,Millwall,Wolves,Millwall most corners,3.28,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,0346a23af5b1,2027-01-01T15:00:00Z,Reading,Milton Keynes Dons,Reading most corners,1.61,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,5c5f0656e19b,2027-01-01T15:00:00Z,Southampton,Cardiff,Cardiff most corners,2.53,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,78fd26f72769,2027-01-01T15:00:00Z,York,Salford City,York most corners,1.71,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,a6012976caef,2027-01-01T15:00:00Z,Wrexham,Bolton,Bolton most corners,2.96,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,a6a4e46b50c3,2027-01-01T15:00:00Z,West Brom,Stoke City,Stoke City most corners,3.36,,,,,,,,,Landed,1
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,a715f4a56b5b,2027-01-01T15:00:00Z,Derby,Blackburn,Blackburn most corners,2.58,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,d4cf15223f12,2027-01-01T15:00:00Z,Wycombe,Leicester,Wycombe most corners,2.46,,,,,,,,,Missed,0
+2027-01-02T03:48:11Z,2027-01-01.6,leagues,eddecbb31ff0,2027-01-01T15:00:00Z,Bromley,Stevenage,Bromley most corners,2.29,,,,,,,,,Landed,1
