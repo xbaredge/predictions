@@ -11,3 +11,9 @@ published_utc,run_date,comp,match_id,kickoff_utc,home,away,scoreline,p,p_covered
 2026-12-30T06:10:10Z,2026-12-30,leagues,a973e554d5f4,2026-12-30T19:30:00Z,Newcastle,Nottingham Forest,1-1,0.1206,0.3151
 2026-12-30T06:10:10Z,2026-12-30,leagues,a973e554d5f4,2026-12-30T19:30:00Z,Newcastle,Nottingham Forest,1-0,0.1022,0.3151
 2026-12-30T06:10:10Z,2026-12-30,leagues,a973e554d5f4,2026-12-30T19:30:00Z,Newcastle,Nottingham Forest,2-1,0.0923,0.3151
+2027-01-01T06:16:26Z,2027-01-01,leagues,86f56b836f8b,2027-01-01T15:00:00Z,AFC Wimbledon,Peterborough,1-1,0.1186,0.2877
+2027-01-01T06:16:26Z,2027-01-01,leagues,86f56b836f8b,2027-01-01T15:00:00Z,AFC Wimbledon,Peterborough,1-2,0.0856,0.2877
+2027-01-01T06:16:26Z,2027-01-01,leagues,86f56b836f8b,2027-01-01T15:00:00Z,AFC Wimbledon,Peterborough,0-1,0.0835,0.2877
+2027-01-01T06:16:26Z,2027-01-01,leagues,b3d420ab9cd4,2027-01-01T15:00:00Z,Swindon Town,Crawley Town,1-0,0.1123,0.3271
+2027-01-01T06:16:26Z,2027-01-01,leagues,b3d420ab9cd4,2027-01-01T15:00:00Z,Swindon Town,Crawley Town,1-1,0.1093,0.3271
+2027-01-01T06:16:26Z,2027-01-01,leagues,b3d420ab9cd4,2027-01-01T15:00:00Z,Swindon Town,Crawley Town,2-0,0.1055,0.3271
